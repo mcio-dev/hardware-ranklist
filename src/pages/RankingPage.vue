@@ -51,7 +51,6 @@ const visibleLadderItems = computed(() =>
 const dialog = ref(null)
 const toolbar = ref(null)
 const show = (value) => dialog.value.show(value)
-const year = new Date().getFullYear()
 
 function measureResults(element) {
   if (element.classList.contains('catalog-results')) {
@@ -212,7 +211,7 @@ function measureResults(element) {
       </div>
     </section>
     <footer>
-      <small>© {{ year }} {{ site.name }}</small>
+      <small v-html="site.copyrightHtml"></small>
     </footer>
   </main>
   <RankingDialog

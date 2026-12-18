@@ -1,0 +1,18 @@
+/
+  Cache-Control: no-store
+/index.html
+  Cache-Control: no-store
+/cpu
+  Cache-Control: no-store
+/cpu/
+  Cache-Control: no-store
+/cpu/index.html
+  Cache-Control: no-store
+/gpu
+  Cache-Control: no-store
+/gpu/
+  Cache-Control: no-store
+/gpu/index.html
+  Cache-Control: no-store
+/404.html
+  Cache-Control: no-store

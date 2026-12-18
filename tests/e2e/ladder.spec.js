@@ -625,7 +625,14 @@ test('单行型号在悬停和键盘聚焦时显示成绩，缩放不改变刻�
   await page.setViewportSize({ width: 1440, height: 900 })
   await page.goto('/')
   await expect(page.locator('.hero')).toHaveCount(0)
-  await expect(page.locator('footer')).toHaveText(`© ${new Date().getFullYear()} ${site.name}`)
+  const copyright = page.locator('footer small')
+  await expect(copyright).toBeVisible()
+  const rendered = await copyright.evaluate((element, html) => {
+    const expected = document.createElement('small')
+    expected.innerHTML = html
+    return element.innerHTML === expected.innerHTML
+  }, site.copyrightHtml)
+  expect(rendered).toBe(true)
   await expect(page.locator('.wordmark svg')).toHaveCount(0)
   const node = page.locator('.node[data-rank="1"] .chip').first()
   const tip = page.locator('body > .chip-tooltip')

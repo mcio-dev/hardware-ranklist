@@ -2,6 +2,7 @@ export const site = {
   url: 'https://rank.mcio.dev/',
   githubUrl: 'https://github.com/mcio-dev/hardware-ranklist',
   name: '硬件排行榜',
+  copyrightHtml: `© ${new Date().getFullYear()} <a href="https://www.mrxiaom.top" target="_blank">人间工作</a>`,
   englishName: 'HARDWARE RANKLIST',
   defaultRoute: 'cpu',
   routes: [
