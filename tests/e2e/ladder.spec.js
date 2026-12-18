@@ -76,6 +76,7 @@ test('页眉图标、系统主题与手动主题在静态路由间生效', async
 test('分数档位用实线分隔，背景大字居中并随跑分切换', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.goto('/cpu/')
+  await pickMetric(page, 'Cinebench R23 / 多核')
   const plot = page.locator('.plot')
   const labels = plot.locator('.tier-label')
   const lines = plot.locator(':scope > .tier-boundary')
@@ -359,6 +360,32 @@ test('详情弹窗只滚动正文，标题、分割线和关闭按钮保持在�
   }
 })
 
+test('CPU 和 GPU 默认显示综合分，低覆盖型号只在天梯作参考', async ({ page }) => {
+  for (const kind of ['cpu', 'gpu']) {
+    await page.goto(`/${kind}/`)
+    await expect(page.getByRole('button', { name: '跑分类型：综合分' })).toBeVisible()
+    await expect(page.locator('.axis-head')).toContainText('综合分')
+    await page.getByRole('button', { name: '当前跑分项目说明' }).click()
+    const dialog = page.getByRole('dialog')
+    await expect(dialog.getByRole('heading', { name: '权重与固定基准' })).toBeVisible()
+    await expect(dialog.getByText(/覆盖原定权重的 60%/)).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(dialog).toBeHidden()
+
+    const reference = page.locator('.node-estimated .chip').first()
+    await expect(reference).toHaveAccessibleName(/综合分参考/)
+    await reference.click()
+    await expect(dialog.getByText(/此分数仅供天梯参考/)).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(dialog).toBeHidden()
+
+    await page.getByRole('button', { name: '隐藏估算' }).click()
+    await expect(page.locator('.node-estimated')).toHaveCount(0)
+    await page.getByRole('button', { name: '榜单', exact: true }).click()
+    await expect(page.getByRole('table')).toBeVisible()
+  }
+})
+
 async function pickMetric(page, name) {
   await page.getByRole('button', { name: /^跑分类型：/ }).click()
   await page
@@ -527,7 +554,7 @@ test('全宽天梯显示渐变标尺，筛选任一品牌后折叠对侧并加�
   const headers = chart.locator('.brand-head:not(.lane-hidden)')
   await expect(headers).toHaveText(['Intel', 'AMD'])
   await expect(axisHeader).toContainText('分数标尺')
-  await expect(axisHeader).toContainText('R23 多核')
+  await expect(axisHeader).toContainText('综合分')
   await expect(axisHeader.locator('small')).toHaveCSS('font-size', '14px')
   await expect(chart).toHaveCSS('border-top-width', '0px')
   await expect(headers.first()).toHaveCSS('border-right-width', '0px')
@@ -600,7 +627,7 @@ test('单行型号在悬停和键盘聚焦时显示成绩，缩放不改变刻�
   await expect(page.locator('.hero')).toHaveCount(0)
   await expect(page.locator('footer')).toHaveText(`© ${new Date().getFullYear()} ${site.name}`)
   await expect(page.locator('.wordmark svg')).toHaveCount(0)
-  const node = page.locator('.chip').first()
+  const node = page.locator('.node[data-rank="1"] .chip').first()
   const tip = page.locator('body > .chip-tooltip')
   await expect(node.locator('strong')).toHaveCSS('white-space', 'nowrap')
   await expect(tip).toBeHidden()
@@ -681,6 +708,7 @@ test('圆点连线指向各自型号，紧密分数段不遮挡文字', async ({
 
 test('跑分说明跟随所选项目，并区分官网和数据来源', async ({ page }) => {
   await page.goto('/')
+  await pickMetric(page, 'Cinebench R23 / 多核')
   const info = page.getByRole('button', { name: '当前跑分项目说明' })
   const dialog = page.getByRole('dialog')
   await info.click()
@@ -786,7 +814,7 @@ test('按类别加载数据，短徽章只统计当前视图未展示的型号',
   const dialog = page.getByRole('dialog')
   await expect(dialog.getByRole('heading')).toHaveText('天梯图型号统计')
   await expect(
-    dialog.locator('dt').filter({ hasText: '估算参考' }).locator('+ dd'),
+    dialog.locator('dt').filter({ hasText: '低覆盖参考' }).locator('+ dd'),
   ).toHaveText(`${estimated} 款`)
   await expect(
     dialog.locator('dt').filter({ hasText: '暂无可用成绩' }).locator('+ dd'),
@@ -807,7 +835,7 @@ test('按类别加载数据，短徽章只统计当前视图未展示的型号',
   await expect(badge).toHaveText(`未展示 ${omitted + estimated} 款`)
   await page.getByRole('button', { name: '查看型号统计' }).click()
   await expect(
-    dialog.locator('dt').filter({ hasText: '未展示的估算' }).locator('+ dd'),
+    dialog.locator('dt').filter({ hasText: '未展示的参考' }).locator('+ dd'),
   ).toHaveText(`${estimated} 款`)
   await page.keyboard.press('Escape')
   await expect(dialog).toBeHidden()
@@ -822,13 +850,30 @@ test('按类别加载数据，短徽章只统计当前视图未展示的型号',
   await expect(badge).toHaveText(`未展示 ${omitted} 款`)
 })
 
-test('1080p 容纳全部显卡列，默认使用 3DMark 11 图形', async ({ page }) => {
+test('1080p 容纳综合分天梯的全部显卡列', async ({ page }) => {
   await page.setViewportSize({ width: 1920, height: 1080 })
   await page.goto('/')
   await page.getByRole('link', { name: /^GPU/ }).click()
-  await expect(page.getByRole('button', { name: '跑分类型：3DMark 11 / 图形' })).toBeVisible()
+  await expect(page.getByRole('button', { name: '跑分类型：综合分' })).toBeVisible()
   const chart = page.locator('.ladder-chart')
-  await expect(chart.locator('.axis-head')).toContainText('3DMark 11 图形')
+  await expect(chart.locator('.axis-head')).toContainText('综合分')
+  const linearScale = page.getByRole('button', { name: '等距标尺' })
+  await expect(linearScale).toHaveAttribute('aria-pressed', 'false')
+  await linearScale.click()
+  await expect(linearScale).toHaveAttribute('aria-pressed', 'true')
+  await expect
+    .poll(() =>
+      chart.evaluate((element) => {
+        const plot = element.querySelector('.plot')
+        const ticks = [...plot.querySelectorAll('.tick')].map((tick) =>
+          parseFloat(tick.style.getPropertyValue('--y')),
+        )
+        const first = plot.querySelector('.node')
+        const anchor = parseFloat(first.style.getPropertyValue('--anchor-y'))
+        return ticks[0] <= anchor && anchor < ticks[1]
+      }),
+    )
+    .toBe(true)
   const intel = chart.locator('.brand-head.intel')
   const amd = chart.locator('.brand-head.amd')
   await expect(intel).toBeVisible()

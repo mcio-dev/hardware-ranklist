@@ -1,4 +1,5 @@
 import { buildEstimator } from './score-estimates.js'
+import { calculateComposite, compositeId } from './composite-score.js'
 
 const scoreFormatter = new Intl.NumberFormat('zh-CN', { maximumFractionDigits: 2 })
 export const formatScore = (value) => scoreFormatter.format(value)
@@ -15,6 +16,7 @@ export function rankHardware(
     generation = '',
     query = '',
     includeEstimates = false,
+    kind,
   },
 ) {
   const tokens = query.toLowerCase().trim().split(/\s+/).filter(Boolean)
@@ -32,18 +34,32 @@ export function rankHardware(
       tokens.every((token) => haystack.includes(token))
     )
   })
-  const ranked = matches
-    .filter((item) => item.scores[benchmark])
-    .map((item) => ({ ...item, score: item.scores[benchmark].value }))
-    .sort((a, b) => b.score - a.score || a.id.localeCompare(b.id))
-  const estimate = includeEstimates ? buildEstimator(items, benchmark) : null
-  const estimated = estimate
+  const isComposite = benchmark === compositeId
+  const composites = isComposite
     ? matches.flatMap((item) => {
-        if (item.scores[benchmark]) return []
-        const result = estimate(item)
-        return result ? [{ ...item, score: result.value, estimate: result }] : []
+        const composite = calculateComposite(item.scores, kind)
+        return composite ? [{ ...item, score: composite.value, composite }] : []
       })
     : []
+  const eligible = isComposite
+    ? composites.filter((item) => !item.composite.referenceOnly)
+    : matches
+        .filter((item) => item.scores[benchmark])
+        .map((item) => ({ ...item, score: item.scores[benchmark].value }))
+  const ranked = eligible.sort((a, b) => b.score - a.score || a.id.localeCompare(b.id))
+  const estimate = includeEstimates && !isComposite ? buildEstimator(items, benchmark) : null
+  const estimated =
+    isComposite && includeEstimates
+      ? composites
+          .filter((item) => item.composite.referenceOnly)
+          .map((item) => ({ ...item, estimate: { target: compositeId } }))
+      : estimate
+        ? matches.flatMap((item) => {
+            if (item.scores[benchmark]) return []
+            const result = estimate(item)
+            return result ? [{ ...item, score: result.value, estimate: result }] : []
+          })
+        : []
   return {
     estimated,
     missing: matches.length - ranked.length,
@@ -107,54 +123,77 @@ function placeLabels(anchors, gap, top, bottom) {
   return labels
 }
 
-// 每段在同一分数坐标内线性插值，但各段按最拥挤的一列分配空间。
-function buildScoreScale(columns, min, max, step, top, span) {
-  const count = Math.round((max - min) / step)
-  const weights = Array(count).fill(0)
-  const bandOf = (score) => Math.min(count - 1, Math.max(0, Math.floor((max - score) / step)))
-
-  for (const items of columns.values()) {
-    const counts = Array(count).fill(0)
-    for (const { score } of items) counts[bandOf(score)]++
-    counts.forEach((total, index) => {
-      weights[index] = Math.max(weights[index], total)
-    })
-  }
-
-  const density = weights.map((weight) => Math.max(0, weight - 1) ** 0.85)
-  const total = density.reduce((sum, value) => sum + value, 0)
-  // 连续稀疏区只占一个短段。段内仍共用斜率，首尾数字之间可以线性读数。
-  const segments = []
-  for (let start = 0; start < count;) {
-    let end = start + 1
-    if (density[start] === 0) {
-      while (end < count && density[end] === 0) end++
-    }
-    segments.push({ start, end, weight: density[start] })
-    start = end
-  }
-  const floor = Math.min(22, (span * 0.45) / segments.length)
-  const extra = span - floor * segments.length
-  const edges = [top]
-  for (const { start, end, weight } of segments) {
-    const length = total ? floor + (extra * weight) / total : span
-    for (let index = start; index < end; index++) {
-      edges.push(edges.at(-1) + length / (end - start))
+// 按实际型号分段，而不是先按全榜分差平均切格。每格限制最拥挤一列的型号数量。
+function buildScoreBoundaries(columns, min, max, step, integerTicks, reference) {
+  const byScore = new Map()
+  for (const [key, items] of columns) {
+    for (const { score } of items) {
+      if (!byScore.has(score)) byScore.set(score, new Map())
+      const counts = byScore.get(score)
+      counts.set(key, (counts.get(key) ?? 0) + 1)
     }
   }
+  const groups = [...byScore].sort(([a], [b]) => b - a)
+  const precision = integerTicks ? 1 : 0.01
+  const round = (value) => Number(value.toPrecision(12))
+  const [highest] = groups[0]
+  const [lowest] = groups.at(-1)
+  const boundaries = [round(Math.min(max, (Math.floor(highest / step) + 1) * step))]
+  const counts = new Map()
+  let previous = highest
+  let distinctScores = 0
+  for (const [score, group] of groups) {
+    const full = [...group].some(([key, amount]) => (counts.get(key) ?? 0) + amount > 4)
+    const threshold = [reference?.high, reference?.medium].find(
+      (value) => value >= score && value < previous,
+    )
+    // 少量离群型号共用一格；大分差本身不值得为单个型号再开一格。
+    const wideGap = distinctScores >= 3 && previous - score > 2 * step
+    if (previous > score && (full || wideGap || threshold !== undefined)) {
+      const interval = Math.max(
+        precision,
+        10 ** Math.floor(Math.log10((previous - score) / 2)),
+      )
+      const middle = round(Math.round((previous + score) / (2 * interval)) * interval)
+      const boundary = threshold ?? (middle >= score && middle < previous ? middle : score)
+      boundaries.push(boundary)
+      counts.clear()
+      distinctScores = 0
+    }
+    distinctScores++
+    for (const [key, amount] of group) counts.set(key, (counts.get(key) ?? 0) + amount)
+    previous = score
+  }
+  boundaries.push(round(Math.max(min, (Math.ceil(lowest / step) - 1) * step)))
+  return boundaries
+}
+
+function buildScoreScale(boundaries, top, span) {
+  const rowHeight = span / (boundaries.length - 1)
+  const ticks = boundaries.map((value, index) => ({ value, y: top + index * rowHeight }))
 
   return {
-    edges,
-    weights,
+    ticks,
     position(score) {
-      const band = bandOf(score)
-      const fraction = (max - band * step - score) / step
-      return edges[band] + fraction * (edges[band + 1] - edges[band])
+      let left = 0
+      let right = boundaries.length - 1
+      while (right - left > 1) {
+        const middle = (left + right) >> 1
+        if (score > boundaries[middle]) right = middle
+        else left = middle
+      }
+      const upper = boundaries[left]
+      const lower = boundaries[right]
+      const fraction = Math.max(0, Math.min(1, (upper - score) / (upper - lower)))
+      return top + (left + fraction) * rowHeight
     },
   }
 }
 
-export function layoutLadder(items, { zoom = 1, keyOf = laneKey, reference } = {}) {
+export function layoutLadder(
+  items,
+  { zoom = 1, keyOf = laneKey, reference, integerTicks = false, linearScale = false } = {},
+) {
   const baseHeight = 380
   if (!items.length)
     return { height: Math.round(baseHeight * 1.5 * zoom), ticks: [], nodes: [], tiers: [] }
@@ -163,10 +202,18 @@ export function layoutLadder(items, { zoom = 1, keyOf = laneKey, reference } = {
   const padding = Math.max((highest - lowest) * 0.07, highest === lowest ? highest * 0.09 : 1)
   // 先用较细的分段统计密度，避免一个高分离群值把低分型号挤入同一段。
   const roughRange = highest - lowest + 2 * padding
-  const rawStep = Math.max(0.01, roughRange / (roughRange > 20000 ? 96 : 28))
+  const rawStep = Math.max(
+    integerTicks ? 1 : 0.01,
+    roughRange / (roughRange > 20000 ? 96 : 28),
+  )
   const unit = 10 ** Math.floor(Math.log10(rawStep))
-  const step = ([1, 2, 2.5, 5, 10].find((n) => n >= rawStep / unit) ?? 10) * unit
-  const max = Math.ceil((highest + padding) / step) * step
+  const step =
+    [1, 2, 2.5, 5, 10]
+      .map((factor) => factor * unit)
+      .find((value) => value >= rawStep && (!integerTicks || Number.isInteger(value))) ??
+    10 * unit
+  // 等距模式从能覆盖最高分的首个刻度开始，不为顶部留出整格空档。
+  const max = Math.ceil((highest + (linearScale ? 0 : padding)) / step) * step
   const min = Math.max(0, Math.floor((lowest - padding) / step) * step)
   const columns = new Map()
   for (const item of items) {
@@ -198,9 +245,23 @@ export function layoutLadder(items, { zoom = 1, keyOf = laneKey, reference } = {
       }
     }
   }
-  const defaultHeight = 2 * edge + Math.round(preferredSpan * 1.5)
+  const boundaries = linearScale
+    ? Array.from({ length: Math.round(scoreRange / step) + 1 }, (_, index) =>
+        Number((max - index * step).toPrecision(12)),
+      )
+    : buildScoreBoundaries(columns, min, max, step, integerTicks, reference)
+  const rowCount = boundaries.length - 1
+  const defaultSpan = linearScale
+    ? Math.max(Math.round(preferredSpan * 1.5), rowCount * 44)
+    : Math.max(
+        Math.round((baseHeight - 2 * edge) * 1.5),
+        collisionFloor,
+        rowCount * 104,
+        Math.min(Math.round(preferredSpan * 1.5), rowCount * 128),
+      )
+  const defaultHeight = 2 * edge + defaultSpan
   const height = Math.max(2 * edge + collisionFloor, Math.round(defaultHeight * zoom))
-  const scale = buildScoreScale(columns, min, max, step, edge, height - 2 * edge)
+  const scale = buildScoreScale(boundaries, edge, height - 2 * edge)
   const nodes = []
   for (const [key, list] of columns) {
     const anchors = list.map((item) => scale.position(item.score))
@@ -209,34 +270,14 @@ export function layoutLadder(items, { zoom = 1, keyOf = laneKey, reference } = {
       nodes.push({ ...item, key, anchor: anchors[i], label: labels[i] })
     })
   }
-  const ticks = []
-  // 用默认高度决定刻度数量，拖动滑块时只移动刻度。
-  const resize = (defaultHeight - 2 * edge) / (height - 2 * edge)
-  for (let i = 0; i < scale.edges.length - 1; i++) {
-    const start = max - i * step
-    const top = scale.edges[i]
-    const length = scale.edges[i + 1] - top
-    const defaultLength = length * resize
-    // 稀疏段内部边界已合并，只显示首尾两端。
-    const mergedGap = i > 0 && scale.weights[i - 1] <= 1 && scale.weights[i] <= 1
-    const divisions =
-      scale.weights[i] >= 3
-        ? ([10, 5, 4, 2].find((n) => defaultLength / n >= 80 && step / n >= 0.01) ?? 1)
-        : 1
-    for (let j = mergedGap ? 1 : 0; j < divisions; j++) {
-      const fraction = j / divisions
-      ticks.push({
-        value: Number((start - fraction * step).toPrecision(12)),
-        y: top + fraction * length,
-        minor: j > 0,
-      })
-    }
-  }
-  ticks.push({ value: Number(min.toPrecision(12)), y: scale.edges.at(-1), minor: false })
   const tiers = []
   if (reference) {
     const boundary = (score) =>
-      score >= max ? 0 : score <= min ? height : scale.position(score)
+      score >= scale.ticks[0].value
+        ? 0
+        : score <= scale.ticks.at(-1).value
+          ? height
+          : scale.position(score)
     const high = boundary(reference.high)
     const medium = boundary(reference.medium)
     for (const [key, label, top, bottom] of [
@@ -249,7 +290,7 @@ export function layoutLadder(items, { zoom = 1, keyOf = laneKey, reference } = {
   }
   return {
     height,
-    ticks,
+    ticks: scale.ticks,
     tiers,
     nodes: nodes.sort((a, b) => b.score - a.score || a.id.localeCompare(b.id)),
   }

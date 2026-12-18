@@ -11,7 +11,7 @@
 ## 文件结构
 
 - `src/data/cpu/<brand>/<id>.json` 和 `src/data/gpu/<brand>/<id>.json`：一个文件一个型号，`brand` 目录为品牌的小写短名。
-- `src/data/benchmarks.json`：类别下可用的测试定义，首项是默认测试。新增跑分类型必须先注册，填写 `officialUrl`（工具官网）、`url`（本榜单的数据来源）、`workload`（测试内容）和 `interpretation`（分数解读及局限）。
+- `src/data/benchmarks.json`：类别下可用的单项测试定义，页面默认使用综合分。新增跑分类型必须先注册，填写 `officialUrl`（工具官网）、`url`（本榜单的数据来源）、`workload`（测试内容）和 `interpretation`（分数解读及局限）。
 - `src/data/lane-groups.js`：只控制天梯图显示分栏。每个品牌按 `series` 从新到旧匹配，最后一组接纳更早型号；调整这里不会改变原始代际筛选。
 - `src/data/catalog.js` 与 `src/data/packs/`：按类别和品牌异步加载。已有品牌中的新型号由 Vite 自动发现；新增品牌时注册对应的数据包。
 
@@ -26,6 +26,14 @@
 `scripts/import-notebookcheck.mjs` 读取 `.cache/` 下的本地榜单文件。输入文件名见脚本的 `sources` 列表；CPU 使用带型号与架构的桌面／笔记本榜单，旧分使用 Cinebench R15 多核列。GPU 使用分平台榜单，旧分使用 3DMark 11 图形、Fire Strike 图形和 3DMark06 列。辅助数据为 `ul.html`（UL Steel Nomad 榜）和 `ark-series-<系列编号>.html`（Intel ARK 系列页）。先运行 `node scripts/import-notebookcheck.mjs YYYY-MM-DD` 预览数量，核对后添加 `--write` 保存。脚本保留已有成绩，链接按明确的型号标识匹配；抽查新增记录再提交。
 
 跨测试估算在页面运行时生成，仅用同平台、同显卡类型、同时具有两项实测成绩的近邻样本。样本不足或超出已知分数范围时留空。估算不写入 `scores`，也不参与正式榜单名次。
+
+## 综合分
+
+`src/composite-score.js` 集中维护 CPU 与 GPU 各自的测试权重和固定基准。基准取建立规则时完整实测样本（38 款 CPU、93 条 GPU 型号记录）的各项中位数并取整，日常补录或筛选无需重算基准。CPU 较侧重 R23 与 Geekbench，GPU 较侧重 Steel Nomad 和 Time Spy；旧测试保留较低权重，以便参考历史型号。
+
+每项实测除以基准再乘 10,000，按已有项目的权重取几何平均（`exp(Σ w × ln(归一分) / Σ w)`），四舍五入取整。同一类别内共用一套基准与权重，不按平台或筛选结果重新计算。缺项不填零、不插入跨测试估算；覆盖权重是参与项目的原始权重之和。至少 2 项实测且覆盖权重达到 60% 才进入综合排名，低覆盖只作为天梯参考，无实测则不出分。不同型号可能使用不同的实测组合，比较接近的综合分时也应查看覆盖率与单项成绩。
+
+综合分是运行时派生指标，不写进型号的 `scores`。新增测试时需同时维护综合分的基准和权重，各类别权重合计为 100%。
 
 ## 提交前
 

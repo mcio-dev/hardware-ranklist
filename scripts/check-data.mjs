@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
+import { calculateComposite, compositeScales } from '../src/composite-score.js'
 
 const root = new URL('../src/data/', import.meta.url)
 const read = (path) => JSON.parse(readFileSync(new URL(path, root), 'utf8'))
@@ -28,6 +29,7 @@ for (const kind of ['cpu', 'gpu']) {
   const keys = new Set()
   const counts = { desktop: 0, mobile: 0 }
   const coverage = new Set()
+  const compositeCounts = { ranked: 0, reference: 0, missing: 0 }
   for (const metric of definitions[kind]) {
     assert.match(metric.id, /^[a-z0-9-]+$/)
     assert(!keys.has(metric.id), `重复测试 ID：${metric.id}`)
@@ -55,6 +57,19 @@ for (const kind of ['cpu', 'gpu']) {
     )
     keys.add(metric.id)
   }
+
+  const scales = Object.entries(compositeScales[kind])
+  assert.deepEqual(new Set(scales.map(([id]) => id)), keys, `${kind} 综合分项目与测试定义不符`)
+  assert(
+    scales.every(
+      ([, { weight, baseline }]) =>
+        Number.isInteger(weight) && weight > 0 && Number.isFinite(baseline) && baseline > 0,
+    ),
+  )
+  assert.equal(
+    scales.reduce((sum, [, { weight }]) => sum + weight, 0),
+    100,
+  )
 
   for (const folder of readdirSync(new URL(`${kind}/`, root), { withFileTypes: true })) {
     assert(folder.isDirectory(), `品牌必须使用目录：${kind}/${folder.name}`)
@@ -112,11 +127,17 @@ for (const kind of ['cpu', 'gpu']) {
         coverage.add(key)
       }
       counts[item.platform]++
+      const composite = calculateComposite(item.scores, kind)
+      if (composite)
+        assert(composite.value > 0 && Number.isFinite(composite.value), `无效综合分：${path}`)
+      compositeCounts[
+        !composite ? 'missing' : composite.referenceOnly ? 'reference' : 'ranked'
+      ]++
     }
   }
   assert(counts.desktop && counts.mobile, `${kind} 的桌面端与移动端都应有数据`)
   assert.deepEqual(coverage, keys, `${kind} 有定义但没有成绩的测试`)
   console.log(
-    `${kind.toUpperCase()}：桌面端 ${counts.desktop} 款，移动端 ${counts.mobile} 款，${keys.size} 种测试`,
+    `${kind.toUpperCase()}：桌面端 ${counts.desktop} 款，移动端 ${counts.mobile} 款，${keys.size} 种测试；综合分 ${compositeCounts.ranked} 款排名，${compositeCounts.reference} 款参考，${compositeCounts.missing} 款未出分`,
   )
 }

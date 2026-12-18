@@ -2,6 +2,7 @@ import { computed, ref, shallowRef, watch } from 'vue'
 import { loadCatalog } from '../data/catalog.js'
 import benchmarks from '../data/benchmarks.json'
 import { laneKey, rankHardware } from '../ranking.js'
+import { compositeBenchmark } from '../composite-score.js'
 
 const memoryOrder = [
   'DDR5',
@@ -24,7 +25,7 @@ export function useRanking(initialKind = 'cpu') {
     generation = ref([]),
     query = ref(''),
     view = ref('ladder')
-  const metric = ref(benchmarks[initialKind][0].id)
+  const metric = ref(compositeBenchmark.id)
   const zoom = ref(100)
   const catalogs = shallowRef({})
   const progress = ref(0)
@@ -55,7 +56,8 @@ export function useRanking(initialKind = 'cpu') {
 
   watch(kind, load, { immediate: true })
   const metrics = computed(() => benchmarks[kind.value])
-  const current = computed(() => metrics.value.find((m) => m.id === metric.value))
+  const benchmarkOptions = computed(() => [compositeBenchmark, ...metrics.value])
+  const current = computed(() => benchmarkOptions.value.find((m) => m.id === metric.value))
   const brands = computed(() => [...new Set(hardware.value.map((i) => i.brand))])
   const generations = computed(() => {
     const options = new Map()
@@ -92,6 +94,7 @@ export function useRanking(initialKind = 'cpu') {
   const result = computed(() =>
     rankHardware(hardware.value, {
       benchmark: metric.value,
+      kind: kind.value,
       includeEstimates: true,
       platform: platform.value,
       brand: brand.value,
@@ -141,6 +144,7 @@ export function useRanking(initialKind = 'cpu') {
     zoom,
     hardware,
     metrics,
+    benchmarkOptions,
     current,
     brands,
     generations,

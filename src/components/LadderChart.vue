@@ -4,6 +4,7 @@ import { Crown } from 'lucide-vue-next'
 import { groupGeneration } from '../data/lane-groups.js'
 import { buildLanes, formatScore, laneKey, layoutLadder, platformLabel } from '../ranking.js'
 import { collectVisibleNodes, columnBounds } from '../viewport-motion.js'
+import { compositeId } from '../composite-score.js'
 const props = defineProps({
   kind: String,
   hardware: Array,
@@ -12,6 +13,7 @@ const props = defineProps({
   current: Object,
   brands: Array,
   toolbar: HTMLElement,
+  linearScale: Boolean,
 })
 const emit = defineEmits(['select'])
 const colors = { Intel: 'intel', AMD: 'amd', NVIDIA: 'nvidia' }
@@ -32,6 +34,8 @@ const layout = computed(() =>
     zoom: props.zoom / 100,
     keyOf: displayKey,
     reference: props.current.reference,
+    integerTicks: props.current.id === compositeId,
+    linearScale: props.linearScale,
   }),
 )
 const axisIndex = computed(() => lanes.value.findIndex((l) => l.key === 'axis'))
@@ -482,7 +486,7 @@ watch(
             @focus="showTip(n, $event)"
             @blur="hideTip"
             @keydown.esc="hideTip"
-            :aria-label="`${n.brand} ${n.model}，${platformLabel[n.platform]}，${n.estimate ? '估算参考' : `第 ${n.rank} 名`}，${formatScore(n.score)} 分`"
+            :aria-label="`${n.brand} ${n.model}，${platformLabel[n.platform]}，${n.composite?.referenceOnly ? '综合分参考' : n.estimate ? '估算参考' : `第 ${n.rank} 名`}，${formatScore(n.score)} 分`"
           >
             <Crown
               v-if="n.rank <= 3"
@@ -512,8 +516,17 @@ watch(
         >
         <template v-else>
           <span class="tooltip-model">{{ tip.model }}</span>
-          <b>{{ tip.estimate ? '估算参考' : `第 ${tip.rank} 名` }}</b>
-          <span>{{ tip.estimate ? '约 ' : '' }}{{ formatScore(tip.score) }} 分</span>
+          <b>{{
+            tip.composite?.referenceOnly
+              ? '综合分参考'
+              : tip.estimate
+                ? '估算参考'
+                : `第 ${tip.rank} 名`
+          }}</b>
+          <span
+            >{{ tip.estimate && !tip.composite ? '约 ' : ''
+            }}{{ formatScore(tip.score) }} 分</span
+          >
         </template>
       </div>
     </Transition>

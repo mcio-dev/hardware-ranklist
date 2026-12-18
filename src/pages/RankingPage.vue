@@ -4,6 +4,7 @@ import { site } from '../../site.config.js'
 import { Database, LoaderCircle, SlidersHorizontal } from 'lucide-vue-next'
 import { useRanking } from '../composables/useRanking.js'
 import { useLoadingProgress } from '../composables/useLoadingProgress.js'
+import { compositeId } from '../composite-score.js'
 import SiteHeader from '../components/SiteHeader.vue'
 import RankingFilters from '../components/RankingFilters.vue'
 import RankingControls from '../components/RankingControls.vue'
@@ -29,6 +30,7 @@ const {
   zoom,
   hardware,
   metrics,
+  benchmarkOptions,
   current,
   brands,
   generations,
@@ -42,6 +44,7 @@ const {
 } = useRanking(props.initialKind)
 const { displayed, finishing } = useLoadingProgress(progress, loading)
 const hideEstimated = ref(false)
+const linearScale = ref(false)
 const visibleLadderItems = computed(() =>
   hideEstimated.value ? ranked.value : ladderItems.value,
 )
@@ -74,7 +77,7 @@ function measureResults(element) {
         v-model:generation="generation"
         v-model:query="query"
         v-model:metric="metric"
-        :metrics="metrics"
+        :metrics="benchmarkOptions"
         :brands="brands"
         :generations="generations"
         :memory-types="memoryTypes"
@@ -88,6 +91,7 @@ function measureResults(element) {
         v-model:view="view"
         v-model:zoom="zoom"
         v-model:hide-estimated="hideEstimated"
+        v-model:linear-scale="linearScale"
         :kind="kind"
         :ranked="ranked"
         :estimated-count="estimated.length"
@@ -97,6 +101,7 @@ function measureResults(element) {
           show({
             stats: {
               benchmark: current.label,
+              composite: current.id === compositeId,
               view: view === 'ladder' ? '天梯图' : '榜单',
               matched: ranked.length + estimated.length + missing,
               measured: ranked.length,
@@ -186,6 +191,7 @@ function measureResults(element) {
               :hardware="hardware"
               :ranked="visibleLadderItems"
               :zoom="zoom"
+              :linear-scale="linearScale"
               :toolbar="toolbar?.$el"
               @select="show"
             />
@@ -212,6 +218,7 @@ function measureResults(element) {
   <RankingDialog
     ref="dialog"
     :metrics="metrics"
+    :kind="kind"
   />
 </template>
 <style scoped>

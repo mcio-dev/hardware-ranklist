@@ -13,6 +13,7 @@ defineEmits(['stats'])
 const zoom = defineModel('zoom', { type: Number, required: true })
 const view = defineModel('view', { type: String, required: true })
 const hideEstimated = defineModel('hideEstimated', { type: Boolean, required: true })
+const linearScale = defineModel('linearScale', { type: Boolean, required: true })
 const visibleEstimates = computed(() =>
   view.value === 'ladder' && !hideEstimated.value ? props.estimatedCount : 0,
 )
@@ -66,6 +67,14 @@ const visibleEstimates = computed(() =>
           @click="hideEstimated = !hideEstimated"
         >
           隐藏估算
+        </button>
+        <button
+          class="estimate-toggle"
+          type="button"
+          :aria-pressed="linearScale"
+          @click="linearScale = !linearScale"
+        >
+          等距标尺
         </button>
       </div>
       <div

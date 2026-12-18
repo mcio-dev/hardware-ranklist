@@ -3,7 +3,14 @@ import { nextTick, ref } from 'vue'
 import { Database, ExternalLink, X } from 'lucide-vue-next'
 import benchmarks from '../data/benchmarks.json'
 import { formatScore, platformLabel } from '../ranking.js'
-defineProps({ metrics: Array })
+import {
+  compositeBase,
+  compositeId,
+  compositeScales,
+  minimumCoverage,
+  minimumTests,
+} from '../composite-score.js'
+defineProps({ metrics: Array, kind: String })
 const detail = ref(null),
   dialog = ref(null),
   lastFocus = ref(null)
@@ -78,6 +85,7 @@ defineExpose({ show })
           <p v-if="!detail.estimate">
             {{ platformLabel[detail.platform] }} / 当前排名 #{{ detail.rank }}
           </p>
+          <p v-else-if="detail.composite">{{ platformLabel[detail.platform] }} / 综合分参考</p>
           <p v-else>{{ platformLabel[detail.platform] }} / 估算参考，正式名次按实测成绩计算</p>
         </template>
       </header>
@@ -110,18 +118,50 @@ defineExpose({ show })
           <dl class="specs">
             <dt>符合筛选</dt>
             <dd>{{ detail.stats.matched }} 款</dd>
-            <dt>实测排名</dt>
+            <dt>{{ detail.stats.composite ? '综合分排名' : '实测排名' }}</dt>
             <dd>{{ detail.stats.measured }} 款</dd>
-            <dt>估算参考</dt>
+            <dt>{{ detail.stats.composite ? '低覆盖参考' : '估算参考' }}</dt>
             <dd>{{ detail.stats.estimated }} 款</dd>
             <template v-if="detail.stats.hiddenEstimates">
-              <dt>未展示的估算</dt>
+              <dt>{{ detail.stats.composite ? '未展示的参考' : '未展示的估算' }}</dt>
               <dd>{{ detail.stats.hiddenEstimates }} 款</dd>
             </template>
             <dt>暂无可用成绩</dt>
             <dd>{{ detail.stats.missing }} 款</dd>
           </dl>
-          <p>估算型号在天梯图中以半透明显示，正式名次按实测成绩计算。</p>
+          <p v-if="detail.stats.composite">
+            低覆盖型号在天梯图中以半透明显示。综合分只使用已有实测。
+          </p>
+          <p v-else>估算型号在天梯图中以半透明显示，正式名次按实测成绩计算。</p>
+        </template>
+        <template v-else-if="detail.benchmark?.id === compositeId">
+          <dl class="benchmark-guide">
+            <dt>怎么算</dt>
+            <dd>
+              每项先用实测分除以固定基准，再乘
+              {{ formatScore(compositeBase) }}；随后按权重取几何平均，四舍五入取整。CPU 和 GPU
+              分开计算。
+            </dd>
+            <dt>缺分怎么处理</dt>
+            <dd>
+              缺项跳过，剩余权重按比例分摊。至少 {{ minimumTests }} 项实测且覆盖原定权重的
+              {{ minimumCoverage }}%
+              才计入名次。低覆盖分数只在天梯作参考，可用「隐藏估算」隐藏；没有实测则不出分。
+            </dd>
+          </dl>
+          <h3>权重与固定基准</h3>
+          <ul class="sources">
+            <li
+              v-for="(scale, id) in compositeScales[kind]"
+              :key="id"
+            >
+              <div class="score-line">
+                <span>{{ metrics.find((metric) => metric.id === id)?.label }}</span>
+                <strong>{{ scale.weight }}%</strong>
+              </div>
+              <p>基准：{{ formatScore(scale.baseline) }} 分</p>
+            </li>
+          </ul>
         </template>
         <template v-else-if="detail.benchmark">
           <dl class="benchmark-guide">
@@ -162,7 +202,13 @@ defineExpose({ show })
           </div>
         </template>
         <template v-else>
-          <p v-if="detail.estimate">
+          <p v-if="detail.composite">
+            综合分 {{ formatScore(detail.composite.value) }}，实测
+            {{ detail.composite.parts.length }} 项，覆盖 {{ detail.composite.coverage }}%
+            权重。
+            <template v-if="detail.composite.referenceOnly">此分数仅供天梯参考。</template>
+          </p>
+          <p v-else-if="detail.estimate">
             {{ metrics.find((metric) => metric.id === detail.estimate.target)?.label }}：约
             {{ formatScore(detail.score) }} 分。 依据
             {{ metrics.find((metric) => metric.id === detail.estimate.source)?.label }} 的实测
@@ -202,6 +248,16 @@ defineExpose({ show })
                   detail.scores[m.id] ? formatScore(detail.scores[m.id].value) : '暂无'
                 }}</strong>
               </div>
+              <p v-if="detail.composite && detail.scores[m.id]">
+                固定权重 {{ compositeScales[kind][m.id].weight }}%，归一分
+                {{
+                  formatScore(
+                    Math.round(
+                      detail.composite.parts.find((part) => part.id === m.id).normalized,
+                    ),
+                  )
+                }}
+              </p>
               <template v-if="detail.scores[m.id]"
                 ><a
                   :href="detail.scores[m.id].url"
