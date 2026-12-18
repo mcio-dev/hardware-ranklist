@@ -1,0 +1,48 @@
+{
+  "id": "nvidia-geforce-gtx-1080-desktop-desktop",
+  "model": "GTX 1080",
+  "brand": "NVIDIA",
+  "gen": "GTX 10 系列",
+  "series": 0.1,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Pascal",
+    "显存类型": "GDDR5X"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 29263,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-GTX-1080-Desktop-Review-Pascal-has-arrived.165500.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 7185,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-GTX-1080-Desktop-Review-Pascal-has-arrived.165500.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 21408.5,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-GTX-1080-Desktop-Review-Pascal-has-arrived.165500.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 37251,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-GTX-1080-Desktop-Review-Pascal-has-arrived.165500.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

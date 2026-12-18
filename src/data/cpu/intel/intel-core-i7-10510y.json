@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-i7-10510y",
+  "model": "Core i7-10510Y",
+  "brand": "Intel",
+  "gen": "酷睿 10 代",
+  "series": 10,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/196452/intel-core-i710510y-processor-8m-cache-up-to-4-50-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Comet Lake-Y",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 3360,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-10510Y-Laptop-Processor-Comet-Lake-Y.431174.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

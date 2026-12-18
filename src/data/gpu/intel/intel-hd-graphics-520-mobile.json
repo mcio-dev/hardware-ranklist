@@ -1,0 +1,40 @@
+{
+  "id": "intel-hd-graphics-520-mobile",
+  "model": "HD Graphics 520",
+  "brand": "Intel",
+  "gen": "Gen. 9 Skylake",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 9 Skylake"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1293.5,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-520.149940.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 130,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 803.5,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-520.149940.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 98,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 8656,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-520.149940.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 27,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "nvidia-geforce-rtx-3060-ti",
+  "model": "RTX 3060 Ti",
+  "brand": "NVIDIA",
+  "gen": "RTX 30 系列",
+  "series": 3,
+  "platform": "desktop",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/",
+  "officialScope": "catalog",
+  "specs": {
+    "显存容量": "8 GB",
+    "架构": "Ampere",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "steel-nomad": {
+      "value": 2691,
+      "publisher": "UL Solutions",
+      "method": "公开聚合分",
+      "url": "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%203060%20Ti+review",
+      "collected": "2026-12-17"
+    },
+    "3dmark11-graphics": {
+      "value": 39462.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3060-Ti-GPU-Benchmarks-and-Specs.513792.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 11693,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3060-Ti-GPU-Benchmarks-and-Specs.513792.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 12403,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3060-Ti-GPU-Benchmarks-and-Specs.513792.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 29121.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3060-Ti-GPU-Benchmarks-and-Specs.513792.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 48121.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3060-Ti-GPU-Benchmarks-and-Specs.513792.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  },
+  "gpuType": "discrete"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "nvidia-geforce-rtx-2050-mobile-mobile",
+  "model": "RTX 2050 Mobile",
+  "brand": "NVIDIA",
+  "gen": "RTX 20 系列",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Ampere",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 12495,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2050-Mobile-GPU-Benchmarks-and-Specs.586930.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 10,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 3220.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2050-Mobile-GPU-Benchmarks-and-Specs.586930.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 10,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 3914,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2050-Mobile-GPU-Benchmarks-and-Specs.586930.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 345,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2050-Mobile-GPU-Benchmarks-and-Specs.586930.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 8964.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2050-Mobile-GPU-Benchmarks-and-Specs.586930.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 10,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 39263,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2050-Mobile-GPU-Benchmarks-and-Specs.586930.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "intel-celeron-n2930",
+  "model": "Celeron N2930",
+  "brand": "Intel",
+  "gen": "Celeron / Bay Trail-M",
+  "series": 4,
+  "platform": "mobile",
+  "memory": ["DDR3L"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/81073/intel-celeron-processor-n2930-2m-cache-up-to-2-16-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Bay Trail-M",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 129,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-N2930-Notebook-Processor.112088.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    }
+  }
+}

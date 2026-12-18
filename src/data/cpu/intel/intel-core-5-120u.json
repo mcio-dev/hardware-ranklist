@@ -1,0 +1,50 @@
+{
+  "id": "intel-core-5-120u",
+  "model": "Core 5 120U",
+  "brand": "Intel",
+  "gen": "Core 1 系列",
+  "series": 18,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/236796/intel-core-5-processor-120u-12m-cache-up-to-5-00-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Raptor Lake-U Refresh",
+    "核心 / 线程": "10/12"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1150.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-5-120U-Processor-Benchmarks-and-Specs.791267.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1756.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-5-120U-Processor-Benchmarks-and-Specs.791267.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 6659,
+      "url": "https://www.notebookcheck.net/Intel-Core-5-120U-Processor-Benchmarks-and-Specs.791267.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 9069.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-5-120U-Processor-Benchmarks-and-Specs.791267.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

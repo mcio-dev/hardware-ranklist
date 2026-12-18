@@ -1,0 +1,41 @@
+{
+  "id": "nvidia-geforce-gtx-980-laptop-mobile",
+  "model": "GTX 980 (Laptop)",
+  "brand": "NVIDIA",
+  "gen": "GTX 900 系列",
+  "series": 0.09,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Maxwell",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 17200.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-980-Notebook.150599.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 13047,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-980-Notebook.150599.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 32943,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-980-Notebook.150599.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

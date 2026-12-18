@@ -1,0 +1,25 @@
+{
+  "id": "amd-ryzen-5-3580u",
+  "model": "Ryzen 5 3580U",
+  "brand": "AMD",
+  "gen": "Zen 1",
+  "series": 1,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Picasso-U (Zen+)",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 693,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-3580U-SoC-Benchmarks-and-Specs.436838.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

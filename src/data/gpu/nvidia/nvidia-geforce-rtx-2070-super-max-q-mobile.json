@@ -1,0 +1,62 @@
+{
+  "id": "nvidia-geforce-rtx-2070-super-max-q-mobile",
+  "model": "RTX 2070 Super Max-Q",
+  "brand": "NVIDIA",
+  "gen": "RTX 20 系列",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Turing",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 27724,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2070-Super-Max-Q-GPU-Benchmarks-and-Specs.459209.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 10,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 7373.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2070-Super-Max-Q-GPU-Benchmarks-and-Specs.459209.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 10,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 7452,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2070-Super-Max-Q-GPU-Benchmarks-and-Specs.459209.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 1691,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2070-Super-Max-Q-GPU-Benchmarks-and-Specs.459209.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 20872.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2070-Super-Max-Q-GPU-Benchmarks-and-Specs.459209.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 10,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 43406,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2070-Super-Max-Q-GPU-Benchmarks-and-Specs.459209.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

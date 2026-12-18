@@ -1,0 +1,30 @@
+{
+  "id": "amd-radeon-hd-7730m-mobile",
+  "model": "HD 7730M",
+  "brand": "AMD",
+  "gen": "HD 7000 系列",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1478,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7730M.72678.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 9615,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7730M.72678.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

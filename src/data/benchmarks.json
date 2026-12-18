@@ -1,0 +1,151 @@
+{
+  "cpu": [
+    {
+      "id": "r23-multi",
+      "label": "Cinebench R23 / 多核",
+      "short": "R23 多核",
+      "officialUrl": "https://www.maxon.net/en/cinebench",
+      "workload": "让处理器的多个核心和线程一起渲染一张 3D 场景图。",
+      "interpretation": "比较多核一起工作的速度，适合参考 3D 渲染等任务。",
+      "description": "成绩来自 Notebookcheck，多个测试结果取中间值。",
+      "url": "https://www.notebookcheck.net/Mobile-Processors-Benchmark-List.2436.0.html",
+      "reference": {
+        "medium": 18000,
+        "high": 33000,
+        "sample": "Core Ultra 200、Ryzen Zen 5"
+      }
+    },
+    {
+      "id": "r23-single",
+      "label": "Cinebench R23 / 单核",
+      "short": "R23 单核",
+      "officialUrl": "https://www.maxon.net/en/cinebench",
+      "workload": "用一个 CPU 线程渲染同一张 3D 场景图。",
+      "interpretation": "比较单个 CPU 线程完成任务的速度。",
+      "description": "成绩来自 Notebookcheck，多个测试结果取中间值。",
+      "url": "https://www.notebookcheck.net/Mobile-Processors-Benchmark-List.2436.0.html",
+      "reference": {
+        "medium": 1900,
+        "high": 2150,
+        "sample": "Core Ultra 200、Ryzen Zen 5"
+      }
+    },
+    {
+      "id": "cpu-mark",
+      "label": "PassMark / CPU Mark",
+      "short": "CPU Mark",
+      "officialUrl": "https://www.passmark.com/products/performancetest/",
+      "workload": "综合整数和浮点运算、压缩、加密等多项 CPU 测试。",
+      "interpretation": "想快速了解处理器的综合计算能力，可以先看这一项。",
+      "description": "成绩来自 PassMark 的公开榜单。",
+      "url": "https://www.cpubenchmark.net/high_end_cpus.html",
+      "reference": {
+        "medium": 30000,
+        "high": 50000,
+        "sample": "Core Ultra 200、Ryzen Zen 5"
+      }
+    },
+    {
+      "id": "geekbench-6-7-multi",
+      "label": "Geekbench 6.7 / 多核",
+      "short": "GB 6.7 多核",
+      "officialUrl": "https://www.geekbench.com/benchmarks/",
+      "workload": "让 CPU 多核一起处理图像、压缩等不同类型的短任务。",
+      "interpretation": "比较多核处理各种短任务时的速度。",
+      "description": "成绩来自 Notebookcheck 的 Geekbench 6.7 多核测试。",
+      "url": "https://www.notebookcheck.net/Mobile-Processors-Benchmark-List.2436.0.html",
+      "reference": {
+        "medium": 14000,
+        "high": 19000,
+        "sample": "Core Ultra 200、Ryzen Zen 5"
+      }
+    },
+    {
+      "id": "r15-multi",
+      "label": "Cinebench R15 / 多核",
+      "short": "R15 多核",
+      "officialUrl": "https://www.maxon.net/en/cinebench",
+      "url": "https://www.notebookcheck.net/Mobile-Processors-Benchmark-List.2436.0.html",
+      "workload": "用全部 CPU 线程渲染场景。",
+      "interpretation": "适合比较较早处理器的多核渲染表现。",
+      "description": "成绩来自 Notebookcheck 历史榜单。"
+    }
+  ],
+  "gpu": [
+    {
+      "id": "3dmark11-graphics",
+      "label": "3DMark 11 / 图形",
+      "short": "3DMark 11 图形",
+      "officialUrl": "https://benchmarks.ul.com/3dmark",
+      "url": "https://www.notebookcheck.net/Mobile-Graphics-Cards-Benchmark-List.844.0.html",
+      "workload": "以 DirectX 11 渲染图形场景。",
+      "interpretation": "适合查阅早期独显和核显的图形表现。",
+      "description": "成绩来自 Notebookcheck 历史榜单。"
+    },
+    {
+      "id": "steel-nomad",
+      "label": "3DMark / Steel Nomad",
+      "short": "Steel Nomad",
+      "officialUrl": "https://benchmarks.ul.com/3dmark/steel-nomad",
+      "workload": "显卡以 4K 分辨率渲染复杂场景，使用常规渲染方式。",
+      "interpretation": "适合比较显卡在高画质下的图形渲染速度。",
+      "description": "成绩来自 UL 和 Notebookcheck。",
+      "url": "https://benchmarks.ul.com/compare/best-gpus",
+      "reference": {
+        "medium": 3500,
+        "high": 6500,
+        "sample": "RTX 40／50、RX 7000／9000，含桌面和笔记本型号"
+      }
+    },
+    {
+      "id": "time-spy",
+      "label": "3DMark / Time Spy Graphics",
+      "short": "Time Spy Graphics",
+      "officialUrl": "https://benchmarks.ul.com/3dmark/time-spy",
+      "workload": "显卡用 DirectX 12 渲染两段 1440p 场景。",
+      "interpretation": "适合比较显卡在 DirectX 12 游戏里的图形性能。",
+      "description": "榜单采用两项图形测试的得分，覆盖有公开成绩的桌面与笔记本型号。",
+      "url": "https://www.notebookcheck.net/Mobile-Graphics-Cards-Benchmark-List.844.0.html",
+      "reference": {
+        "medium": 12500,
+        "high": 18000,
+        "sample": "RTX 50 Laptop、RX 7000M"
+      }
+    },
+    {
+      "id": "steel-nomad-light",
+      "label": "3DMark / Steel Nomad Light",
+      "short": "Steel Nomad Light",
+      "officialUrl": "https://benchmarks.ul.com/3dmark/steel-nomad",
+      "workload": "显卡以 1440p 分辨率渲染较轻的场景，使用常规渲染方式。",
+      "interpretation": "适合比较核显和低功耗显卡的图形性能。",
+      "description": "覆盖具备公开成绩的独显和核显。",
+      "url": "https://www.notebookcheck.net/Mobile-Graphics-Cards-Benchmark-List.844.0.html",
+      "reference": {
+        "medium": 12000,
+        "high": 18000,
+        "sample": "RTX 50 Laptop、RX 7000M"
+      }
+    },
+    {
+      "id": "fire-strike-graphics",
+      "label": "3DMark / Fire Strike 图形",
+      "short": "Fire Strike 图形",
+      "officialUrl": "https://benchmarks.ul.com/3dmark",
+      "url": "https://www.notebookcheck.net/Mobile-Graphics-Cards-Benchmark-List.844.0.html",
+      "workload": "以 DirectX 11 渲染 1080p 图形场景。",
+      "interpretation": "用于比较 DirectX 11 图形性能。",
+      "description": "成绩来自 Notebookcheck 历史榜单。"
+    },
+    {
+      "id": "3dmark06",
+      "label": "3DMark06 / 总分",
+      "short": "3DMark06",
+      "officialUrl": "https://benchmarks.ul.com/3dmark",
+      "url": "https://www.notebookcheck.net/Mobile-Graphics-Cards-Benchmark-List.844.0.html",
+      "workload": "运行 DirectX 9 图形测试及 CPU 子测试。",
+      "interpretation": "适合查阅早期电脑的综合 3D 成绩。",
+      "description": "成绩来自 Notebookcheck 历史榜单。"
+    }
+  ]
+}

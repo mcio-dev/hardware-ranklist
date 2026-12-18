@@ -1,0 +1,50 @@
+{
+  "id": "intel-core-7-150u",
+  "model": "Core 7 150U",
+  "brand": "Intel",
+  "gen": "Core 1 系列",
+  "series": 18,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/236795/intel-core-7-processor-150u-12m-cache-up-to-5-40-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Raptor Lake-U Refresh",
+    "核心 / 线程": "10/12"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1505.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-7-150U-Processor-Benchmarks-and-Specs.791266.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1875.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-7-150U-Processor-Benchmarks-and-Specs.791266.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 8883,
+      "url": "https://www.notebookcheck.net/Intel-Core-7-150U-Processor-Benchmarks-and-Specs.791266.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 9037.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-7-150U-Processor-Benchmarks-and-Specs.791266.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

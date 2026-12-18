@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-i7-14701te",
+  "model": "Core i7-14701TE",
+  "brand": "Intel",
+  "gen": "酷睿 14 代",
+  "series": 14,
+  "platform": "desktop",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Raptor Lake",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 11206,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-14701TE-Processor-Benchmarks-and-Specs.1063519.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

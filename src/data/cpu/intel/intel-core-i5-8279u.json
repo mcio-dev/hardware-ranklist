@@ -1,0 +1,33 @@
+{
+  "id": "intel-core-i5-8279u",
+  "model": "Core i5-8279U",
+  "brand": "Intel",
+  "gen": "酷睿 8 代",
+  "series": 8,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/191070/intel-core-i58279u-processor-6m-cache-up-to-4-10-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Coffee Lake-U",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 750,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-8279U-Laptop-CPU-Benchmarks-and-Specs.436546.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 4743,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-8279U-Laptop-CPU-Benchmarks-and-Specs.436546.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

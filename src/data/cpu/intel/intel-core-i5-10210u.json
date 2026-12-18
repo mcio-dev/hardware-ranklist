@@ -1,0 +1,49 @@
+{
+  "id": "intel-core-i5-10210u",
+  "model": "Core i5-10210U",
+  "brand": "Intel",
+  "gen": "酷睿 10 代",
+  "series": 10,
+  "platform": "mobile",
+  "memory": ["DDR4", "LPDDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/195436/intel-core-i510210u-processor-6m-cache-up-to-4-20-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Comet Lake-U",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 616,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-10210U-Laptop-Processor-Comet-Lake-U.430587.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 35,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1062,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-10210U-Laptop-Processor-Comet-Lake-U.430587.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 3794,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-10210U-Laptop-Processor-Comet-Lake-U.430587.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 4080,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-10210U-Laptop-Processor-Comet-Lake-U.430587.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

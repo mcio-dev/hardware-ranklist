@@ -1,0 +1,50 @@
+{
+  "id": "intel-core-i9-13950hx",
+  "model": "Core i9-13950HX",
+  "brand": "Intel",
+  "gen": "酷睿 13 代",
+  "series": 13,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/232149/intel-core-i913950hx-processor-36m-cache-up-to-5-50-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Raptor Lake-HX",
+    "核心 / 线程": "24/32"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 4529,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-13950HX-Processor-Benchmarks-and-Specs.677206.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2096,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-13950HX-Processor-Benchmarks-and-Specs.677206.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 28681,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-13950HX-Processor-Benchmarks-and-Specs.677206.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 16169,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-13950HX-Processor-Benchmarks-and-Specs.677206.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    }
+  }
+}

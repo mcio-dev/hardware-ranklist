@@ -1,0 +1,49 @@
+{
+  "id": "amd-ryzen-3-3250u",
+  "model": "Ryzen 3 3250U",
+  "brand": "AMD",
+  "gen": "Zen 1",
+  "series": 1,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Zen",
+    "核心 / 线程": "2/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 353,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-3-3250U-Processor-Benchmarks-and-Specs.476706.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 776,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-3-3250U-Processor-Benchmarks-and-Specs.476706.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 2010,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-3-3250U-Processor-Benchmarks-and-Specs.476706.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 1804,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-3-3250U-Processor-Benchmarks-and-Specs.476706.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

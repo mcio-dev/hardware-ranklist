@@ -1,0 +1,65 @@
+{
+  "id": "nvidia-geforce-rtx-5050-laptop-mobile",
+  "model": "RTX 5050 Laptop",
+  "brand": "NVIDIA",
+  "gen": "RTX 50 系列",
+  "series": 5,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Blackwell",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 30779.5,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5050-Laptop-Benchmarks-and-Specs.934804.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 8941,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5050-Laptop-Benchmarks-and-Specs.934804.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 10,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 7470,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5050-Laptop-Benchmarks-and-Specs.934804.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 1743,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5050-Laptop-Benchmarks-and-Specs.934804.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 24488,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5050-Laptop-Benchmarks-and-Specs.934804.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 11,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 49317,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5050-Laptop-Benchmarks-and-Specs.934804.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

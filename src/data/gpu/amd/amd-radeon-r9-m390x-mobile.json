@@ -1,0 +1,24 @@
+{
+  "id": "amd-radeon-r9-m390x-mobile",
+  "model": "R9 M390X",
+  "brand": "AMD",
+  "gen": "GCN 3",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN 3",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 9448,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R9-M390X.144432.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

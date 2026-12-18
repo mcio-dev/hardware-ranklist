@@ -1,0 +1,26 @@
+{
+  "id": "amd-a4-6210",
+  "model": "A4-6210",
+  "brand": "AMD",
+  "gen": "Beema",
+  "series": 0,
+  "platform": "mobile",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Beema",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 134.5,
+      "url": "https://www.notebookcheck.net/AMD-A-Series-A4-6210-Notebook-Processor.115404.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

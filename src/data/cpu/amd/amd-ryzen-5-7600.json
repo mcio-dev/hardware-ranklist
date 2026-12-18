@@ -1,0 +1,46 @@
+{
+  "id": "amd-ryzen-5-7600",
+  "model": "Ryzen 5 7600",
+  "brand": "AMD",
+  "gen": "Zen 4",
+  "series": 4,
+  "platform": "desktop",
+  "memory": ["DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Raphael (Zen 4)",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2339,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-7600-Processor-Benchmarks-and-Specs.714467.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1852,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-7600-Processor-Benchmarks-and-Specs.714467.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 12735,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-7600-Processor-Benchmarks-and-Specs.714467.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 13326,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-7600-Processor-Benchmarks-and-Specs.714467.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

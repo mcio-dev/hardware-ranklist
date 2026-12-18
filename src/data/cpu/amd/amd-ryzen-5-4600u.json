@@ -1,0 +1,26 @@
+{
+  "id": "amd-ryzen-5-4600u",
+  "model": "Ryzen 5 4600U",
+  "brand": "AMD",
+  "gen": "Zen 2",
+  "series": 2,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Renoir-U (Zen 2)",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1089,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-4600U-Laptop-Processor-Benchmarks-and-Specs.449977.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

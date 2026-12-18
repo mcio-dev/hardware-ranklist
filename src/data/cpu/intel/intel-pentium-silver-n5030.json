@@ -1,0 +1,47 @@
+{
+  "id": "intel-pentium-silver-n5030",
+  "model": "Pentium Silver N5030",
+  "brand": "Intel",
+  "gen": "Pentium / Gemini Lake Refresh",
+  "series": 8,
+  "platform": "mobile",
+  "memory": ["DDR4", "LPDDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/197308/intel-pentium-silver-n5030-processor-4m-cache-up-to-3-10-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Gemini Lake Refresh",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 225.95,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-Silver-N5030-Processor-Gemini-Lake.441182.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 430,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-Silver-N5030-Processor-Gemini-Lake.441182.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 911,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-Silver-N5030-Processor-Gemini-Lake.441182.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 1111,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-Silver-N5030-Processor-Gemini-Lake.441182.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

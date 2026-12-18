@@ -1,0 +1,50 @@
+{
+  "id": "intel-core-ultra-9-290hx-plus",
+  "model": "Core Ultra 9 290HX Plus",
+  "brand": "Intel",
+  "gen": "Core Ultra 2 系列",
+  "series": 22,
+  "platform": "mobile",
+  "memory": ["DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/245960/intel-core-ultra-9-processor-290hx-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Arrow Lake-HX",
+    "核心 / 线程": "24/24"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 6010,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-9-290HX-Plus-Processor-Benchmarks-and-Specs.1252402.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2371.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-9-290HX-Plus-Processor-Benchmarks-and-Specs.1252402.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 40066,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-9-290HX-Plus-Processor-Benchmarks-and-Specs.1252402.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 20920,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-9-290HX-Plus-Processor-Benchmarks-and-Specs.1252402.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    }
+  }
+}

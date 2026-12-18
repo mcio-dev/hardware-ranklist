@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-ultra-5-235u",
+  "model": "Core Ultra 5 235U",
+  "brand": "Intel",
+  "gen": "Core Ultra 2 系列",
+  "series": 22,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/241862/intel-core-ultra-5-processor-235u-12m-cache-up-to-4-90-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Arrow Lake-U",
+    "核心 / 线程": "12/14"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 9395,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-235U-Processor-Benchmarks-and-Specs.943066.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

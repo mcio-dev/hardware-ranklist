@@ -1,0 +1,40 @@
+{
+  "id": "amd-radeon-r7-m360-mobile",
+  "model": "R7 M360",
+  "brand": "AMD",
+  "gen": "GCN 2.0",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN 2.0"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 2029,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R7-M360.142637.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 1146,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R7-M360.142637.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 8273.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R7-M360.142637.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

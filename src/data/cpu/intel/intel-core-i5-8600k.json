@@ -1,0 +1,33 @@
+{
+  "id": "intel-core-i5-8600k",
+  "model": "Core i5-8600K",
+  "brand": "Intel",
+  "gen": "酷睿 8 代",
+  "series": 8,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/126685/intel-core-i58600k-processor-9m-cache-up-to-4-30-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Coffee Lake-S",
+    "核心 / 线程": "6/6"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 989.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-8600K-SoC-Benchmarks-and-Specs.278832.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 6204,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-8600K-SoC-Benchmarks-and-Specs.278832.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "amd-radeon-r5-m315-mobile",
+  "model": "R5 M315",
+  "brand": "AMD",
+  "gen": "GCN",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN"
+  },
+  "scores": {
+    "fire-strike-graphics": {
+      "value": 920,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R5-M315.146787.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

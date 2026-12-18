@@ -1,0 +1,49 @@
+{
+  "id": "amd-ryzen-9-5900x",
+  "model": "Ryzen 9 5900X",
+  "brand": "AMD",
+  "gen": "Zen 3",
+  "series": 3,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Vermeer (Zen 3)",
+    "核心 / 线程": "12/24"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2695,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-5900X-Processor-Benchmarks-and-Specs.508439.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1527,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-5900X-Processor-Benchmarks-and-Specs.508439.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 16262,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-5900X-Processor-Benchmarks-and-Specs.508439.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 13339,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-5900X-Processor-Benchmarks-and-Specs.508439.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "amd-radeon-rx-5500m-mobile",
+  "model": "RX 5500M",
+  "brand": "AMD",
+  "gen": "RX 5000 系列",
+  "series": 5,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Navi / RDNA",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 16476,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-5500M-GPU.436556.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 4298,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-5500M-GPU.436556.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 12276,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-5500M-GPU.436556.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 25762.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-5500M-GPU.436556.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

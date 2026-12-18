@@ -1,0 +1,64 @@
+{
+  "id": "nvidia-geforce-rtx-5090",
+  "model": "RTX 5090",
+  "brand": "NVIDIA",
+  "gen": "RTX 50 系列",
+  "series": 5,
+  "platform": "desktop",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/",
+  "officialScope": "catalog",
+  "specs": {
+    "显存容量": "32 GB",
+    "架构": "Blackwell",
+    "显存类型": "GDDR7"
+  },
+  "scores": {
+    "steel-nomad": {
+      "value": 14636,
+      "publisher": "UL Solutions",
+      "method": "公开聚合分",
+      "url": "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%205090+review",
+      "collected": "2026-12-17"
+    },
+    "3dmark11-graphics": {
+      "value": 129772,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-5090-Benchmarks-and-Specs.935680.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 45432,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-5090-Benchmarks-and-Specs.935680.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 54331,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-5090-Benchmarks-and-Specs.935680.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 72390,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-5090-Benchmarks-and-Specs.935680.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 67247.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-5090-Benchmarks-and-Specs.935680.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  },
+  "gpuType": "discrete"
+}

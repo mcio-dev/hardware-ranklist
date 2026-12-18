@@ -1,0 +1,31 @@
+{
+  "id": "nvidia-geforce-gtx-760-desktop",
+  "model": "GTX 760",
+  "brand": "NVIDIA",
+  "gen": "GTX 700 系列",
+  "series": 0.07,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Kepler",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 7962,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-760-Benchmarks.126668.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 5959,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-760-Benchmarks.126668.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

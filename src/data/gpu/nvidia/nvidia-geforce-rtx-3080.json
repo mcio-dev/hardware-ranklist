@@ -1,0 +1,57 @@
+{
+  "id": "nvidia-geforce-rtx-3080",
+  "model": "RTX 3080",
+  "brand": "NVIDIA",
+  "gen": "RTX 30 系列",
+  "series": 3,
+  "platform": "desktop",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/",
+  "officialScope": "catalog",
+  "specs": {
+    "显存容量": "10 GB",
+    "架构": "Ampere",
+    "显存类型": "GDDR6X"
+  },
+  "scores": {
+    "steel-nomad": {
+      "value": 4442,
+      "publisher": "UL Solutions",
+      "method": "公开聚合分",
+      "url": "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%203080+review",
+      "collected": "2026-12-17"
+    },
+    "3dmark11-graphics": {
+      "value": 53713,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3080-GPU-Benchmarks-and-Specs.509229.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 17535.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3080-GPU-Benchmarks-and-Specs.509229.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 39257,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3080-GPU-Benchmarks-and-Specs.509229.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 43089,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3080-GPU-Benchmarks-and-Specs.509229.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  },
+  "gpuType": "discrete"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "amd-ryzen-5-7600x",
+  "model": "Ryzen 5 7600X",
+  "brand": "AMD",
+  "gen": "Zen 4",
+  "series": 4,
+  "platform": "desktop",
+  "memory": ["DDR5"],
+  "officialUrl": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7600x.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Raphael (Zen 4)",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 28250,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=AMD+Ryzen+5+7600X&id=5033",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 15236,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-7600X-Processor-Benchmarks-and-Specs.666273.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1965,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-7600X-Processor-Benchmarks-and-Specs.666273.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 13666,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-7600X-Processor-Benchmarks-and-Specs.666273.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 2517,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-7600X-Processor-Benchmarks-and-Specs.666273.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    }
+  }
+}

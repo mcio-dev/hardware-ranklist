@@ -1,0 +1,40 @@
+{
+  "id": "amd-radeon-hd-7660d-desktop",
+  "model": "HD 7660D",
+  "brand": "AMD",
+  "gen": "HD 7000 系列",
+  "series": 1,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Terascale 3"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1433,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7660D.90028.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 997,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7660D.90028.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 9109,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7660D.90028.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "nvidia-geforce-rtx-5070-ti",
+  "model": "RTX 5070 Ti",
+  "brand": "NVIDIA",
+  "gen": "RTX 50 系列",
+  "series": 5,
+  "platform": "desktop",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/",
+  "officialScope": "catalog",
+  "specs": {
+    "显存容量": "16 GB",
+    "架构": "Blackwell",
+    "显存类型": "GDDR7"
+  },
+  "scores": {
+    "steel-nomad": {
+      "value": 6967,
+      "publisher": "UL Solutions",
+      "method": "公开聚合分",
+      "url": "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%205070%20Ti+review",
+      "collected": "2026-12-17"
+    },
+    "3dmark11-graphics": {
+      "value": 84984,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-5070-Ti-Benchmarks-and-Specs.935685.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 27555,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-5070-Ti-Benchmarks-and-Specs.935685.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 29951,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-5070-Ti-Benchmarks-and-Specs.935685.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 70410,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-5070-Ti-Benchmarks-and-Specs.935685.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 66951,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-5070-Ti-Benchmarks-and-Specs.935685.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  },
+  "gpuType": "discrete"
+}

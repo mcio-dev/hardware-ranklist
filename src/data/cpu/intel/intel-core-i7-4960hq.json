@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-i7-4960hq",
+  "model": "Core i7-4960HQ",
+  "brand": "Intel",
+  "gen": "酷睿 4 代",
+  "series": 4,
+  "platform": "mobile",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/76088/intel-core-i74960hq-processor-6m-cache-up-to-3-80-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Haswell",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 632,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-4960HQ-Notebook-Processor.101124.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

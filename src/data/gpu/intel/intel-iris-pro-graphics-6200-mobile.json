@@ -1,0 +1,31 @@
+{
+  "id": "intel-iris-pro-graphics-6200-mobile",
+  "model": "Iris Pro Graphics 6200",
+  "brand": "Intel",
+  "gen": "Gen. 8 Broadwell",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 8 Broadwell"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 2766,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Pro-Graphics-6200.125593.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 1736.5,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Pro-Graphics-6200.125593.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

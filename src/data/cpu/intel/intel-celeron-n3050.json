@@ -1,0 +1,26 @@
+{
+  "id": "intel-celeron-n3050",
+  "model": "Celeron N3050",
+  "brand": "Intel",
+  "gen": "Celeron / Braswell",
+  "series": 6,
+  "platform": "mobile",
+  "memory": ["DDR3L"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/87257/intel-celeron-processor-n3050-2m-cache-up-to-2-16-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Braswell",
+    "核心 / 线程": "2/2"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 62.5,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-N3050-Notebook-Processor.146637.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 14,
+      "collected": "2026-12-17"
+    }
+  }
+}

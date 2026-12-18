@@ -1,0 +1,40 @@
+{
+  "id": "nvidia-geforce-gt-645m-mobile",
+  "model": "GT 645M",
+  "brand": "NVIDIA",
+  "gen": "GT 600 系列",
+  "series": 0.06,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Kepler"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1844.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-645M.81417.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 1151.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-645M.81417.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 11189,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-645M.81417.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

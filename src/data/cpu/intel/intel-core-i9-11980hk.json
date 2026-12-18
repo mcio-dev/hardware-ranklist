@@ -1,0 +1,49 @@
+{
+  "id": "intel-core-i9-11980hk",
+  "model": "Core i9-11980HK",
+  "brand": "Intel",
+  "gen": "酷睿 11 代",
+  "series": 11,
+  "platform": "mobile",
+  "memory": ["DDR4", "LPDDR4X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/213800/intel-core-i911980hk-processor-24m-cache-up-to-5-00-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Tiger Lake-HK",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2152,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-11980HK-Processor-Benchmarks-and-Specs.525584.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1559,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-11980HK-Processor-Benchmarks-and-Specs.525584.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 10923,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-11980HK-Processor-Benchmarks-and-Specs.525584.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 9970,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-11980HK-Processor-Benchmarks-and-Specs.525584.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

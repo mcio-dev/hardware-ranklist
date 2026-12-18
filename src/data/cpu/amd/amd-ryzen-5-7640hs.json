@@ -1,0 +1,50 @@
+{
+  "id": "amd-ryzen-5-7640hs",
+  "model": "Ryzen 5 7640HS",
+  "brand": "AMD",
+  "gen": "Zen 4",
+  "series": 4,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Phoenix-HS (Zen 4)",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1978,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-7640HS-Processor-Benchmarks-and-Specs.680924.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1715.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-7640HS-Processor-Benchmarks-and-Specs.680924.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 12554,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-7640HS-Processor-Benchmarks-and-Specs.680924.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 10789,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-7640HS-Processor-Benchmarks-and-Specs.680924.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

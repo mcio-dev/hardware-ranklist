@@ -1,0 +1,40 @@
+{
+  "id": "intel-iris-graphics-540-mobile",
+  "model": "Iris Graphics 540",
+  "brand": "Intel",
+  "gen": "Gen. 9 Skylake",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 9 Skylake"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 2211.5,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Graphics-540.149939.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 1448,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Graphics-540.149939.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 13568.5,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Graphics-540.149939.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

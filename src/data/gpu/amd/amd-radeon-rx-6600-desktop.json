@@ -1,0 +1,57 @@
+{
+  "id": "amd-radeon-rx-6600-desktop",
+  "model": "RX 6600",
+  "brand": "AMD",
+  "gen": "RX 6000 系列",
+  "series": 6,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Navi / RDNA2",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 31774,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6600-GPU-Benchmarks-and-Specs.582209.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 7979,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6600-GPU-Benchmarks-and-Specs.582209.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 1502.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6600-GPU-Benchmarks-and-Specs.582209.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 23366,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6600-GPU-Benchmarks-and-Specs.582209.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 63840,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6600-GPU-Benchmarks-and-Specs.582209.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

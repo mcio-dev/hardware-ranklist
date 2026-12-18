@@ -1,0 +1,24 @@
+{
+  "id": "amd-radeon-r7-m465-mobile",
+  "model": "R7 M465",
+  "brand": "AMD",
+  "gen": "GCN",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "fire-strike-graphics": {
+      "value": 1740,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R7-M465-GPU-Benchmarks-and-Specs.239396.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

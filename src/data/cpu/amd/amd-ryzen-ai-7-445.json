@@ -1,0 +1,50 @@
+{
+  "id": "amd-ryzen-ai-7-445",
+  "model": "Ryzen AI 7 445",
+  "brand": "AMD",
+  "gen": "Zen 5",
+  "series": 5,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gorgon Point (Zen 5)",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1723,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-7-445-Processor-Benchmarks-and-Specs.1197764.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1806,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-7-445-Processor-Benchmarks-and-Specs.1197764.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 10590,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-7-445-Processor-Benchmarks-and-Specs.1197764.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 10323.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-7-445-Processor-Benchmarks-and-Specs.1197764.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

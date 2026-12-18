@@ -1,0 +1,46 @@
+{
+  "id": "amd-ryzen-ai-9-hx-375",
+  "model": "Ryzen AI 9 HX 375",
+  "brand": "AMD",
+  "gen": "Zen 5",
+  "series": 5,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Strix Point-HX (Zen 5)",
+    "核心 / 线程": "12/24"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 3334,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-9-HX-375-Processor-Benchmarks-and-Specs.870100.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1988,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-9-HX-375-Processor-Benchmarks-and-Specs.870100.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 21812,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-9-HX-375-Processor-Benchmarks-and-Specs.870100.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 15220,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-9-HX-375-Processor-Benchmarks-and-Specs.870100.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

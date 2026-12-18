@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-i7-5960x",
+  "model": "Core i7-5960X",
+  "brand": "Intel",
+  "gen": "酷睿 5 代",
+  "series": 5,
+  "platform": "desktop",
+  "memory": ["DDR3L"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/82930/intel-core-i75960x-processor-extreme-edition-20m-cache-up-to-3-50-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Haswell-E",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1387,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-5960X-CPU-Benchmarks-and-Specs.240086.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "nvidia-geforce-gtx-980-desktop",
+  "model": "GTX 980",
+  "brand": "NVIDIA",
+  "gen": "GTX 900 系列",
+  "series": 0.09,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Maxwell",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 17604.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-980-Desktop.128942.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 12938,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-980-Desktop.128942.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    }
+  }
+}

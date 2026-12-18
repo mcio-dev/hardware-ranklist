@@ -1,0 +1,25 @@
+{
+  "id": "amd-ryzen-ai-9-hx-pro-475",
+  "model": "Ryzen AI 9 HX PRO 475",
+  "brand": "AMD",
+  "gen": "Zen 5",
+  "series": 5,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gorgon Point (Zen 5)",
+    "核心 / 线程": "12/24"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 14611,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-9-HX-PRO-475-Processor-Benchmarks-and-Specs.1198880.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "amd-ryzen-5-130",
+  "model": "Ryzen 5 130",
+  "brand": "AMD",
+  "gen": "Zen 3+",
+  "series": 3.5,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Rembrandt R (Zen 3+)",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 6111,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-130-Processor-Benchmarks-and-Specs.1149193.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

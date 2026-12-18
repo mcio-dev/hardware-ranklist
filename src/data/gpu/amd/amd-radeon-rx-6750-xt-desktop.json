@@ -1,0 +1,63 @@
+{
+  "id": "amd-radeon-rx-6750-xt-desktop",
+  "model": "RX 6750 XT",
+  "brand": "AMD",
+  "gen": "RX 6000 系列",
+  "series": 6,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Navi / RDNA2",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 48327,
+      "url": "https://www.notebookcheck.net/Sapphire-Nitro-Radeon-RX-6750-XT-desktop-GPU-in-review-Fast-1440p-graphics-card-with-a-massive-cooler.646307.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 13617,
+      "url": "https://www.notebookcheck.net/Sapphire-Nitro-Radeon-RX-6750-XT-desktop-GPU-in-review-Fast-1440p-graphics-card-with-a-massive-cooler.646307.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 12278,
+      "url": "https://www.notebookcheck.net/Sapphire-Nitro-Radeon-RX-6750-XT-desktop-GPU-in-review-Fast-1440p-graphics-card-with-a-massive-cooler.646307.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 2539,
+      "url": "https://www.notebookcheck.net/Sapphire-Nitro-Radeon-RX-6750-XT-desktop-GPU-in-review-Fast-1440p-graphics-card-with-a-massive-cooler.646307.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 37609,
+      "url": "https://www.notebookcheck.net/Sapphire-Nitro-Radeon-RX-6750-XT-desktop-GPU-in-review-Fast-1440p-graphics-card-with-a-massive-cooler.646307.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 58791,
+      "url": "https://www.notebookcheck.net/Sapphire-Nitro-Radeon-RX-6750-XT-desktop-GPU-in-review-Fast-1440p-graphics-card-with-a-massive-cooler.646307.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

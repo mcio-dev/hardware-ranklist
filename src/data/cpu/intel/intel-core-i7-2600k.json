@@ -1,0 +1,26 @@
+{
+  "id": "intel-core-i7-2600k",
+  "model": "Core i7-2600K",
+  "brand": "Intel",
+  "gen": "酷睿 2 代",
+  "series": 2,
+  "platform": "desktop",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Sandy Bridge",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 613.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-Desktop-2600K-Processor.88771.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

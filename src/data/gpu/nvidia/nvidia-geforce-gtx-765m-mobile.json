@@ -1,0 +1,41 @@
+{
+  "id": "nvidia-geforce-gtx-765m-mobile",
+  "model": "GTX 765M",
+  "brand": "NVIDIA",
+  "gen": "GTX 700 系列",
+  "series": 0.07,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Kepler",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 4019,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-765M.92907.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 13,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 2479,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-765M.92907.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 11,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 19624,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-765M.92907.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 12,
+      "collected": "2026-12-17"
+    }
+  }
+}

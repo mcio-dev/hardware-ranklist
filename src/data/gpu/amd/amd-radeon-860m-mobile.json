@@ -1,0 +1,64 @@
+{
+  "id": "amd-radeon-860m-mobile",
+  "model": "Radeon 860M",
+  "brand": "AMD",
+  "gen": "RDNA 3+",
+  "series": 5,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "RDNA 3+"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 11072,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-860M-Benchmarks-and-Specs.949852.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 22,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 2565,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-860M-Benchmarks-and-Specs.949852.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 23,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 2363.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-860M-Benchmarks-and-Specs.949852.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 12,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 474.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-860M-Benchmarks-and-Specs.949852.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 12,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 7131,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-860M-Benchmarks-and-Specs.949852.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 23,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 40809,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-860M-Benchmarks-and-Specs.949852.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

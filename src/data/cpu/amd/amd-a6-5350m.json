@@ -1,0 +1,26 @@
+{
+  "id": "amd-a6-5350m",
+  "model": "A6-5350M",
+  "brand": "AMD",
+  "gen": "Richland",
+  "series": 0,
+  "platform": "mobile",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Richland",
+    "核心 / 线程": "2/2"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 117.5,
+      "url": "https://www.notebookcheck.net/AMD-A-Series-A6-5350M-Notebook-Processor.89642.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

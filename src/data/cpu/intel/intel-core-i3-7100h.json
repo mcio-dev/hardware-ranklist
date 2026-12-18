@@ -1,0 +1,26 @@
+{
+  "id": "intel-core-i3-7100h",
+  "model": "Core i3-7100H",
+  "brand": "Intel",
+  "gen": "酷睿 7 代",
+  "series": 7,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/97126/intel-core-i37100h-processor-3m-cache-3-00-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Kaby Lake",
+    "核心 / 线程": "2/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 327.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i3-7100H-Notebook-Processor.189994.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

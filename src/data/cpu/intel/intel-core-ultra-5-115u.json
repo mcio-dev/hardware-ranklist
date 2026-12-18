@@ -1,0 +1,50 @@
+{
+  "id": "intel-core-ultra-5-115u",
+  "model": "Core Ultra 5 115U",
+  "brand": "Intel",
+  "gen": "Core Ultra 1 系列",
+  "series": 21,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Meteor Lake-P",
+    "核心 / 线程": "8/10"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 946,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-115U-Processor-Benchmarks-and-Specs.926773.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1520.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-115U-Processor-Benchmarks-and-Specs.926773.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 6050,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-115U-Processor-Benchmarks-and-Specs.926773.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 7424.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-115U-Processor-Benchmarks-and-Specs.926773.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

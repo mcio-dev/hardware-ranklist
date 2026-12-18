@@ -1,0 +1,26 @@
+{
+  "id": "intel-core-i7-4790",
+  "model": "Core i7-4790",
+  "brand": "Intel",
+  "gen": "酷睿 4 代",
+  "series": 4,
+  "platform": "desktop",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/80806/intel-core-i74790-processor-8m-cache-up-to-4-00-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Haswell",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 765,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-4790-SoC-Benchmarks-and-Specs.279044.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

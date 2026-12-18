@@ -1,0 +1,46 @@
+{
+  "id": "intel-core-i5-13500",
+  "model": "Core i5-13500",
+  "brand": "Intel",
+  "gen": "酷睿 13 代",
+  "series": 13,
+  "platform": "desktop",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/230580/intel-core-i513500-processor-24m-cache-up-to-4-80-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Raptor Lake",
+    "核心 / 线程": "14/20"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2405,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-13500-Processor-Benchmarks-and-Specs.937056.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1780,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-13500-Processor-Benchmarks-and-Specs.937056.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 14573,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-13500-Processor-Benchmarks-and-Specs.937056.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 10348,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-13500-Processor-Benchmarks-and-Specs.937056.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

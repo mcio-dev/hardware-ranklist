@@ -1,0 +1,55 @@
+{
+  "id": "intel-core-i9-11900k",
+  "model": "Core i9-11900K",
+  "brand": "Intel",
+  "gen": "酷睿 11 代",
+  "series": 11,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/212325/intel-core-i911900k-processor-16m-cache-up-to-5-30-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Rocket Lake",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 24886,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i9-11900K&id=3904",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 14747,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-11900K-Processor-Benchmarks-and-Specs.530280.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1636,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-11900K-Processor-Benchmarks-and-Specs.530280.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 13521,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-11900K-Processor-Benchmarks-and-Specs.530280.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 2379,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-11900K-Processor-Benchmarks-and-Specs.530280.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

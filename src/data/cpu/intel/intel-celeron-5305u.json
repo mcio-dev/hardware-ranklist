@@ -1,0 +1,25 @@
+{
+  "id": "intel-celeron-5305u",
+  "model": "Celeron 5305U",
+  "brand": "Intel",
+  "gen": "Celeron / Comet Lake-U",
+  "series": 7,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Comet Lake-U",
+    "核心 / 线程": "2/2"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 865,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-5305U-Processor-Benchmarks-and-Specs.1052468.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-i3-4020y",
+  "model": "Core i3-4020Y",
+  "brand": "Intel",
+  "gen": "酷睿 4 代",
+  "series": 4,
+  "platform": "mobile",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/76609/intel-core-i34020y-processor-3m-cache-1-50-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Haswell",
+    "核心 / 线程": "2/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 152,
+      "url": "https://www.notebookcheck.net/Intel-Core-i3-4020Y-Notebook-Processor.102734.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

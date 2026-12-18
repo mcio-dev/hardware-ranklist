@@ -1,0 +1,46 @@
+{
+  "id": "nvidia-geforce-rtx-2060-desktop-desktop",
+  "model": "RTX 2060",
+  "brand": "NVIDIA",
+  "gen": "RTX 20 系列",
+  "series": 2,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Turing",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 27162.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2060-Desktop-GPU.400716.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 7732,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2060-Desktop-GPU.400716.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 19338,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2060-Desktop-GPU.400716.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 33727,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2060-Desktop-GPU.400716.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

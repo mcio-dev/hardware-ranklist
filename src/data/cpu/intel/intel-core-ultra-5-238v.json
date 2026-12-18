@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-ultra-5-238v",
+  "model": "Core Ultra 5 238V",
+  "brand": "Intel",
+  "gen": "Core Ultra 2 系列",
+  "series": 22,
+  "platform": "mobile",
+  "memory": ["LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/240951/intel-core-ultra-5-processor-238v-8m-cache-up-to-4-70-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Lunar Lake",
+    "核心 / 线程": "8/8"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 10332,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-238V-Processor-Benchmarks-and-Specs.893263.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

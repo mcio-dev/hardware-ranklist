@@ -1,0 +1,50 @@
+{
+  "id": "intel-core-ultra-7-256v",
+  "model": "Core Ultra 7 256V",
+  "brand": "Intel",
+  "gen": "Core Ultra 2 系列",
+  "series": 22,
+  "platform": "mobile",
+  "memory": ["LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/240954/intel-core-ultra-7-processor-256v-12m-cache-up-to-4-80-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Lunar Lake",
+    "核心 / 线程": "8/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1597,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-256V-Processor-Benchmarks-and-Specs.892554.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1880,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-256V-Processor-Benchmarks-and-Specs.892554.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 10407,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-256V-Processor-Benchmarks-and-Specs.892554.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 10962,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-256V-Processor-Benchmarks-and-Specs.892554.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 10,
+      "collected": "2026-12-17"
+    }
+  }
+}

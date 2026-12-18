@@ -1,0 +1,25 @@
+{
+  "id": "intel-celeron-n2910",
+  "model": "Celeron N2910",
+  "brand": "Intel",
+  "gen": "Celeron / Bay Trail-M",
+  "series": 4,
+  "platform": "mobile",
+  "memory": ["DDR3L"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/76752/intel-celeron-processor-n2910-2m-cache-1-60-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Bay Trail-M",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 97,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-N2910-Notebook-Processor.101602.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

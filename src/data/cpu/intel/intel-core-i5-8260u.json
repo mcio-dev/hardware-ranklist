@@ -1,0 +1,46 @@
+{
+  "id": "intel-core-i5-8260u",
+  "model": "Core i5-8260U",
+  "brand": "Intel",
+  "gen": "酷睿 8 代",
+  "series": 8,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/198389/intel-core-i58260u-processor-6m-cache-up-to-3-90-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Coffee Lake",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 627,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-8260U-Processor-Benchmarks-and-Specs.668667.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 629,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-8260U-Processor-Benchmarks-and-Specs.668667.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 3028,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-8260U-Processor-Benchmarks-and-Specs.668667.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 4350,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-8260U-Processor-Benchmarks-and-Specs.668667.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

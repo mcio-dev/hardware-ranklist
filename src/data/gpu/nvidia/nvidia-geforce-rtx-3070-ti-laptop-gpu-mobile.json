@@ -1,0 +1,63 @@
+{
+  "id": "nvidia-geforce-rtx-3070-ti-laptop-gpu-mobile",
+  "model": "RTX 3070 Ti Laptop",
+  "brand": "NVIDIA",
+  "gen": "RTX 30 系列",
+  "series": 3,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Ampere",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 36969.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3070-Ti-Laptop-GPU-GPU-Benchmarks-and-Specs.588958.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 36,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 10462,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3070-Ti-Laptop-GPU-GPU-Benchmarks-and-Specs.588958.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 37,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 11406,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3070-Ti-Laptop-GPU-GPU-Benchmarks-and-Specs.588958.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 2561,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3070-Ti-Laptop-GPU-GPU-Benchmarks-and-Specs.588958.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 27776,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3070-Ti-Laptop-GPU-GPU-Benchmarks-and-Specs.588958.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 37,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 50062,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3070-Ti-Laptop-GPU-GPU-Benchmarks-and-Specs.588958.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

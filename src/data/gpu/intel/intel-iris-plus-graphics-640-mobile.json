@@ -1,0 +1,40 @@
+{
+  "id": "intel-iris-plus-graphics-640-mobile",
+  "model": "Iris Plus Graphics 640",
+  "brand": "Intel",
+  "gen": "Gen. 9.5 Kaby Lake",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 9.5 Kaby Lake"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 2379,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Plus-Graphics-640.190371.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 1393.5,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Plus-Graphics-640.190371.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 14117.5,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Plus-Graphics-640.190371.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

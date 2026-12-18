@@ -1,0 +1,50 @@
+{
+  "id": "intel-core-ultra-9-386h",
+  "model": "Core Ultra 9 386H",
+  "brand": "Intel",
+  "gen": "Core Ultra 3 系列",
+  "series": 23,
+  "platform": "mobile",
+  "memory": ["LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/245529/intel-core-ultra-9-processor-386h-18m-cache-up-to-4-90-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Panther Lake",
+    "核心 / 线程": "16/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 3277,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-9-386H-Processor-Benchmarks-and-Specs.1196560.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 11,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2084,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-9-386H-Processor-Benchmarks-and-Specs.1196560.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 11,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 20841,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-9-386H-Processor-Benchmarks-and-Specs.1196560.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 11,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 16849,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-9-386H-Processor-Benchmarks-and-Specs.1196560.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 12,
+      "collected": "2026-12-17"
+    }
+  }
+}

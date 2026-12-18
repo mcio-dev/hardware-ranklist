@@ -1,0 +1,50 @@
+{
+  "id": "intel-core-i9-10980hk",
+  "model": "Core i9-10980HK",
+  "brand": "Intel",
+  "gen": "酷睿 10 代",
+  "series": 10,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/201838/intel-core-i910980hk-processor-16m-cache-up-to-5-30-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Comet Lake-H",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1737,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-10980HK-Processor-Benchmarks-and-Specs.452737.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 15,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1287,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-10980HK-Processor-Benchmarks-and-Specs.452737.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 10590.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-10980HK-Processor-Benchmarks-and-Specs.452737.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 7891.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-10980HK-Processor-Benchmarks-and-Specs.452737.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "intel-core-i7-9750h",
+  "model": "Core i7-9750H",
+  "brand": "Intel",
+  "gen": "酷睿 9 代",
+  "series": 9,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/191045/intel-core-i79750h-processor-12m-cache-up-to-4-50-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Coffee Lake-H",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1188,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-9750H-Processor-Benchmarks-and-Specs.416733.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 85,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 5907,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-9750H-Processor-Benchmarks-and-Specs.416733.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

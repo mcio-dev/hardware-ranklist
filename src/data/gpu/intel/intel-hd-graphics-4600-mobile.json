@@ -1,0 +1,40 @@
+{
+  "id": "intel-hd-graphics-4600-mobile",
+  "model": "HD Graphics 4600",
+  "brand": "Intel",
+  "gen": "Gen. 7.5 Haswell",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 7.5 Haswell"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 910.5,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-4600.86106.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 26,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 643,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-4600.86106.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 25,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 7362,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-4600.86106.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 14,
+      "collected": "2026-12-17"
+    }
+  }
+}

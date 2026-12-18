@@ -1,0 +1,64 @@
+{
+  "id": "intel-iris-xe-graphics-g7-80eus-mobile",
+  "model": "Iris Xe Graphics G7 80EUs",
+  "brand": "Intel",
+  "gen": "Gen. 11 Ice Lake",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 11 Ice Lake"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 5337.5,
+      "url": "https://www.notebookcheck.net/Intel-Tiger-Lake-U-Xe-Graphics-G7-80EUs-GPU-Benchmarks-and-Specs.466209.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 112,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 1181,
+      "url": "https://www.notebookcheck.net/Intel-Tiger-Lake-U-Xe-Graphics-G7-80EUs-GPU-Benchmarks-and-Specs.466209.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 111,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 1184,
+      "url": "https://www.notebookcheck.net/Intel-Tiger-Lake-U-Xe-Graphics-G7-80EUs-GPU-Benchmarks-and-Specs.466209.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 155,
+      "url": "https://www.notebookcheck.net/Intel-Tiger-Lake-U-Xe-Graphics-G7-80EUs-GPU-Benchmarks-and-Specs.466209.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 4048,
+      "url": "https://www.notebookcheck.net/Intel-Tiger-Lake-U-Xe-Graphics-G7-80EUs-GPU-Benchmarks-and-Specs.466209.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 114,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 26011,
+      "url": "https://www.notebookcheck.net/Intel-Tiger-Lake-U-Xe-Graphics-G7-80EUs-GPU-Benchmarks-and-Specs.466209.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    }
+  }
+}

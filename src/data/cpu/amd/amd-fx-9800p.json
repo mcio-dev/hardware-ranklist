@@ -1,0 +1,25 @@
+{
+  "id": "amd-fx-9800p",
+  "model": "FX-9800P",
+  "brand": "AMD",
+  "gen": "Bristol Ridge",
+  "series": 0.5,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Bristol Ridge",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 236,
+      "url": "https://www.notebookcheck.net/AMD-Bristol-Ridge-FX-9800P-Notebook-Processor.181435.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

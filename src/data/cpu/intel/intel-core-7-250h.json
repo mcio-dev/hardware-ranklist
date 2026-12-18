@@ -1,0 +1,47 @@
+{
+  "id": "intel-core-7-250h",
+  "model": "Core 7 250H",
+  "brand": "Intel",
+  "gen": "Core 2 系列",
+  "series": 19,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/241651/intel-core-7-processor-250h-24m-cache-up-to-5-40-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Raptor Lake-H Refresh",
+    "核心 / 线程": "14/20"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 3147,
+      "url": "https://www.notebookcheck.net/Intel-Core-7-250H-Processor-Benchmarks-and-Specs.936248.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1931,
+      "url": "https://www.notebookcheck.net/Intel-Core-7-250H-Processor-Benchmarks-and-Specs.936248.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 16561,
+      "url": "https://www.notebookcheck.net/Intel-Core-7-250H-Processor-Benchmarks-and-Specs.936248.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 12521,
+      "url": "https://www.notebookcheck.net/Intel-Core-7-250H-Processor-Benchmarks-and-Specs.936248.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

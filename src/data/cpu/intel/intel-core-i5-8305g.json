@@ -1,0 +1,32 @@
+{
+  "id": "intel-core-i5-8305g",
+  "model": "Core i5-8305G",
+  "brand": "Intel",
+  "gen": "酷睿 8 代",
+  "series": 8,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/130408/intel-core-i58305g-processor-with-radeon-rx-vega-m-gl-graphics-6m-cache-up-to-3-80-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Kaby Lake-G",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 710,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-8305G-SoC.279032.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 3822,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-8305G-SoC.279032.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

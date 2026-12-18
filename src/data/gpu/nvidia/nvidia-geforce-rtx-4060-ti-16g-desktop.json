@@ -1,0 +1,59 @@
+{
+  "id": "nvidia-geforce-rtx-4060-ti-16g-desktop",
+  "model": "RTX 4060 Ti 16G",
+  "brand": "NVIDIA",
+  "gen": "RTX 40 系列",
+  "series": 4,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Ada Lovelace",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 43112,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4060-Ti-16G-Benchmarks-and-Specs.806215.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 13359,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4060-Ti-16G-Benchmarks-and-Specs.806215.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 13805,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4060-Ti-16G-Benchmarks-and-Specs.806215.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 2905,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4060-Ti-16G-Benchmarks-and-Specs.806215.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 32275,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4060-Ti-16G-Benchmarks-and-Specs.806215.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 66993,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4060-Ti-16G-Benchmarks-and-Specs.806215.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "nvidia-geforce-rtx-5070-ti-laptop",
+  "model": "RTX 5070 Ti Laptop",
+  "brand": "NVIDIA",
+  "gen": "RTX 50 系列",
+  "series": 5,
+  "platform": "mobile",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/laptops/50-series/",
+  "officialScope": "catalog",
+  "specs": {
+    "显存容量": "12 GB",
+    "架构": "Blackwell",
+    "显存类型": "GDDR7"
+  },
+  "scores": {
+    "time-spy": {
+      "value": 17021,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5070-Ti-Laptop-Benchmarks-and-Specs.934945.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 19,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 17745,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5070-Ti-Laptop-Benchmarks-and-Specs.934945.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 3884.5,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5070-Ti-Laptop-Benchmarks-and-Specs.934945.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 14,
+      "collected": "2026-12-17"
+    },
+    "3dmark11-graphics": {
+      "value": 55691,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5070-Ti-Laptop-Benchmarks-and-Specs.934945.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 17,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 43581,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5070-Ti-Laptop-Benchmarks-and-Specs.934945.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 19,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 65214,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5070-Ti-Laptop-Benchmarks-and-Specs.934945.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  },
+  "gpuType": "discrete"
+}

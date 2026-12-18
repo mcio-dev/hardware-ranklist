@@ -1,0 +1,48 @@
+{
+  "id": "intel-uhd-graphics-615-mobile",
+  "model": "UHD Graphics 615",
+  "brand": "Intel",
+  "gen": "Gen. 9 Amber Lake",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 9 Amber Lake"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1221,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-615-GPU.317064.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 10,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 242.5,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-615-GPU.317064.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 819,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-615-GPU.317064.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 11,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 6601.5,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-615-GPU.317064.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

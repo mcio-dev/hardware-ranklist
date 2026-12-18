@@ -1,0 +1,49 @@
+{
+  "id": "nvidia-geforce-rtx-3080-ti-desktop",
+  "model": "RTX 3080 Ti",
+  "brand": "NVIDIA",
+  "gen": "RTX 30 系列",
+  "series": 3,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Ampere",
+    "显存类型": "GDDR6X"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 60980,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3080-Ti-GPU-Benchmarks-and-Specs.549285.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 19224,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3080-Ti-GPU-Benchmarks-and-Specs.549285.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 47113,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3080-Ti-GPU-Benchmarks-and-Specs.549285.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 66856,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3080-Ti-GPU-Benchmarks-and-Specs.549285.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

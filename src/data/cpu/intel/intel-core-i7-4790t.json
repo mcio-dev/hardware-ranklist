@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-i7-4790t",
+  "model": "Core i7-4790T",
+  "brand": "Intel",
+  "gen": "酷睿 4 代",
+  "series": 4,
+  "platform": "desktop",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/80809/intel-core-i74790t-processor-8m-cache-up-to-3-90-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Haswell",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 674,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-4790T-Desktop-CPU-Benchmarks-and-Specs.448665.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

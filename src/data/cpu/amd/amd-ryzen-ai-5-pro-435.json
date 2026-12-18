@@ -1,0 +1,26 @@
+{
+  "id": "amd-ryzen-ai-5-pro-435",
+  "model": "Ryzen AI 5 PRO 435",
+  "brand": "AMD",
+  "gen": "Zen 5",
+  "series": 5,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gorgon Point (Zen 5)",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 9518,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-5-PRO-435-Processor-Benchmarks-and-Specs.1198885.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

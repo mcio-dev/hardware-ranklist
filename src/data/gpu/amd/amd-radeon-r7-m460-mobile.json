@@ -1,0 +1,38 @@
+{
+  "id": "amd-radeon-r7-m460-mobile",
+  "model": "R7 M460",
+  "brand": "AMD",
+  "gen": "GCN",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 2139,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R7-M460.160121.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 1177,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R7-M460.160121.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 8587,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R7-M460.160121.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

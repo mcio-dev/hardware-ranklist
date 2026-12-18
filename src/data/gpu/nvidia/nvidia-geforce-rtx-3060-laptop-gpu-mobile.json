@@ -1,0 +1,63 @@
+{
+  "id": "nvidia-geforce-rtx-3060-laptop-gpu-mobile",
+  "model": "RTX 3060 Laptop",
+  "brand": "NVIDIA",
+  "gen": "RTX 30 系列",
+  "series": 3,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Ampere",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 27419,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3060-Mobile-GPU-Benchmarks-and-Specs.497453.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 43,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 8222,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3060-Mobile-GPU-Benchmarks-and-Specs.497453.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 49,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 8440,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3060-Mobile-GPU-Benchmarks-and-Specs.497453.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 1882,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3060-Mobile-GPU-Benchmarks-and-Specs.497453.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 20609,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3060-Mobile-GPU-Benchmarks-and-Specs.497453.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 49,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 47118,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3060-Mobile-GPU-Benchmarks-and-Specs.497453.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

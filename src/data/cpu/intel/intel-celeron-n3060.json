@@ -1,0 +1,26 @@
+{
+  "id": "intel-celeron-n3060",
+  "model": "Celeron N3060",
+  "brand": "Intel",
+  "gen": "Celeron / Braswell",
+  "series": 6,
+  "platform": "mobile",
+  "memory": ["DDR3L"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/91832/intel-celeron-processor-n3060-2m-cache-up-to-2-48-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Braswell",
+    "核心 / 线程": "2/2"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 72.5,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-N3060-Notebook-Processor-Benchmarks-and-Specs.169390.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

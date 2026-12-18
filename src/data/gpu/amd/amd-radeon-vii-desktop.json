@@ -1,0 +1,39 @@
+{
+  "id": "amd-radeon-vii-desktop",
+  "model": "VII",
+  "brand": "AMD",
+  "gen": "Vega",
+  "series": 2,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Vega",
+    "显存类型": "HBM2"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 37881,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-VII-Desktop-GPU-Review.411864.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 27448.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-VII-Desktop-GPU-Review.411864.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 35659,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-VII-Desktop-GPU-Review.411864.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

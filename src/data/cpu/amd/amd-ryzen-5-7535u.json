@@ -1,0 +1,50 @@
+{
+  "id": "amd-ryzen-5-7535u",
+  "model": "Ryzen 5 7535U",
+  "brand": "AMD",
+  "gen": "Zen 3+",
+  "series": 3.5,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Rembrandt R (Zen 3+)",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1330,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-7535U-Processor-Benchmarks-and-Specs.682000.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1414,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-7535U-Processor-Benchmarks-and-Specs.682000.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 8591,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-7535U-Processor-Benchmarks-and-Specs.682000.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 7462.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-7535U-Processor-Benchmarks-and-Specs.682000.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

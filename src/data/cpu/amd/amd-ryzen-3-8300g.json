@@ -1,0 +1,26 @@
+{
+  "id": "amd-ryzen-3-8300g",
+  "model": "Ryzen 3 8300G",
+  "brand": "AMD",
+  "gen": "Zen 4",
+  "series": 4,
+  "platform": "desktop",
+  "memory": ["DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Phoenix 2 (Zen 4 / Zen 4c)",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 7431,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-3-8300G-Processor-Benchmarks-and-Specs.1469391.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

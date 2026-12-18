@@ -1,0 +1,40 @@
+{
+  "id": "amd-radeon-r7-m265-mobile",
+  "model": "R7 M265",
+  "brand": "AMD",
+  "gen": "GCN",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1882,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R7-M265.109394.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 1336,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R7-M265.109394.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 8876,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R7-M265.109394.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "amd-ryzen-9-7940hx",
+  "model": "Ryzen 9 7940HX",
+  "brand": "AMD",
+  "gen": "Zen 4",
+  "series": 4,
+  "platform": "mobile",
+  "memory": ["DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Dragon Range-HX (Zen 4)",
+    "核心 / 线程": "16/32"
+  },
+  "scores": {
+    "r23-single": {
+      "value": 1807,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-7940HX-Processor-Benchmarks-and-Specs.825457.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 29400,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-7940HX-Processor-Benchmarks-and-Specs.825457.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 16094,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-7940HX-Processor-Benchmarks-and-Specs.825457.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-i3-6157u",
+  "model": "Core i3-6157U",
+  "brand": "Intel",
+  "gen": "酷睿 6 代",
+  "series": 6,
+  "platform": "mobile",
+  "memory": ["DDR3L", "DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/96484/intel-core-i36157u-processor-3m-cache-2-40-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Skylake",
+    "核心 / 线程": "2/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 242,
+      "url": "https://www.notebookcheck.net/Intel-Core-i3-6157U-Laptop-Processor.190742.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

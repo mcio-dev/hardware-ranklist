@@ -1,0 +1,41 @@
+{
+  "id": "amd-radeon-r9-290x-desktop",
+  "model": "R9 290X",
+  "brand": "AMD",
+  "gen": "GCN",
+  "series": 2,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 16167.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R9-290X.105758.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 11717,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R9-290X.105758.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 32271,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R9-290X.105758.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

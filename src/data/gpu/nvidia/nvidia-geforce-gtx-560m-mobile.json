@@ -1,0 +1,33 @@
+{
+  "id": "nvidia-geforce-gtx-560m-mobile",
+  "model": "GTX 560M",
+  "brand": "NVIDIA",
+  "gen": "GTX 500 系列",
+  "series": 0.05,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Fermi",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1820,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-560M.48313.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 11,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 15327,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-560M.48313.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 11,
+      "collected": "2026-12-17"
+    }
+  }
+}

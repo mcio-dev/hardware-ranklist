@@ -1,0 +1,26 @@
+{
+  "id": "amd-a12-9700p",
+  "model": "A12-9700P",
+  "brand": "AMD",
+  "gen": "Bristol Ridge",
+  "series": 0.5,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Bristol Ridge",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 225.5,
+      "url": "https://www.notebookcheck.net/AMD-Bristol-Ridge-A12-9700P-Notebook-Processor.182724.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

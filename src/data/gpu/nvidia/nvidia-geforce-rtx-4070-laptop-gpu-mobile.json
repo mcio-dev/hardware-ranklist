@@ -1,0 +1,65 @@
+{
+  "id": "nvidia-geforce-rtx-4070-laptop-gpu-mobile",
+  "model": "RTX 4070 Laptop",
+  "brand": "NVIDIA",
+  "gen": "RTX 40 系列",
+  "series": 4,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Ada Lovelace",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 41302,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4070-Laptop-GPU-Benchmarks-and-Specs.675690.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 67,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 11959.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4070-Laptop-GPU-Benchmarks-and-Specs.675690.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 70,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 12189,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4070-Laptop-GPU-Benchmarks-and-Specs.675690.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 2638,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4070-Laptop-GPU-Benchmarks-and-Specs.675690.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 21,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 30051,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4070-Laptop-GPU-Benchmarks-and-Specs.675690.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 71,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 57499,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4070-Laptop-GPU-Benchmarks-and-Specs.675690.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 14,
+      "collected": "2026-12-17"
+    }
+  }
+}

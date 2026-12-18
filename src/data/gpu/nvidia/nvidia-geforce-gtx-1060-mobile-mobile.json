@@ -1,0 +1,49 @@
+{
+  "id": "nvidia-geforce-gtx-1060-mobile-mobile",
+  "model": "GTX 1060 Mobile",
+  "brand": "NVIDIA",
+  "gen": "GTX 10 系列",
+  "series": 0.1,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Pascal",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 14693,
+      "url": "https://www.notebookcheck.net/Mobile-NVIDIA-GeForce-GTX-1060-Laptop-Benchmarks-and-Specs.169547.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 77,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 3580.5,
+      "url": "https://www.notebookcheck.net/Mobile-NVIDIA-GeForce-GTX-1060-Laptop-Benchmarks-and-Specs.169547.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 20,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 11558,
+      "url": "https://www.notebookcheck.net/Mobile-NVIDIA-GeForce-GTX-1060-Laptop-Benchmarks-and-Specs.169547.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 77,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 26152,
+      "url": "https://www.notebookcheck.net/Mobile-NVIDIA-GeForce-GTX-1060-Laptop-Benchmarks-and-Specs.169547.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 10,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-i5-11500h",
+  "model": "Core i5-11500H",
+  "brand": "Intel",
+  "gen": "酷睿 11 代",
+  "series": 11,
+  "platform": "mobile",
+  "memory": ["DDR4", "LPDDR4X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/213804/intel-core-i511500h-processor-12m-cache-up-to-4-60-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Tiger Lake H45",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 7810,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-11500H-Processor-Benchmarks-and-Specs.539139.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

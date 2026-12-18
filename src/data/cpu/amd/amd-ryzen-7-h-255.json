@@ -1,0 +1,50 @@
+{
+  "id": "amd-ryzen-7-h-255",
+  "model": "Ryzen 7 H 255",
+  "brand": "AMD",
+  "gen": "Zen 4",
+  "series": 4,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Hawk Point-H (Zen 4)",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2551,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-H-255-Processor-Benchmarks-and-Specs.1078337.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1707.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-H-255-Processor-Benchmarks-and-Specs.1078337.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 16136.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-H-255-Processor-Benchmarks-and-Specs.1078337.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 12670,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-H-255-Processor-Benchmarks-and-Specs.1078337.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

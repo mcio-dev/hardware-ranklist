@@ -1,0 +1,48 @@
+{
+  "id": "intel-uhd-graphics-xe-16eus-mobile",
+  "model": "UHD Graphics Xe 16EUs",
+  "brand": "Intel",
+  "gen": "Gen. 12",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 12"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1654,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-Xe-16EUs-GPU-Benchmarks-and-Specs.559668.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 348,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-Xe-16EUs-GPU-Benchmarks-and-Specs.559668.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 1203,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-Xe-16EUs-GPU-Benchmarks-and-Specs.559668.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 12452,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-Xe-16EUs-GPU-Benchmarks-and-Specs.559668.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

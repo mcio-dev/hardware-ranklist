@@ -1,0 +1,40 @@
+{
+  "id": "amd-radeon-r7-384-cores-kaveri-desktop-desktop",
+  "model": "R7 384 Cores (Kaveri Desktop)",
+  "brand": "AMD",
+  "gen": "GCN",
+  "series": 2,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1987.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R7-384-Cores-Kaveri-Desktop.113341.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 1405.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R7-384-Cores-Kaveri-Desktop.113341.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 9937.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R7-384-Cores-Kaveri-Desktop.113341.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

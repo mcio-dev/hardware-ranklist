@@ -1,0 +1,56 @@
+{
+  "id": "intel-core-i9-14900hx",
+  "model": "Core i9-14900HX",
+  "brand": "Intel",
+  "gen": "酷睿 14 代",
+  "series": 14,
+  "platform": "mobile",
+  "memory": ["DDR5"],
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Raptor Lake-HX Refresh",
+    "核心 / 线程": "24/32"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 43466,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i9-14900HX&id=5867",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 30055,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-14900HX-Processor-Benchmarks-and-Specs.790520.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 36,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2181.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-14900HX-Processor-Benchmarks-and-Specs.790520.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 36,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 17606.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-14900HX-Processor-Benchmarks-and-Specs.790520.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 36,
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 4574,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-14900HX-Processor-Benchmarks-and-Specs.790520.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 36,
+      "collected": "2026-12-17"
+    }
+  }
+}

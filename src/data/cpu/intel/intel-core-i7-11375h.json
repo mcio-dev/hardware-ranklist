@@ -1,0 +1,46 @@
+{
+  "id": "intel-core-i7-11375h",
+  "model": "Core i7-11375H",
+  "brand": "Intel",
+  "gen": "酷睿 11 代",
+  "series": 11,
+  "platform": "mobile",
+  "memory": ["DDR4", "LPDDR4X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/197384/intel-core-i711375h-processor-12m-cache-up-to-5-00-ghz-with-ipu/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Tiger Lake-H35",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 929,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11375H-Processor-Benchmarks-and-Specs.514507.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1578,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11375H-Processor-Benchmarks-and-Specs.514507.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 6663,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11375H-Processor-Benchmarks-and-Specs.514507.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 6381,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11375H-Processor-Benchmarks-and-Specs.514507.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "nvidia-geforce-gtx-670m-mobile",
+  "model": "GTX 670M",
+  "brand": "NVIDIA",
+  "gen": "GTX 600 系列",
+  "series": 0.06,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Fermi",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 2698,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-670M.72197.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 1950,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-670M.72197.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 19451.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-670M.72197.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    }
+  }
+}

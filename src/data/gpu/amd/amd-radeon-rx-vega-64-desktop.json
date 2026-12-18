@@ -1,0 +1,41 @@
+{
+  "id": "amd-radeon-rx-vega-64-desktop",
+  "model": "RX Vega 64",
+  "brand": "AMD",
+  "gen": "Vega",
+  "series": 5,
+  "platform": "desktop",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Vega",
+    "显存类型": "HBM2"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 30823.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-Vega-64-GPU-Benchmarks-and-Specs.318638.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 14,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 22501,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-Vega-64-GPU-Benchmarks-and-Specs.318638.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 16,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 36216,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-Vega-64-GPU-Benchmarks-and-Specs.318638.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 13,
+      "collected": "2026-12-17"
+    }
+  }
+}

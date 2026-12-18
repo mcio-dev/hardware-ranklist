@@ -1,0 +1,40 @@
+{
+  "id": "amd-radeon-r9-m370x-mobile",
+  "model": "R9 M370X",
+  "brand": "AMD",
+  "gen": "GCN 1.0",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN 1.0",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 3637.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R9-M370X.142763.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 2419,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R9-M370X.142763.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 18481,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R9-M370X.142763.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

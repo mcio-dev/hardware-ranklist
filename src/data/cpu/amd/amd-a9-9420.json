@@ -1,0 +1,26 @@
+{
+  "id": "amd-a9-9420",
+  "model": "A9-9420",
+  "brand": "AMD",
+  "gen": "Stoney Ridge",
+  "series": 0.5,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Stoney Ridge",
+    "核心 / 线程": "2/2"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 134,
+      "url": "https://www.notebookcheck.net/AMD-A9-9420-SoC-Benchmarks-and-Specs.232620.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

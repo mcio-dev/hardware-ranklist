@@ -1,0 +1,64 @@
+{
+  "id": "amd-radeon-rx-6950-xt-desktop",
+  "model": "RX 6950 XT",
+  "brand": "AMD",
+  "gen": "RX 6000 系列",
+  "series": 6,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Navi / RDNA2",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 73975,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6950-XT-GPU-Benchmarks-and-Specs.658595.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 22289,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6950-XT-GPU-Benchmarks-and-Specs.658595.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 20932,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6950-XT-GPU-Benchmarks-and-Specs.658595.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 4450.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6950-XT-GPU-Benchmarks-and-Specs.658595.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 59672,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6950-XT-GPU-Benchmarks-and-Specs.658595.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 58458.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6950-XT-GPU-Benchmarks-and-Specs.658595.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

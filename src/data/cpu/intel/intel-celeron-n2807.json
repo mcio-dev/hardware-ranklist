@@ -1,0 +1,25 @@
+{
+  "id": "intel-celeron-n2807",
+  "model": "Celeron N2807",
+  "brand": "Intel",
+  "gen": "Celeron / Bay Trail-M",
+  "series": 4,
+  "platform": "mobile",
+  "memory": ["DDR3L"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/81072/intel-celeron-processor-n2807-1m-cache-up-to-2-16-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Bay Trail-M",
+    "核心 / 线程": "2/2"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 65,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-N2807-Notebook-Processor.112083.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

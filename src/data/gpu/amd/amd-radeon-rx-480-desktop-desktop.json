@@ -1,0 +1,38 @@
+{
+  "id": "amd-radeon-rx-480-desktop-desktop",
+  "model": "RX 480",
+  "brand": "AMD",
+  "gen": "RX 400 系列",
+  "series": 4,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Polaris",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 17919,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-480-Review-The-fastest-Polaris-desktop-card-at-launch.168250.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 12186,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-480-Review-The-fastest-Polaris-desktop-card-at-launch.168250.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 36954,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-480-Review-The-fastest-Polaris-desktop-card-at-launch.168250.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

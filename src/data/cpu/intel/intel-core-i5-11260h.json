@@ -1,0 +1,32 @@
+{
+  "id": "intel-core-i5-11260h",
+  "model": "Core i5-11260H",
+  "brand": "Intel",
+  "gen": "酷睿 11 代",
+  "series": 11,
+  "platform": "mobile",
+  "memory": ["DDR4", "LPDDR4X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/213806/intel-core-i511260h-processor-12m-cache-up-to-4-40-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Tiger Lake-H",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "r23-multi": {
+      "value": 8990,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-11260H-Processor-Benchmarks-and-Specs.526880.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 7339,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-11260H-Processor-Benchmarks-and-Specs.526880.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

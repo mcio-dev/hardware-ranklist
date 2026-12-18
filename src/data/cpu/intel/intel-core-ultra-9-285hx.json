@@ -1,0 +1,56 @@
+{
+  "id": "intel-core-ultra-9-285hx",
+  "model": "Core Ultra 9 285HX",
+  "brand": "Intel",
+  "gen": "Core Ultra 2 系列",
+  "series": 22,
+  "platform": "mobile",
+  "memory": ["DDR5"],
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/242297/intel-core-ultra-9-processor-285hx-36m-cache-up-to-5-50-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Arrow Lake-HX",
+    "核心 / 线程": "24/24"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 56218,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+Ultra+9+285HX&id=6608",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 36429.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-9-285HX-Processor-Benchmarks-and-Specs.943081.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2187.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-9-285HX-Processor-Benchmarks-and-Specs.943081.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 19479,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-9-285HX-Processor-Benchmarks-and-Specs.943081.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 5656.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-9-285HX-Processor-Benchmarks-and-Specs.943081.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    }
+  }
+}

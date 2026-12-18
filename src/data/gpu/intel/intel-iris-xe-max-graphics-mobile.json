@@ -1,0 +1,47 @@
+{
+  "id": "intel-iris-xe-max-graphics-mobile",
+  "model": "Iris Xe MAX Graphics",
+  "brand": "Intel",
+  "gen": "Gen. 12 Xe",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 12 Xe"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 8214,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Xe-MAX-DG1-Mobile-GPU.439516.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 1743,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Xe-MAX-DG1-Mobile-GPU.439516.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 6333,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Xe-MAX-DG1-Mobile-GPU.439516.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 22466,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Xe-MAX-DG1-Mobile-GPU.439516.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

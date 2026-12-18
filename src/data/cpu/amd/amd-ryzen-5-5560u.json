@@ -1,0 +1,46 @@
+{
+  "id": "amd-ryzen-5-5560u",
+  "model": "Ryzen 5 5560U",
+  "brand": "AMD",
+  "gen": "Zen 3",
+  "series": 3,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Cezanne-U (Zen 3)",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1280,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-5560U-Processor-Benchmarks-and-Specs.765440.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1260,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-5560U-Processor-Benchmarks-and-Specs.765440.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 7667,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-5560U-Processor-Benchmarks-and-Specs.765440.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 6723,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-5560U-Processor-Benchmarks-and-Specs.765440.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

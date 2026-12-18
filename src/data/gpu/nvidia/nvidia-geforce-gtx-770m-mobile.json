@@ -1,0 +1,41 @@
+{
+  "id": "nvidia-geforce-gtx-770m-mobile",
+  "model": "GTX 770M",
+  "brand": "NVIDIA",
+  "gen": "GTX 700 系列",
+  "series": 0.07,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Kepler",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 4889,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-770M.88995.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 3347,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-770M.88995.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 22486,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-770M.88995.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    }
+  }
+}

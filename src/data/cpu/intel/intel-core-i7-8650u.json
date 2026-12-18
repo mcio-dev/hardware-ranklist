@@ -1,0 +1,33 @@
+{
+  "id": "intel-core-i7-8650u",
+  "model": "Core i7-8650U",
+  "brand": "Intel",
+  "gen": "酷睿 8 代",
+  "series": 8,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/124968/intel-core-i78650u-processor-8m-cache-up-to-4-20-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Kaby Lake Refresh",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 605,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-8650U-SoC-Benchmarks-and-Specs.242726.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 19,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 3753,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-8650U-SoC-Benchmarks-and-Specs.242726.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

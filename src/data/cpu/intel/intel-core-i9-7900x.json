@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-i9-7900x",
+  "model": "Core i9-7900X",
+  "brand": "Intel",
+  "gen": "酷睿 7 代",
+  "series": 7,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/123613/intel-core-i97900x-xseries-processor-13-75m-cache-up-to-4-30-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Skylake-X",
+    "核心 / 线程": "10/20"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2148,
+      "url": "https://www.notebookcheck.net/Skylake-X-Top-Model-Intel-Core-i9-7900X-Review.240010.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

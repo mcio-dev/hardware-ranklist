@@ -1,0 +1,32 @@
+{
+  "id": "amd-radeon-hd-6490m-mobile",
+  "model": "HD 6490M",
+  "brand": "AMD",
+  "gen": "HD 6000 系列",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Terascale 2"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 601,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-6490M.43843.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 5571,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-6490M.43843.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

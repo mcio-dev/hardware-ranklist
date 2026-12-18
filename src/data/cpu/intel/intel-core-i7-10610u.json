@@ -1,0 +1,49 @@
+{
+  "id": "intel-core-i7-10610u",
+  "model": "Core i7-10610U",
+  "brand": "Intel",
+  "gen": "酷睿 10 代",
+  "series": 10,
+  "platform": "mobile",
+  "memory": ["DDR4", "LPDDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/201896/intel-core-i710610u-processor-8m-cache-up-to-4-90-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Comet Lake-U",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 604.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-10610U-Processor-Benchmarks-and-Specs.465535.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1207,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-10610U-Processor-Benchmarks-and-Specs.465535.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 4048.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-10610U-Processor-Benchmarks-and-Specs.465535.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 4311,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-10610U-Processor-Benchmarks-and-Specs.465535.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

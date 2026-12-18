@@ -1,0 +1,48 @@
+{
+  "id": "intel-uhd-graphics-600-mobile",
+  "model": "UHD Graphics 600",
+  "brand": "Intel",
+  "gen": "Gen. 9 Gemini Lake",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 9 Gemini Lake"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 578,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-600-GPU.271820.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 27,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 109,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-600-GPU.271820.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 12,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 433,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-600-GPU.271820.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 21,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 3960,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-600-GPU.271820.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    }
+  }
+}

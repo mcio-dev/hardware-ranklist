@@ -1,0 +1,52 @@
+{
+  "id": "amd-ryzen-9-9950x",
+  "model": "Ryzen 9 9950X",
+  "brand": "AMD",
+  "gen": "Zen 5",
+  "series": 5,
+  "platform": "desktop",
+  "memory": ["DDR5"],
+  "officialUrl": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Granite Ridge (Zen 5)",
+    "核心 / 线程": "16/32"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 65678,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=AMD+Ryzen+9+9950X&id=6211",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 40924,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-9950X-Processor-Benchmarks-and-Specs.846059.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2202,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-9950X-Processor-Benchmarks-and-Specs.846059.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 21383,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-9950X-Processor-Benchmarks-and-Specs.846059.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 6335,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-9950X-Processor-Benchmarks-and-Specs.846059.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

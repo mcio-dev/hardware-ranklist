@@ -1,0 +1,56 @@
+{
+  "id": "amd-ryzen-9-7945hx",
+  "model": "Ryzen 9 7945HX",
+  "brand": "AMD",
+  "gen": "Zen 4",
+  "series": 4,
+  "platform": "mobile",
+  "memory": ["DDR5"],
+  "officialUrl": "https://www.amd.com/en/products/processors/laptop/ryzen.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Dragon Range-HX (Zen 4)",
+    "核心 / 线程": "16/32"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 53687,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=AMD+Ryzen+9+7945HX&id=5232",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 33459,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-7945HX-Processor-Benchmarks-and-Specs.679953.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1940,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-7945HX-Processor-Benchmarks-and-Specs.679953.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 16765,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-7945HX-Processor-Benchmarks-and-Specs.679953.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 5289,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-7945HX-Processor-Benchmarks-and-Specs.679953.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    }
+  }
+}

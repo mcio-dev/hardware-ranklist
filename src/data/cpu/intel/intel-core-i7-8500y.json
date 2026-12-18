@@ -1,0 +1,26 @@
+{
+  "id": "intel-core-i7-8500y",
+  "model": "Core i7-8500Y",
+  "brand": "Intel",
+  "gen": "酷睿 8 代",
+  "series": 8,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/185281/intel-core-i78500y-processor-4m-cache-up-to-4-20-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Amber Lake-Y",
+    "核心 / 线程": "2/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 246.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-8500Y-SoC.320380.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "amd-ryzen-ai-max-pro-390",
+  "model": "Ryzen AI Max PRO 390",
+  "brand": "AMD",
+  "gen": "Zen 5",
+  "series": 5,
+  "platform": "mobile",
+  "memory": ["LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Strix Halo PRO (Zen 5)",
+    "核心 / 线程": "12/24"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 3918,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-Max-PRO-390-Processor-Benchmarks-and-Specs.943316.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1976,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-Max-PRO-390-Processor-Benchmarks-and-Specs.943316.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 24828,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-Max-PRO-390-Processor-Benchmarks-and-Specs.943316.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 16065.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-Max-PRO-390-Processor-Benchmarks-and-Specs.943316.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

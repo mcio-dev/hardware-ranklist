@@ -1,0 +1,48 @@
+{
+  "id": "nvidia-geforce-gtx-1080-max-q-mobile",
+  "model": "GTX 1080 Max-Q",
+  "brand": "NVIDIA",
+  "gen": "GTX 10 系列",
+  "series": 0.1,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Pascal",
+    "显存类型": "GDDR5X"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 23540,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1080-Max-Q-GPU-Benchmarks-and-Specs.224730.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 5868.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1080-Max-Q-GPU-Benchmarks-and-Specs.224730.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 18191.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1080-Max-Q-GPU-Benchmarks-and-Specs.224730.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 31555,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1080-Max-Q-GPU-Benchmarks-and-Specs.224730.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "amd-fx-8800p",
+  "model": "FX-8800P",
+  "brand": "AMD",
+  "gen": "Carrizo",
+  "series": 0.5,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Carrizo",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 277,
+      "url": "https://www.notebookcheck.net/AMD-FX-8800P-Notebook-Processor-Specifications-and-Benchmarks.144074.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "nvidia-geforce-gtx-680mx-mobile",
+  "model": "GTX 680MX",
+  "brand": "NVIDIA",
+  "gen": "GTX 600 系列",
+  "series": 0.06,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Kepler",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 6736,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-680MX.83519.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

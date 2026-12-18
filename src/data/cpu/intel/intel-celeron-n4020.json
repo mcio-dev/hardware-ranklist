@@ -1,0 +1,47 @@
+{
+  "id": "intel-celeron-n4020",
+  "model": "Celeron N4020",
+  "brand": "Intel",
+  "gen": "Celeron / Gemini Lake refresh",
+  "series": 8,
+  "platform": "mobile",
+  "memory": ["DDR4", "LPDDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/197310/intel-celeron-processor-n4020-4m-cache-up-to-2-80-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Gemini Lake refresh",
+    "核心 / 线程": "2/2"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 127.1,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-N4020-Processor-Gemini-Lake.441184.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 308,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-N4020-Processor-Gemini-Lake.441184.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 616,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-N4020-Processor-Gemini-Lake.441184.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 706,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-N4020-Processor-Gemini-Lake.441184.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

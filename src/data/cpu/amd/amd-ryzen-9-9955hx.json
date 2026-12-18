@@ -1,0 +1,56 @@
+{
+  "id": "amd-ryzen-9-9955hx",
+  "model": "Ryzen 9 9955HX",
+  "brand": "AMD",
+  "gen": "Zen 5",
+  "series": 5,
+  "platform": "mobile",
+  "memory": ["DDR5"],
+  "officialUrl": "https://www.amd.com/en/products/processors/laptop/ryzen.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Fire Range-HX (Zen 5)",
+    "核心 / 线程": "16/32"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 56440,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=AMD+Ryzen+9+9955HX&id=6664",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 37159,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-9955HX-Processor-Benchmarks-and-Specs.941515.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2174,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-9955HX-Processor-Benchmarks-and-Specs.941515.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 19433,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-9955HX-Processor-Benchmarks-and-Specs.941515.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 5905,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-9955HX-Processor-Benchmarks-and-Specs.941515.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    }
+  }
+}

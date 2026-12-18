@@ -1,0 +1,37 @@
+{
+  "id": "amd-radeon-hd-7480d-desktop",
+  "model": "HD 7480D",
+  "brand": "AMD",
+  "gen": "HD 7000 系列",
+  "series": 1,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Terascale 3"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 580,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7480D.89982.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 445,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7480D.89982.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 5450,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7480D.89982.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

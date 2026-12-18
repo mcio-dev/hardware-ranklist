@@ -1,0 +1,26 @@
+{
+  "id": "intel-core-i7-5775c",
+  "model": "Core i7-5775C",
+  "brand": "Intel",
+  "gen": "酷睿 5 代",
+  "series": 5,
+  "platform": "desktop",
+  "memory": ["DDR3L"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/88040/intel-core-i75775c-processor-6m-cache-up-to-3-70-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Broadwell",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 772,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-5775C-Desktop-Processor-Benchmarks-and-Specs.150339.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

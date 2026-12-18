@@ -1,0 +1,53 @@
+{
+  "id": "amd-ryzen-7-9800x3d",
+  "model": "Ryzen 7 9800X3D",
+  "brand": "AMD",
+  "gen": "Zen 5",
+  "series": 5,
+  "platform": "desktop",
+  "memory": ["DDR5"],
+  "officialUrl": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800x3d.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Granite Ridge (Zen 5)",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 39914,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=AMD+Ryzen+7+9800X3D&id=6344",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 23230,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-9800X3D-desktop-CPU-review-No-chance-for-Intel-s-Arrow-Lake-against-AMD-s-new-gaming-CPU-with-3D-V-Cache-and-Zen-5-architecture.913732.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2080,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-9800X3D-desktop-CPU-review-No-chance-for-Intel-s-Arrow-Lake-against-AMD-s-new-gaming-CPU-with-3D-V-Cache-and-Zen-5-architecture.913732.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 18109,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-9800X3D-desktop-CPU-review-No-chance-for-Intel-s-Arrow-Lake-against-AMD-s-new-gaming-CPU-with-3D-V-Cache-and-Zen-5-architecture.913732.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 29,
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 3647,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-9800X3D-desktop-CPU-review-No-chance-for-Intel-s-Arrow-Lake-against-AMD-s-new-gaming-CPU-with-3D-V-Cache-and-Zen-5-architecture.913732.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

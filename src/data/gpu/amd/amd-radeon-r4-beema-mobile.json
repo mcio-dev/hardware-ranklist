@@ -1,0 +1,39 @@
+{
+  "id": "amd-radeon-r4-beema-mobile",
+  "model": "Radeon R4 (Beema)",
+  "brand": "AMD",
+  "gen": "GCN 1.1",
+  "series": 5,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN 1.1"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 716,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R4-Beema.115399.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 497,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R4-Beema.115399.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 4046,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R4-Beema.115399.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

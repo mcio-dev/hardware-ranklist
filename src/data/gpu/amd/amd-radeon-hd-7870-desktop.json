@@ -1,0 +1,31 @@
+{
+  "id": "amd-radeon-hd-7870-desktop",
+  "model": "HD 7870",
+  "brand": "AMD",
+  "gen": "HD 7000 系列",
+  "series": 1,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 6194,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7870.109088.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 23230,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7870.109088.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

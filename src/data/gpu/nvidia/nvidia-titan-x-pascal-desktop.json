@@ -1,0 +1,41 @@
+{
+  "id": "nvidia-titan-x-pascal-desktop",
+  "model": "Titan X Pascal",
+  "brand": "NVIDIA",
+  "gen": "TITAN 系列",
+  "series": 0.9,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Pascal",
+    "显存类型": "GDDR5X"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 35981,
+      "url": "https://www.notebookcheck.net/Nvidia-Titan-X-Pascal-Review-The-Fastest-Consumer-GPU-Available.179315.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 27349,
+      "url": "https://www.notebookcheck.net/Nvidia-Titan-X-Pascal-Review-The-Fastest-Consumer-GPU-Available.179315.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 69049,
+      "url": "https://www.notebookcheck.net/Nvidia-Titan-X-Pascal-Review-The-Fastest-Consumer-GPU-Available.179315.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

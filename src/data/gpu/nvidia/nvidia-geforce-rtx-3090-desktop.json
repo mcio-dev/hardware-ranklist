@@ -1,0 +1,64 @@
+{
+  "id": "nvidia-geforce-rtx-3090-desktop",
+  "model": "RTX 3090",
+  "brand": "NVIDIA",
+  "gen": "RTX 30 系列",
+  "series": 3,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Ampere",
+    "显存类型": "GDDR6X"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 61569,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3090-GPU-Benchmarks-and-Specs.495276.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 18,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 19231.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3090-GPU-Benchmarks-and-Specs.495276.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 18,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 21120,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3090-GPU-Benchmarks-and-Specs.495276.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 5017,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3090-GPU-Benchmarks-and-Specs.495276.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 47738.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3090-GPU-Benchmarks-and-Specs.495276.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 18,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 67380,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3090-GPU-Benchmarks-and-Specs.495276.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 11,
+      "collected": "2026-12-17"
+    }
+  }
+}

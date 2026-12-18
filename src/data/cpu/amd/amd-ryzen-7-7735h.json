@@ -1,0 +1,47 @@
+{
+  "id": "amd-ryzen-7-7735h",
+  "model": "Ryzen 7 7735H",
+  "brand": "AMD",
+  "gen": "Zen 3+",
+  "series": 3.5,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Rembrandt-H Refresh (Zen 3+)",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1825,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-7735H-Processor-Benchmarks-and-Specs.780662.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1536,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-7735H-Processor-Benchmarks-and-Specs.780662.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 10920,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-7735H-Processor-Benchmarks-and-Specs.780662.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 9182.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-7735H-Processor-Benchmarks-and-Specs.780662.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

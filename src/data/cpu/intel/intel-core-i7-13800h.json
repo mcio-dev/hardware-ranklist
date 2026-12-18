@@ -1,0 +1,46 @@
+{
+  "id": "intel-core-i7-13800h",
+  "model": "Core i7-13800H",
+  "brand": "Intel",
+  "gen": "酷睿 13 代",
+  "series": 13,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/232164/intel-core-i713800h-processor-24m-cache-up-to-5-20-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Raptor Lake-H",
+    "核心 / 线程": "14/20"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2765,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-13800H-Processor-Benchmarks-and-Specs.677399.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2017,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-13800H-Processor-Benchmarks-and-Specs.677399.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 17591,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-13800H-Processor-Benchmarks-and-Specs.677399.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 12876,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-13800H-Processor-Benchmarks-and-Specs.677399.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

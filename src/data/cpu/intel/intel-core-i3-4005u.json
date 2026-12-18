@@ -1,0 +1,26 @@
+{
+  "id": "intel-core-i3-4005u",
+  "model": "Core i3-4005U",
+  "brand": "Intel",
+  "gen": "酷睿 4 代",
+  "series": 4,
+  "platform": "mobile",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/75105/intel-core-i34005u-processor-3m-cache-1-70-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Haswell",
+    "核心 / 线程": "2/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 172,
+      "url": "https://www.notebookcheck.net/Intel-Core-i3-4005U-Notebook-Processor.102733.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "intel-arc-8-core-igpu-mobile",
+  "model": "Arc 8-Core iGPU",
+  "brand": "Intel",
+  "gen": "Xe LPG",
+  "series": 3,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Xe LPG"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 12155,
+      "url": "https://www.notebookcheck.net/Intel-Arc-8-Cores-iGPU-Benchmarks-and-Specs.782930.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 42,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 3271,
+      "url": "https://www.notebookcheck.net/Intel-Arc-8-Cores-iGPU-Benchmarks-and-Specs.782930.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 49,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 2971,
+      "url": "https://www.notebookcheck.net/Intel-Arc-8-Cores-iGPU-Benchmarks-and-Specs.782930.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 12,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 697,
+      "url": "https://www.notebookcheck.net/Intel-Arc-8-Cores-iGPU-Benchmarks-and-Specs.782930.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 21,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 8436.5,
+      "url": "https://www.notebookcheck.net/Intel-Arc-8-Cores-iGPU-Benchmarks-and-Specs.782930.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 46,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 36265,
+      "url": "https://www.notebookcheck.net/Intel-Arc-8-Cores-iGPU-Benchmarks-and-Specs.782930.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 10,
+      "collected": "2026-12-17"
+    }
+  }
+}

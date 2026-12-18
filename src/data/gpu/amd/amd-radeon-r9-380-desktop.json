@@ -1,0 +1,38 @@
+{
+  "id": "amd-radeon-r9-380-desktop",
+  "model": "R9 380",
+  "brand": "AMD",
+  "gen": "GCN",
+  "series": 2,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 12191,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R9-380-benchmarks-and-specs.160695.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 8218,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R9-380-benchmarks-and-specs.160695.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 31844,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R9-380-benchmarks-and-specs.160695.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "intel-celeron-n3450",
+  "model": "Celeron N3450",
+  "brand": "Intel",
+  "gen": "Celeron / Apollo Lake",
+  "series": 7,
+  "platform": "mobile",
+  "memory": ["DDR3L", "LPDDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/95596/intel-celeron-processor-n3450-2m-cache-up-to-2-20-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Apollo Lake",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 143,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-N3450-Notebook-Processor.182737.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    }
+  }
+}

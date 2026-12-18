@@ -1,0 +1,26 @@
+{
+  "id": "intel-celeron-n2815",
+  "model": "Celeron N2815",
+  "brand": "Intel",
+  "gen": "Celeron / Bay Trail-M",
+  "series": 4,
+  "platform": "mobile",
+  "memory": ["DDR3L"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/79051/intel-celeron-processor-n2815-1m-cache-up-to-2-13-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Bay Trail-M",
+    "核心 / 线程": "2/2"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 55.5,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-N2815-Notebook-Processor.109521.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

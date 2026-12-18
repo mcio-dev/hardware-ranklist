@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-i7-4940mx",
+  "model": "Core i7-4940MX",
+  "brand": "Intel",
+  "gen": "酷睿 4 代",
+  "series": 4,
+  "platform": "mobile",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/78940/intel-core-i74940mx-processor-extreme-edition-8m-cache-up-to-4-00-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Haswell",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 708,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-4940MX-Notebook-Processor.109619.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

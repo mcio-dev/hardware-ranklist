@@ -1,0 +1,46 @@
+{
+  "id": "amd-ryzen-7-pro-6860z",
+  "model": "Ryzen 7 PRO 6860Z",
+  "brand": "AMD",
+  "gen": "Zen 3+",
+  "series": 3.5,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Rembrandt U (Zen 3+)",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1992,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-PRO-6860Z-Processor-Benchmarks-and-Specs.664950.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1468,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-PRO-6860Z-Processor-Benchmarks-and-Specs.664950.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 11822,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-PRO-6860Z-Processor-Benchmarks-and-Specs.664950.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 6884,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-PRO-6860Z-Processor-Benchmarks-and-Specs.664950.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

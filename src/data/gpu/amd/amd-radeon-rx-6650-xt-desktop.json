@@ -1,0 +1,63 @@
+{
+  "id": "amd-radeon-rx-6650-xt-desktop",
+  "model": "RX 6650 XT",
+  "brand": "AMD",
+  "gen": "RX 6000 系列",
+  "series": 6,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Navi / RDNA2",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 41739,
+      "url": "https://www.notebookcheck.net/Sapphire-Nitro-Radeon-RX-6650-XT-Desktop-GPU-Review-a-powerful-1080p-graphics-card-with-a-good-cooler.655206.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 10104,
+      "url": "https://www.notebookcheck.net/Sapphire-Nitro-Radeon-RX-6650-XT-Desktop-GPU-Review-a-powerful-1080p-graphics-card-with-a-good-cooler.655206.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 9367,
+      "url": "https://www.notebookcheck.net/Sapphire-Nitro-Radeon-RX-6650-XT-Desktop-GPU-Review-a-powerful-1080p-graphics-card-with-a-good-cooler.655206.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 1853,
+      "url": "https://www.notebookcheck.net/Sapphire-Nitro-Radeon-RX-6650-XT-Desktop-GPU-Review-a-powerful-1080p-graphics-card-with-a-good-cooler.655206.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 29796,
+      "url": "https://www.notebookcheck.net/Sapphire-Nitro-Radeon-RX-6650-XT-Desktop-GPU-Review-a-powerful-1080p-graphics-card-with-a-good-cooler.655206.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 64608,
+      "url": "https://www.notebookcheck.net/Sapphire-Nitro-Radeon-RX-6650-XT-Desktop-GPU-Review-a-powerful-1080p-graphics-card-with-a-good-cooler.655206.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

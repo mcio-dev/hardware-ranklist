@@ -1,0 +1,46 @@
+{
+  "id": "intel-core-ultra-5-225f",
+  "model": "Core Ultra 5 225F",
+  "brand": "Intel",
+  "gen": "Core Ultra 2 系列",
+  "series": 22,
+  "platform": "desktop",
+  "memory": ["DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/241069/intel-core-ultra-5-processor-225f-20m-cache-up-to-4-90-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Arrow Lake-S",
+    "核心 / 线程": "10/10"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2660,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-225F-Processor-Benchmarks-and-Specs.1110808.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1893,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-225F-Processor-Benchmarks-and-Specs.1110808.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 16467,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-225F-Processor-Benchmarks-and-Specs.1110808.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 14361,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-225F-Processor-Benchmarks-and-Specs.1110808.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

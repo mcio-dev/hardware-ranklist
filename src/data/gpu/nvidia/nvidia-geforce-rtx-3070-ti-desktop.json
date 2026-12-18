@@ -1,0 +1,64 @@
+{
+  "id": "nvidia-geforce-rtx-3070-ti-desktop",
+  "model": "RTX 3070 Ti",
+  "brand": "NVIDIA",
+  "gen": "RTX 30 系列",
+  "series": 3,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Ampere",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 49588,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3070-Ti-GPU-Benchmarks-and-Specs.679246.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 14947.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3070-Ti-GPU-Benchmarks-and-Specs.679246.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 15570,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3070-Ti-GPU-Benchmarks-and-Specs.679246.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 3531,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3070-Ti-GPU-Benchmarks-and-Specs.679246.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 37589.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3070-Ti-GPU-Benchmarks-and-Specs.679246.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 67863.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3070-Ti-GPU-Benchmarks-and-Specs.679246.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "nvidia-geforce-gt-650m-mobile",
+  "model": "GT 650M",
+  "brand": "NVIDIA",
+  "gen": "GT 600 系列",
+  "series": 0.06,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Kepler"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 2111.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-650M.71887.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 20,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 1420,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-650M.71887.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 13514,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-650M.71887.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 21,
+      "collected": "2026-12-17"
+    }
+  }
+}

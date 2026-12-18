@@ -1,0 +1,40 @@
+{
+  "id": "amd-radeon-hd-7970m-mobile",
+  "model": "HD 7970M",
+  "brand": "AMD",
+  "gen": "HD 7000 系列",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 5645,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7970M.72675.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 4694,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7970M.72675.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 22370.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7970M.72675.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    }
+  }
+}

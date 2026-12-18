@@ -1,0 +1,32 @@
+{
+  "id": "intel-uhd-graphics-g7-lakefield-gt2-64-eu-mobile",
+  "model": "UHD Graphics G7 (Lakefield GT2 64 EU)",
+  "brand": "Intel",
+  "gen": "Gen. 11 Ice Lake",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 11 Ice Lake"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1791.5,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-G7-Lakefield-GT2-64-EU-GPU-Benchmarks-and-Specs.477551.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 1295.5,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-G7-Lakefield-GT2-64-EU-GPU-Benchmarks-and-Specs.477551.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

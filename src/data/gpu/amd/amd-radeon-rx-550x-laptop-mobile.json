@@ -1,0 +1,49 @@
+{
+  "id": "amd-radeon-rx-550x-laptop-mobile",
+  "model": "RX 550X (Laptop)",
+  "brand": "AMD",
+  "gen": "RX 500 系列",
+  "series": 5,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Polaris",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 5344.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-550X-laptop-graphics-card-Benchmarks-and-Specs.420672.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 1050,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-550X-laptop-graphics-card-Benchmarks-and-Specs.420672.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 3688,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-550X-laptop-graphics-card-Benchmarks-and-Specs.420672.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 21444,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-550X-laptop-graphics-card-Benchmarks-and-Specs.420672.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

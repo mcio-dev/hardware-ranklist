@@ -1,0 +1,40 @@
+{
+  "id": "nvidia-geforce-gtx-870m-mobile",
+  "model": "GTX 870M",
+  "brand": "NVIDIA",
+  "gen": "GTX 800 系列",
+  "series": 0.08,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Kepler",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 7156,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-870M.107792.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 4694,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-870M.107792.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 25112,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-870M.107792.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "intel-core-i5-12400f",
+  "model": "Core i5-12400F",
+  "brand": "Intel",
+  "gen": "酷睿 12 代",
+  "series": 12,
+  "platform": "desktop",
+  "memory": ["DDR4", "DDR5"],
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/134587/intel-core-i512400f-processor-18m-cache-up-to-4-40-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Alder Lake-S",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 19510,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i5-12400F&id=4681",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 12380,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-12400F-Processor-Benchmarks-and-Specs.825462.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1680,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-12400F-Processor-Benchmarks-and-Specs.825462.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 9737,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-12400F-Processor-Benchmarks-and-Specs.825462.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 1759,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-12400F-Processor-Benchmarks-and-Specs.825462.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

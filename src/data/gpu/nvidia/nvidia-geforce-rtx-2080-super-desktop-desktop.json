@@ -1,0 +1,49 @@
+{
+  "id": "nvidia-geforce-rtx-2080-super-desktop-desktop",
+  "model": "RTX 2080 Super",
+  "brand": "NVIDIA",
+  "gen": "RTX 20 系列",
+  "series": 2,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Turing",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 40963,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2080-Super-GPU-Benchmarks-and-Specs.428888.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 11450,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2080-Super-GPU-Benchmarks-and-Specs.428888.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 27398,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2080-Super-GPU-Benchmarks-and-Specs.428888.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 38034.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2080-Super-GPU-Benchmarks-and-Specs.428888.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "amd-ryzen-threadripper-pro-3975wx",
+  "model": "Ryzen Threadripper PRO 3975WX",
+  "brand": "AMD",
+  "gen": "Zen 2",
+  "series": 2,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Matisse (Zen 2)",
+    "核心 / 线程": "32/64"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 7053,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-Threadripper-PRO-3975WX-Processor-Benchmarks-and-Specs.588997.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

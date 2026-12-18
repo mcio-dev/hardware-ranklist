@@ -1,0 +1,25 @@
+{
+  "id": "amd-ryzen-9-7840hx",
+  "model": "Ryzen 9 7840HX",
+  "brand": "AMD",
+  "gen": "Zen 4",
+  "series": 4,
+  "platform": "mobile",
+  "memory": ["DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Dragon Range-HX (Zen 4)",
+    "核心 / 线程": "12/24"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 14822,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-7840HX-Processor-Benchmarks-and-Specs.825856.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

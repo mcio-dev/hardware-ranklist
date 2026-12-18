@@ -1,0 +1,26 @@
+{
+  "id": "intel-core-i7-6700hq",
+  "model": "Core i7-6700HQ",
+  "brand": "Intel",
+  "gen": "酷睿 6 代",
+  "series": 6,
+  "platform": "mobile",
+  "memory": ["DDR3L", "DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/88967/intel-core-i76700hq-processor-6m-cache-up-to-3-50-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Skylake",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 676,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-6700HQ-Notebook-Processor.149420.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 106,
+      "collected": "2026-12-17"
+    }
+  }
+}

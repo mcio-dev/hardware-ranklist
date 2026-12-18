@@ -1,0 +1,25 @@
+{
+  "id": "intel-atom-x7-e3950",
+  "model": "Atom x7-E3950",
+  "brand": "Intel",
+  "gen": "Atom / Apollo Lake",
+  "series": 7,
+  "platform": "mobile",
+  "memory": ["DDR3L", "LPDDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Apollo Lake",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 125,
+      "url": "https://www.notebookcheck.net/Intel-Atom-x7-E3950-SoC-Benchmarks-and-Specs.427125.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

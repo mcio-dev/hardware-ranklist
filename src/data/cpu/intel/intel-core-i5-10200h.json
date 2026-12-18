@@ -1,0 +1,46 @@
+{
+  "id": "intel-core-i5-10200h",
+  "model": "Core i5-10200H",
+  "brand": "Intel",
+  "gen": "酷睿 10 代",
+  "series": 10,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/208016/intel-core-i510200h-processor-8m-cache-up-to-4-10-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Comet Lake-H",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 842,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-10200H-Processor-Benchmarks-and-Specs.493475.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1089,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-10200H-Processor-Benchmarks-and-Specs.493475.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 5372,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-10200H-Processor-Benchmarks-and-Specs.493475.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 5122,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-10200H-Processor-Benchmarks-and-Specs.493475.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

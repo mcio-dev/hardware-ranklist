@@ -1,0 +1,49 @@
+{
+  "id": "intel-pentium-gold-7505",
+  "model": "Pentium Gold 7505",
+  "brand": "Intel",
+  "gen": "Pentium / Tiger Lake-U",
+  "series": 11,
+  "platform": "mobile",
+  "memory": ["DDR4", "LPDDR4X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Tiger Lake-U",
+    "核心 / 线程": "2/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 400,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-Gold-7505-Processor-Benchmarks-and-Specs.467761.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1112.5,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-Gold-7505-Processor-Benchmarks-and-Specs.467761.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 2600,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-Gold-7505-Processor-Benchmarks-and-Specs.467761.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 3122,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-Gold-7505-Processor-Benchmarks-and-Specs.467761.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

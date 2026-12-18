@@ -1,0 +1,64 @@
+{
+  "id": "nvidia-geforce-rtx-3080-laptop",
+  "model": "RTX 3080 Laptop",
+  "brand": "NVIDIA",
+  "gen": "RTX 30 系列",
+  "series": 3,
+  "platform": "mobile",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/laptops/30-series/",
+  "officialScope": "catalog",
+  "specs": {
+    "显存容量": "8 / 16 GB",
+    "架构": "Ampere",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "steel-nomad": {
+      "value": 2617,
+      "publisher": "UL Solutions",
+      "method": "公开聚合分",
+      "url": "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%203080%20(notebook)+review",
+      "collected": "2026-12-17"
+    },
+    "3dmark11-graphics": {
+      "value": 37933,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3080-Mobile-GPU-Benchmarks-and-Specs.497450.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 40,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 10752,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3080-Mobile-GPU-Benchmarks-and-Specs.497450.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 45,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 10323,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3080-Mobile-GPU-Benchmarks-and-Specs.497450.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 27194,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3080-Mobile-GPU-Benchmarks-and-Specs.497450.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 46,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 45730.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3080-Mobile-GPU-Benchmarks-and-Specs.497450.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  },
+  "gpuType": "discrete"
+}

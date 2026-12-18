@@ -1,0 +1,50 @@
+{
+  "id": "intel-core-ultra-7-356h",
+  "model": "Core Ultra 7 356H",
+  "brand": "Intel",
+  "gen": "Core Ultra 3 系列",
+  "series": 23,
+  "platform": "mobile",
+  "memory": ["LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/245532/intel-core-ultra-7-processor-356h-18m-cache-up-to-4-70-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Panther Lake",
+    "核心 / 线程": "16/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 3018.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-356H-Processor-Benchmarks-and-Specs.1196617.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2039.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-356H-Processor-Benchmarks-and-Specs.1196617.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 18187.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-356H-Processor-Benchmarks-and-Specs.1196617.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 16386,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-356H-Processor-Benchmarks-and-Specs.1196617.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "intel-core-i7-8850h",
+  "model": "Core i7-8850H",
+  "brand": "Intel",
+  "gen": "酷睿 8 代",
+  "series": 8,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/134899/intel-core-i78850h-processor-9m-cache-up-to-4-30-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Coffee Lake-H",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1090,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-8850H-SoC.275940.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 15,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1096,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-8850H-SoC.275940.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 5742,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-8850H-SoC.275940.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 5890,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-8850H-SoC.275940.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

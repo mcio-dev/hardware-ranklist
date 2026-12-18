@@ -1,0 +1,32 @@
+{
+  "id": "intel-celeron-3865u",
+  "model": "Celeron 3865U",
+  "brand": "Intel",
+  "gen": "Celeron / Kaby Lake",
+  "series": 7,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Kaby Lake",
+    "核心 / 线程": "2/2"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 142,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-3865U-SoC.275738.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 716,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-3865U-SoC.275738.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

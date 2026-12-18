@@ -1,0 +1,26 @@
+{
+  "id": "intel-celeron-n4000",
+  "model": "Celeron N4000",
+  "brand": "Intel",
+  "gen": "Celeron / Gemini Lake",
+  "series": 8,
+  "platform": "mobile",
+  "memory": ["DDR4", "LPDDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/128988/intel-celeron-processor-n4000-4m-cache-up-to-2-60-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Gemini Lake",
+    "核心 / 线程": "2/2"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 138,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-N4000-SoC.271816.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "intel-core-ultra-7-270k-plus",
+  "model": "Core Ultra 7 270K Plus",
+  "brand": "Intel",
+  "gen": "Core Ultra 2 系列",
+  "series": 22,
+  "platform": "desktop",
+  "memory": ["DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Arrow Lake-S Refresh",
+    "核心 / 线程": "24/24"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 6656,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-270K-Plus-Processor-Benchmarks-and-Specs.1347079.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2439,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-270K-Plus-Processor-Benchmarks-and-Specs.1347079.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 44253,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-270K-Plus-Processor-Benchmarks-and-Specs.1347079.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 24214,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-270K-Plus-Processor-Benchmarks-and-Specs.1347079.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

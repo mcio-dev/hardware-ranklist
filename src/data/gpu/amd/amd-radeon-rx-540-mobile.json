@@ -1,0 +1,41 @@
+{
+  "id": "amd-radeon-rx-540-mobile",
+  "model": "RX 540",
+  "brand": "AMD",
+  "gen": "RX 500 系列",
+  "series": 5,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Polaris",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 4646,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-540-GPU-Benchmarks-and-Specs.214540.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 3686,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-540-GPU-Benchmarks-and-Specs.214540.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 15818,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-540-GPU-Benchmarks-and-Specs.214540.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

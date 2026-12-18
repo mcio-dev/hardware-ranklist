@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-i5-6400t",
+  "model": "Core i5-6400T",
+  "brand": "Intel",
+  "gen": "酷睿 6 代",
+  "series": 6,
+  "platform": "desktop",
+  "memory": ["DDR3L", "DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/88187/intel-core-i56400t-processor-6m-cache-up-to-2-80-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Skylake",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 420,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-Desktop-6400T-Notebook-Processor.167405.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

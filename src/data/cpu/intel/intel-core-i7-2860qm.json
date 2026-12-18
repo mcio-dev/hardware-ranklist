@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-i7-2860qm",
+  "model": "Core i7-2860QM",
+  "brand": "Intel",
+  "gen": "酷睿 2 代",
+  "series": 2,
+  "platform": "mobile",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Sandy Bridge",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 533,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-2860QM-Notebook-Processor.59923.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

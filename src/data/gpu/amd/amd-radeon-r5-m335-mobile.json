@@ -1,0 +1,37 @@
+{
+  "id": "amd-radeon-r5-m335-mobile",
+  "model": "R5 M335",
+  "brand": "AMD",
+  "gen": "GCN 1.0",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN 1.0"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1784,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R5-M335.144861.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 911,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R5-M335.144861.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 5921,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R5-M335.144861.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

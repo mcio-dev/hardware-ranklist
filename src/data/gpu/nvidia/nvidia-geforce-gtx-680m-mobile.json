@@ -1,0 +1,41 @@
+{
+  "id": "nvidia-geforce-gtx-680m-mobile",
+  "model": "GTX 680M",
+  "brand": "NVIDIA",
+  "gen": "GTX 600 系列",
+  "series": 0.06,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Kepler",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 5897.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-680M.72679.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 4049,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-680M.72679.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 22760,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-680M.72679.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    }
+  }
+}

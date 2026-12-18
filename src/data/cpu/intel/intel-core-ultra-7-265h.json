@@ -1,0 +1,50 @@
+{
+  "id": "intel-core-ultra-7-265h",
+  "model": "Core Ultra 7 265H",
+  "brand": "Intel",
+  "gen": "Core Ultra 2 系列",
+  "series": 22,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/241750/intel-core-ultra-7-processor-265h-24m-cache-up-to-5-30-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Arrow Lake-H",
+    "核心 / 线程": "16/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2989,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-265H-Processor-Benchmarks-and-Specs.944119.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2080,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-265H-Processor-Benchmarks-and-Specs.944119.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 19940,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-265H-Processor-Benchmarks-and-Specs.944119.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 15669.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-265H-Processor-Benchmarks-and-Specs.944119.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

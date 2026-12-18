@@ -1,0 +1,49 @@
+{
+  "id": "nvidia-geforce-gtx-1660-ti-desktop-desktop",
+  "model": "GTX 1660 Ti",
+  "brand": "NVIDIA",
+  "gen": "GTX 16 系列",
+  "series": 0.16,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Turing",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 22891.5,
+      "url": "https://www.notebookcheck.net/Zotac-GeForce-GTX-1660-Ti-Desktop-Graphics-Card-Review.420372.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 6303,
+      "url": "https://www.notebookcheck.net/Zotac-GeForce-GTX-1660-Ti-Desktop-Graphics-Card-Review.420372.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 16024,
+      "url": "https://www.notebookcheck.net/Zotac-GeForce-GTX-1660-Ti-Desktop-Graphics-Card-Review.420372.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 41952,
+      "url": "https://www.notebookcheck.net/Zotac-GeForce-GTX-1660-Ti-Desktop-Graphics-Card-Review.420372.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

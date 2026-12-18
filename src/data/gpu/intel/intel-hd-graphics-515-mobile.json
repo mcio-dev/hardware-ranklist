@@ -1,0 +1,40 @@
+{
+  "id": "intel-hd-graphics-515-mobile",
+  "model": "HD Graphics 515",
+  "brand": "Intel",
+  "gen": "Gen. 9 Skylake",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 9 Skylake"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1014,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-515.149941.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 29,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 691.5,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-515.149941.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 22,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 6446,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-515.149941.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 14,
+      "collected": "2026-12-17"
+    }
+  }
+}

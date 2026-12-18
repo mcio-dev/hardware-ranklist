@@ -1,0 +1,32 @@
+{
+  "id": "nvidia-geforce-gt-635m-mobile",
+  "model": "GT 635M",
+  "brand": "NVIDIA",
+  "gen": "GT 600 系列",
+  "series": 0.06,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Fermi"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1110,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-635M.66964.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 8517.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-635M.66964.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    }
+  }
+}

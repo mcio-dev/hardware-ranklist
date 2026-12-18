@@ -1,0 +1,25 @@
+{
+  "id": "amd-e2-7110",
+  "model": "E2-7110",
+  "brand": "AMD",
+  "gen": "Carrizo-L",
+  "series": 0,
+  "platform": "mobile",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Carrizo-L",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 140,
+      "url": "https://www.notebookcheck.net/AMD-E-Series-E2-7110-Notebook-Processor.144996.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

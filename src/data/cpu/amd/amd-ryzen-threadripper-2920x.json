@@ -1,0 +1,25 @@
+{
+  "id": "amd-ryzen-threadripper-2920x",
+  "model": "Ryzen Threadripper 2920X",
+  "brand": "AMD",
+  "gen": "Zen 1",
+  "series": 1,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Colfax (Zen+)",
+    "核心 / 线程": "12/24"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2628,
+      "url": "https://www.notebookcheck.net/Review-AMD-Ryzen-Threadripper-2920X-12-cores-24-threads.376601.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

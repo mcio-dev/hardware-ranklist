@@ -1,0 +1,46 @@
+{
+  "id": "intel-core-5-220h",
+  "model": "Core 5 220H",
+  "brand": "Intel",
+  "gen": "Core 2 系列",
+  "series": 19,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/241654/intel-core-5-processor-220h-18m-cache-up-to-4-90-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Raptor Lake-H Refresh",
+    "核心 / 线程": "12/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1835,
+      "url": "https://www.notebookcheck.net/Intel-Core-5-220H-Processor-Benchmarks-and-Specs.936297.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1853,
+      "url": "https://www.notebookcheck.net/Intel-Core-5-220H-Processor-Benchmarks-and-Specs.936297.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 11198,
+      "url": "https://www.notebookcheck.net/Intel-Core-5-220H-Processor-Benchmarks-and-Specs.936297.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 11280,
+      "url": "https://www.notebookcheck.net/Intel-Core-5-220H-Processor-Benchmarks-and-Specs.936297.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

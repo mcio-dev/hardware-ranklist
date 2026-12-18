@@ -1,0 +1,52 @@
+{
+  "id": "amd-radeon-rx-7700s-mobile",
+  "model": "RX 7700S",
+  "brand": "AMD",
+  "gen": "RX 7000 系列",
+  "series": 7,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "RDNA 3",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 37918,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7700S-GPU-Benchmarks-and-Specs.679277.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 10206,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7700S-GPU-Benchmarks-and-Specs.679277.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 9412,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7700S-GPU-Benchmarks-and-Specs.679277.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 2161,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7700S-GPU-Benchmarks-and-Specs.679277.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 24246,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7700S-GPU-Benchmarks-and-Specs.679277.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

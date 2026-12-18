@@ -1,0 +1,32 @@
+{
+  "id": "amd-athlon-gold-3150u",
+  "model": "Athlon Gold 3150U",
+  "brand": "AMD",
+  "gen": "Dali (Zen)",
+  "series": 0.5,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Dali (Zen)",
+    "核心 / 线程": "2/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 352,
+      "url": "https://www.notebookcheck.net/AMD-Athlon-Gold-3150U-Laptop-Processor.449452.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 2033,
+      "url": "https://www.notebookcheck.net/AMD-Athlon-Gold-3150U-Laptop-Processor.449452.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

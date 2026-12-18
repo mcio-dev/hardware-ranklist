@@ -1,0 +1,49 @@
+{
+  "id": "nvidia-geforce-gtx-1660-ti-mobile-mobile",
+  "model": "GTX 1660 Ti Mobile",
+  "brand": "NVIDIA",
+  "gen": "GTX 16 系列",
+  "series": 0.16,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Turing",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 20118.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1660-Ti-Laptop-Graphics-Card.386426.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 24,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 5659,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1660-Ti-Laptop-Graphics-Card.386426.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 22,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 14818,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1660-Ti-Laptop-Graphics-Card.386426.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 24,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 38153.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1660-Ti-Laptop-Graphics-Card.386426.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

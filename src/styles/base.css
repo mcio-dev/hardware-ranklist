@@ -1,0 +1,111 @@
+:root {
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    'Microsoft YaHei',
+    'PingFang SC',
+    sans-serif;
+  color: var(--text);
+  font-synthesis: none;
+  --text: light-dark(#182139, #e4ebfa);
+  --muted: light-dark(#5c687e, #adb9d0);
+  --surface: light-dark(#fff, #171e2e);
+  --surface-alt: light-dark(#f8f9fc, #1c2537);
+  --surface-stripe: light-dark(#f9faff, #1a2233);
+  --surface-inset: light-dark(#f0f2f8, #121928);
+  --border: light-dark(#e4e9f1, #35415a);
+  --border-soft: light-dark(#edf0f5, #273248);
+  --accent: light-dark(#3e50c7, #a5b2ff);
+  --accent-bg: light-dark(#edf0ff, #292f52);
+  --accent-border: light-dark(#c5ceff, #4b5987);
+  --focus: light-dark(#5367e3, #a5b2ff);
+  --desktop: light-dark(#4155bf, #a7b6ff);
+  --mobile: light-dark(#007d67, #6ad9bd);
+  --gold: light-dark(#a36809, #f0c36e);
+  --silver: light-dark(#65758c, #c7d3e5);
+  --bronze: light-dark(#a24e30, #f1a084);
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-width: 300px;
+}
+button,
+select,
+input {
+  font: inherit;
+}
+button,
+select {
+  cursor: pointer;
+}
+button {
+  color: inherit;
+}
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+button:focus-visible,
+a:focus-visible,
+select:focus-visible,
+input:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+button svg,
+a svg {
+  flex: none;
+  vertical-align: middle;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+.icon-btn {
+  border: 0;
+  background: transparent;
+  border-radius: 7px;
+  padding: 4px;
+  display: inline-grid;
+  place-items: center;
+}
+.icon-btn:hover {
+  background: var(--accent-bg);
+}
+.text-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  padding: 5px 0;
+  font-size: 13px;
+}
+.text-btn:hover {
+  text-decoration: underline;
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 240ms;
+  animation-timing-function: ease-in-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0s !important;
+    transition-duration: 0s !important;
+    scroll-behavior: auto !important;
+  }
+}

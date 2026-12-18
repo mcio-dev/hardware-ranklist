@@ -1,0 +1,26 @@
+{
+  "id": "intel-core-i7-6700t",
+  "model": "Core i7-6700T",
+  "brand": "Intel",
+  "gen": "酷睿 6 代",
+  "series": 6,
+  "platform": "desktop",
+  "memory": ["DDR3L", "DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/88200/intel-core-i76700t-processor-8m-cache-up-to-3-60-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Skylake",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 668,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-6700T-Processor-Benchmarks-and-Specs.196670.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-7-230h",
+  "model": "Core 7 230H",
+  "brand": "Intel",
+  "gen": "Core 2 系列",
+  "series": 19,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Raptor Lake-H Refresh",
+    "核心 / 线程": "10/16"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 12200,
+      "url": "https://www.notebookcheck.net/Intel-Core-7-230H-Processor-Benchmarks-and-Specs.1363555.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

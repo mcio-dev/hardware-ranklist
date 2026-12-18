@@ -1,0 +1,26 @@
+{
+  "id": "amd-a6-7310",
+  "model": "A6-7310",
+  "brand": "AMD",
+  "gen": "Carrizo-L",
+  "series": 0,
+  "platform": "mobile",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Carrizo-L",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 139,
+      "url": "https://www.notebookcheck.net/AMD-A6-7310-Notebook-Processor.144877.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

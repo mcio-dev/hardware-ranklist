@@ -1,0 +1,23 @@
+{
+  "id": "amd-radeon-620-mobile",
+  "model": "Radeon 620",
+  "brand": "AMD",
+  "gen": "GCN 1.0",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN 1.0"
+  },
+  "scores": {
+    "fire-strike-graphics": {
+      "value": 1730,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-620-Laptop-Graphics-Card.434574.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

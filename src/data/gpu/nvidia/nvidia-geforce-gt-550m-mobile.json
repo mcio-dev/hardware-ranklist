@@ -1,0 +1,32 @@
+{
+  "id": "nvidia-geforce-gt-550m-mobile",
+  "model": "GT 550M",
+  "brand": "NVIDIA",
+  "gen": "GT 500 系列",
+  "series": 0.05,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Fermi"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 973.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-550M.42264.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 8776,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-550M.42264.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

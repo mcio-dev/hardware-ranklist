@@ -1,0 +1,25 @@
+{
+  "id": "amd-ryzen-9-5980hx",
+  "model": "Ryzen 9 5980HX",
+  "brand": "AMD",
+  "gen": "Zen 3",
+  "series": 3,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Cezanne-HX (Zen 3)",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 8845,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-5980HX-Processor-Benchmarks-and-Specs.514811.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

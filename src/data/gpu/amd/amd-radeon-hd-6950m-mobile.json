@@ -1,0 +1,31 @@
+{
+  "id": "amd-radeon-hd-6950m-mobile",
+  "model": "HD 6950M",
+  "brand": "AMD",
+  "gen": "HD 6000 系列",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Terascale 2",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 2452,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-6950M.43730.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 13719,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-6950M.43730.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "intel-core-5-220u",
+  "model": "Core 5 220U",
+  "brand": "Intel",
+  "gen": "Core 2 系列",
+  "series": 19,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/238776/intel-core-5-processor-220u-12m-cache-up-to-5-00-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Raptor Lake Refresh",
+    "核心 / 线程": "10/12"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 7851,
+      "url": "https://www.notebookcheck.net/Intel-Core-5-220U-Processor-Benchmarks-and-Specs.1133307.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

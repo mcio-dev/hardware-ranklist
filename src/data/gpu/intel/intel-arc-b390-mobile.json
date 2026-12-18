@@ -1,0 +1,62 @@
+{
+  "id": "intel-arc-b390-mobile",
+  "model": "Arc B390",
+  "brand": "Intel",
+  "gen": "Intel 核显",
+  "series": 3,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {},
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 18740,
+      "url": "https://www.notebookcheck.net/Intel-Arc-B390-12-Xe3-Panther-Lake-iGPU-Benchmarks-and-Specs.1169503.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 17,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 6653,
+      "url": "https://www.notebookcheck.net/Intel-Arc-B390-12-Xe3-Panther-Lake-iGPU-Benchmarks-and-Specs.1169503.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 24,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 5878,
+      "url": "https://www.notebookcheck.net/Intel-Arc-B390-12-Xe3-Panther-Lake-iGPU-Benchmarks-and-Specs.1169503.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 1573,
+      "url": "https://www.notebookcheck.net/Intel-Arc-B390-12-Xe3-Panther-Lake-iGPU-Benchmarks-and-Specs.1169503.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 12,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 17018,
+      "url": "https://www.notebookcheck.net/Intel-Arc-B390-12-Xe3-Panther-Lake-iGPU-Benchmarks-and-Specs.1169503.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 17,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 47752,
+      "url": "https://www.notebookcheck.net/Intel-Arc-B390-12-Xe3-Panther-Lake-iGPU-Benchmarks-and-Specs.1169503.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

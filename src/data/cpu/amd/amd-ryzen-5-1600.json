@@ -1,0 +1,47 @@
+{
+  "id": "amd-ryzen-5-1600",
+  "model": "Ryzen 5 1600",
+  "brand": "AMD",
+  "gen": "Zen 1",
+  "series": 1,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Summit Ridge (Zen)",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1129,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-1600-SoC-Benchmarks-and-Specs.230288.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 915,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-1600-SoC-Benchmarks-and-Specs.230288.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 6468,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-1600-SoC-Benchmarks-and-Specs.230288.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 4949,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-1600-SoC-Benchmarks-and-Specs.230288.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

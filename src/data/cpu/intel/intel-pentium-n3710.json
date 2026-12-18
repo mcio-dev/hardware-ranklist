@@ -1,0 +1,26 @@
+{
+  "id": "intel-pentium-n3710",
+  "model": "Pentium N3710",
+  "brand": "Intel",
+  "gen": "Pentium / Braswell",
+  "series": 6,
+  "platform": "mobile",
+  "memory": ["DDR3L"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/91830/intel-pentium-processor-n3710-2m-cache-up-to-2-56-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Braswell",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 145,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-N3710-Laptop-Processor-Benchmarks-and-Specs.169233.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    }
+  }
+}

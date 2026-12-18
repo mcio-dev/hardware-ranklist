@@ -1,0 +1,40 @@
+{
+  "id": "intel-hd-graphics-4000-mobile",
+  "model": "HD Graphics 4000",
+  "brand": "Intel",
+  "gen": "Gen. 7 Ivy Bridge",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 7 Ivy Bridge"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 523,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-4000.69168.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 121,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 480,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-4000.69168.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 46,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 4412.5,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-4000.69168.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 140,
+      "collected": "2026-12-17"
+    }
+  }
+}

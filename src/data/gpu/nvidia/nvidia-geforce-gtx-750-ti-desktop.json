@@ -1,0 +1,31 @@
+{
+  "id": "nvidia-geforce-gtx-750-ti-desktop",
+  "model": "GTX 750 Ti",
+  "brand": "NVIDIA",
+  "gen": "GTX 700 系列",
+  "series": 0.07,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Maxwell",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 5378,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-750-Ti-Desktop-Graphics-Card.126721.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 4294,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-750-Ti-Desktop-Graphics-Card.126721.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

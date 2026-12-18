@@ -1,0 +1,23 @@
+{
+  "id": "amd-radeon-r5-m320-mobile",
+  "model": "R5 M320",
+  "brand": "AMD",
+  "gen": "GCN 2.0",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN 2.0"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1652,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R5-M320.146790.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "nvidia-geforce-gtx-1070-ti-desktop-desktop",
+  "model": "GTX 1070 Ti",
+  "brand": "NVIDIA",
+  "gen": "GTX 10 系列",
+  "series": 0.1,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Pascal",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 27503,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1070-Ti-Desktop-GPU-Benchmarks-and-Specs.262056.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 6531,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1070-Ti-Desktop-GPU-Benchmarks-and-Specs.262056.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 18405,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1070-Ti-Desktop-GPU-Benchmarks-and-Specs.262056.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 36475,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1070-Ti-Desktop-GPU-Benchmarks-and-Specs.262056.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

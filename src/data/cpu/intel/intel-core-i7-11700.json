@@ -1,0 +1,46 @@
+{
+  "id": "intel-core-i7-11700",
+  "model": "Core i7-11700",
+  "brand": "Intel",
+  "gen": "酷睿 11 代",
+  "series": 11,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/212279/intel-core-i711700-processor-16m-cache-up-to-4-90-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Rocket Lake",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1767,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11700-Processor-Benchmarks-and-Specs.641522.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1529,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11700-Processor-Benchmarks-and-Specs.641522.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 10287,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11700-Processor-Benchmarks-and-Specs.641522.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 8087,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11700-Processor-Benchmarks-and-Specs.641522.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

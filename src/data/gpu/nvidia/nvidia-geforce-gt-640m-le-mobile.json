@@ -1,0 +1,32 @@
+{
+  "id": "nvidia-geforce-gt-640m-le-mobile",
+  "model": "GT 640M LE",
+  "brand": "NVIDIA",
+  "gen": "GT 600 系列",
+  "series": 0.06,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Fermi / Kepler"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1259,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-640M-LE.72199.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 8858,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-640M-LE.72199.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    }
+  }
+}

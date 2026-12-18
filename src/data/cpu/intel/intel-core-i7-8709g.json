@@ -1,0 +1,32 @@
+{
+  "id": "intel-core-i7-8709g",
+  "model": "Core i7-8709G",
+  "brand": "Intel",
+  "gen": "酷睿 8 代",
+  "series": 8,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/130407/intel-core-i78709g-processor-with-radeon-rx-vega-m-gh-graphics-8m-cache-up-to-4-10-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Kaby Lake-G",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 791,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-8709G-SoC.278842.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 4722,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-8709G-SoC.278842.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

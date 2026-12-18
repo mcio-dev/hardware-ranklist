@@ -1,0 +1,46 @@
+{
+  "id": "intel-core-i9-10850k",
+  "model": "Core i9-10850K",
+  "brand": "Intel",
+  "gen": "酷睿 10 代",
+  "series": 10,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/205904/intel-core-i910850k-processor-20m-cache-up-to-5-20-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Comet Lake-S",
+    "核心 / 线程": "10/20"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2457,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-10850K-Processor-Benchmarks-and-Specs.530376.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1314,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-10850K-Processor-Benchmarks-and-Specs.530376.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 15538,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-10850K-Processor-Benchmarks-and-Specs.530376.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 9735,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-10850K-Processor-Benchmarks-and-Specs.530376.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "intel-arc-a310-mobile",
+  "model": "Arc A310",
+  "brand": "Intel",
+  "gen": "Xe HPG",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Xe HPG",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 11915,
+      "url": "https://www.notebookcheck.net/Intel-Arc-A310-Benchmarks-and-Specs.816033.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 3269,
+      "url": "https://www.notebookcheck.net/Intel-Arc-A310-Benchmarks-and-Specs.816033.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 8464,
+      "url": "https://www.notebookcheck.net/Intel-Arc-A310-Benchmarks-and-Specs.816033.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 53771,
+      "url": "https://www.notebookcheck.net/Intel-Arc-A310-Benchmarks-and-Specs.816033.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

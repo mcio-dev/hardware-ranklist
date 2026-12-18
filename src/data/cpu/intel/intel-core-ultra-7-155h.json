@@ -1,0 +1,56 @@
+{
+  "id": "intel-core-ultra-7-155h",
+  "model": "Core Ultra 7 155H",
+  "brand": "Intel",
+  "gen": "Core Ultra 1 系列",
+  "series": 21,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5X"],
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/236847/intel-core-ultra-7-processor-155h-24m-cache-up-to-4-80-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Meteor Lake-H",
+    "核心 / 线程": "16/22"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 24386,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+Ultra+7+155H&id=5677",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 15028,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-155H-Processor-Benchmarks-and-Specs.783323.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 52,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1743,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-155H-Processor-Benchmarks-and-Specs.783323.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 52,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 12385,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-155H-Processor-Benchmarks-and-Specs.783323.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 55,
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 2450,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-155H-Processor-Benchmarks-and-Specs.783323.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 56,
+      "collected": "2026-12-17"
+    }
+  }
+}

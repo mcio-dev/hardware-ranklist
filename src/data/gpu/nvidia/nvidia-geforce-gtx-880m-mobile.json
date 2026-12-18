@@ -1,0 +1,41 @@
+{
+  "id": "nvidia-geforce-gtx-880m-mobile",
+  "model": "GTX 880M",
+  "brand": "NVIDIA",
+  "gen": "GTX 800 系列",
+  "series": 0.08,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Kepler",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 8578,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-880M.107622.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 10,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 6101,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-880M.107622.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 10,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 29036.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-880M.107622.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

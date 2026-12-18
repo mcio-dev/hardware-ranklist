@@ -1,0 +1,32 @@
+{
+  "id": "intel-core-i5-9400h",
+  "model": "Core i5-9400H",
+  "brand": "Intel",
+  "gen": "酷睿 9 代",
+  "series": 9,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/191078/intel-core-i59400h-processor-8m-cache-up-to-4-30-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Coffee Lake-H",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 823,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-9400H-Processor-Benchmarks-and-Specs.416734.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 4906,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-9400H-Processor-Benchmarks-and-Specs.416734.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "intel-pentium-silver-n6000",
+  "model": "Pentium Silver N6000",
+  "brand": "Intel",
+  "gen": "Pentium / Jasper Lake",
+  "series": 11,
+  "platform": "mobile",
+  "memory": ["DDR4", "LPDDR4X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/212330/intel-pentium-silver-n6000-processor-4m-cache-up-to-3-30-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Jasper Lake",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 291,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-Silver-N6000-Processor-Benchmarks-and-Specs.514518.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 672.5,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-Silver-N6000-Processor-Benchmarks-and-Specs.514518.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 1699,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-Silver-N6000-Processor-Benchmarks-and-Specs.514518.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 1376,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-Silver-N6000-Processor-Benchmarks-and-Specs.514518.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

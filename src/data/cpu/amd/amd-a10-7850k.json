@@ -1,0 +1,25 @@
+{
+  "id": "amd-a10-7850k",
+  "model": "A10-7850K",
+  "brand": "AMD",
+  "gen": "Kaveri",
+  "series": 0,
+  "platform": "desktop",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Kaveri",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 318,
+      "url": "https://www.notebookcheck.net/AMD-A-Series-A10-7850K-APU-Desktop.112876.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

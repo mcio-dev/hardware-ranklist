@@ -1,0 +1,26 @@
+{
+  "id": "intel-pentium-3556u",
+  "model": "Pentium 3556U",
+  "brand": "Intel",
+  "gen": "Pentium / Haswell",
+  "series": 2,
+  "platform": "mobile",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Haswell",
+    "核心 / 线程": "2/2"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 125.5,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-3556U-Notebook-Processor.102742.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

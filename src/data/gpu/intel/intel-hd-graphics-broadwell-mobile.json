@@ -1,0 +1,37 @@
+{
+  "id": "intel-hd-graphics-broadwell-mobile",
+  "model": "HD Graphics (Broadwell)",
+  "brand": "Intel",
+  "gen": "Gen. 8 Broadwell",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 8 Broadwell"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 641,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-Broadwell.127915.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 463,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-Broadwell.127915.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 5077,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-Broadwell.127915.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

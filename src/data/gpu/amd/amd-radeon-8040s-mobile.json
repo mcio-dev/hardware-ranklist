@@ -1,0 +1,51 @@
+{
+  "id": "amd-radeon-8040s-mobile",
+  "model": "Radeon 8040S",
+  "brand": "AMD",
+  "gen": "RDNA 3.5",
+  "series": 5,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "RDNA 3.5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 18783,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-8040S-Benchmarks-and-Specs.942047.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 4033,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-8040S-Benchmarks-and-Specs.942047.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 4502,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-8040S-Benchmarks-and-Specs.942047.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 12374,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-8040S-Benchmarks-and-Specs.942047.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 47073,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-8040S-Benchmarks-and-Specs.942047.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

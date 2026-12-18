@@ -1,0 +1,66 @@
+{
+  "id": "nvidia-geforce-rtx-5080-laptop",
+  "model": "RTX 5080 Laptop",
+  "brand": "NVIDIA",
+  "gen": "RTX 50 系列",
+  "series": 5,
+  "platform": "mobile",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/laptops/50-series/",
+  "officialScope": "catalog",
+  "specs": {
+    "显存容量": "16 GB",
+    "架构": "Blackwell",
+    "显存类型": "GDDR7"
+  },
+  "scores": {
+    "time-spy": {
+      "value": 21453,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5080-Laptop-Benchmarks-and-Specs.934946.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 18,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 20838,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5080-Laptop-Benchmarks-and-Specs.934946.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 5181.5,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5080-Laptop-Benchmarks-and-Specs.934946.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 12,
+      "collected": "2026-12-17"
+    },
+    "3dmark11-graphics": {
+      "value": 63968,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5080-Laptop-Benchmarks-and-Specs.934946.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 19,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 47592,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5080-Laptop-Benchmarks-and-Specs.934946.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 20,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 67446,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5080-Laptop-Benchmarks-and-Specs.934946.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  },
+  "gpuType": "discrete"
+}

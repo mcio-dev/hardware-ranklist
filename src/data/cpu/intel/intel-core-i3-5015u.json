@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-i3-5015u",
+  "model": "Core i3-5015U",
+  "brand": "Intel",
+  "gen": "酷睿 5 代",
+  "series": 5,
+  "platform": "mobile",
+  "memory": ["DDR3L"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/84698/intel-core-i35015u-processor-3m-cache-2-10-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Broadwell",
+    "核心 / 线程": "2/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 214,
+      "url": "https://www.notebookcheck.net/Intel-Core-i3-5015U-Notebook-Processor.139921.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

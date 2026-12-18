@@ -1,0 +1,41 @@
+{
+  "id": "nvidia-geforce-gtx-680-desktop",
+  "model": "GTX 680",
+  "brand": "NVIDIA",
+  "gen": "GTX 600 系列",
+  "series": 0.06,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Kepler",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 10216.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-680-Benchmarks.92915.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 7587,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-680-Benchmarks.92915.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 24660,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-680-Benchmarks.92915.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

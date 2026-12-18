@@ -1,0 +1,40 @@
+{
+  "id": "amd-radeon-rx-590-desktop-desktop",
+  "model": "RX 590",
+  "brand": "AMD",
+  "gen": "RX 500 系列",
+  "series": 5,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Polaris",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 23362.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-590-Desktop-GPU-Benchmarks-and-Specs.400721.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 16813.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-590-Desktop-GPU-Benchmarks-and-Specs.400721.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 35704,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-590-Desktop-GPU-Benchmarks-and-Specs.400721.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

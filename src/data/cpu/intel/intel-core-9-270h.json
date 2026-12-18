@@ -1,0 +1,39 @@
+{
+  "id": "intel-core-9-270h",
+  "model": "Core 9 270H",
+  "brand": "Intel",
+  "gen": "Core 2 系列",
+  "series": 19,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/241947/intel-core-9-processor-270h-24m-cache-up-to-5-80-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Raptor Lake-H Refresh",
+    "核心 / 线程": "14/20"
+  },
+  "scores": {
+    "r23-single": {
+      "value": 2040,
+      "url": "https://www.notebookcheck.net/Intel-Core-9-270H-Processor-Benchmarks-and-Specs.936194.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 18000,
+      "url": "https://www.notebookcheck.net/Intel-Core-9-270H-Processor-Benchmarks-and-Specs.936194.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 13262,
+      "url": "https://www.notebookcheck.net/Intel-Core-9-270H-Processor-Benchmarks-and-Specs.936194.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

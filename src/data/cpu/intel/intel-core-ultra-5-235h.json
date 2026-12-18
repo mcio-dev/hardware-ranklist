@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-ultra-5-235h",
+  "model": "Core Ultra 5 235H",
+  "brand": "Intel",
+  "gen": "Core Ultra 2 系列",
+  "series": 22,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/241748/intel-core-ultra-5-processor-235h-18m-cache-up-to-5-00-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Arrow Lake-H",
+    "核心 / 线程": "14/14"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 14451,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-235H-Processor-Benchmarks-and-Specs.944681.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

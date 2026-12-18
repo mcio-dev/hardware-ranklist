@@ -1,0 +1,25 @@
+{
+  "id": "amd-ryzen-9-h-270",
+  "model": "Ryzen 9 H 270",
+  "brand": "AMD",
+  "gen": "Zen 4",
+  "series": 4,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Hawk Point-HS (Zen 4)",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 12330,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-H-270-Processor-Benchmarks-and-Specs.1082234.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

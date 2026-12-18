@@ -1,0 +1,25 @@
+{
+  "id": "intel-celeron-5205u",
+  "model": "Celeron 5205U",
+  "brand": "Intel",
+  "gen": "Celeron / Comet Lake-U",
+  "series": 7,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Comet Lake-U",
+    "核心 / 线程": "2/2"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 747,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-5205U-Laptop-Processor.440840.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

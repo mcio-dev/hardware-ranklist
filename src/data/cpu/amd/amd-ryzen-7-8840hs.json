@@ -1,0 +1,50 @@
+{
+  "id": "amd-ryzen-7-8840hs",
+  "model": "Ryzen 7 8840HS",
+  "brand": "AMD",
+  "gen": "Zen 4",
+  "series": 4,
+  "platform": "desktop",
+  "memory": ["DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Hawk Point-HS (Zen 4)",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2045,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-8840HS-Processor-Benchmarks-and-Specs.780985.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1737,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-8840HS-Processor-Benchmarks-and-Specs.780985.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 13082,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-8840HS-Processor-Benchmarks-and-Specs.780985.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 11279,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-8840HS-Processor-Benchmarks-and-Specs.780985.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    }
+  }
+}

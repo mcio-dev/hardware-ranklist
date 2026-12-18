@@ -1,0 +1,25 @@
+{
+  "id": "amd-ryzen-7-pro-6850hs",
+  "model": "Ryzen 7 PRO 6850HS",
+  "brand": "AMD",
+  "gen": "Zen 3+",
+  "series": 3.5,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Rembrandt-HS (Zen 3+)",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 9904,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-PRO-6850HS-Processor-Benchmarks-and-Specs.615516.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "amd-ryzen-3-7320c",
+  "model": "Ryzen 3 7320C",
+  "brand": "AMD",
+  "gen": "Zen 2",
+  "series": 2,
+  "platform": "mobile",
+  "memory": ["LPDDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Mendocino (Zen 2)",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 3644,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-3-7320C-Processor-Benchmarks-and-Specs.719607.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

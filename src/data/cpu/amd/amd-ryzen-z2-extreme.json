@@ -1,0 +1,50 @@
+{
+  "id": "amd-ryzen-z2-extreme",
+  "model": "Ryzen Z2 Extreme",
+  "brand": "AMD",
+  "gen": "Zen 5",
+  "series": 5,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Strix Point (Zen 5)",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2165.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-Z2-Extreme-Processor-Benchmarks-and-Specs.949806.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1963,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-Z2-Extreme-Processor-Benchmarks-and-Specs.949806.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 13668,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-Z2-Extreme-Processor-Benchmarks-and-Specs.949806.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 12072,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-Z2-Extreme-Processor-Benchmarks-and-Specs.949806.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "intel-pentium-3825u",
+  "model": "Pentium 3825U",
+  "brand": "Intel",
+  "gen": "Pentium / Broadwell",
+  "series": 7,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Broadwell",
+    "核心 / 线程": "2/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 190,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-3825U-Notebook-Processor.139911.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

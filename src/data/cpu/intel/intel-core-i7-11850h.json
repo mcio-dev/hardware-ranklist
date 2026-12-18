@@ -1,0 +1,49 @@
+{
+  "id": "intel-core-i7-11850h",
+  "model": "Core i7-11850H",
+  "brand": "Intel",
+  "gen": "酷睿 11 代",
+  "series": 11,
+  "platform": "mobile",
+  "memory": ["DDR4", "LPDDR4X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/213799/intel-core-i711850h-processor-24m-cache-up-to-4-80-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Tiger Lake-H",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1767.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11850H-Processor-Benchmarks-and-Specs.539134.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1532.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11850H-Processor-Benchmarks-and-Specs.539134.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 10857,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11850H-Processor-Benchmarks-and-Specs.539134.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 9481,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11850H-Processor-Benchmarks-and-Specs.539134.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-i7-11600h",
+  "model": "Core i7-11600H",
+  "brand": "Intel",
+  "gen": "酷睿 11 代",
+  "series": 11,
+  "platform": "mobile",
+  "memory": ["DDR4", "LPDDR4X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/213802/intel-core-i711600h-processor-18m-cache-up-to-4-60-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Tiger Lake H45",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 7795,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11600H-Processor-Benchmarks-and-Specs.601237.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

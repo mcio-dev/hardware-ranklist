@@ -1,0 +1,49 @@
+{
+  "id": "amd-ryzen-7-4800h",
+  "model": "Ryzen 7 4800H",
+  "brand": "AMD",
+  "gen": "Zen 2",
+  "series": 2,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Renoir-H (Zen 2)",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1854,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-4800H-Laptop-Processor-Benchmarks-and-Specs.449893.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 21,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1253.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-4800H-Laptop-Processor-Benchmarks-and-Specs.449893.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 11135.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-4800H-Laptop-Processor-Benchmarks-and-Specs.449893.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 7658,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-4800H-Laptop-Processor-Benchmarks-and-Specs.449893.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

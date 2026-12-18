@@ -1,0 +1,46 @@
+{
+  "id": "intel-core-i3-10100y",
+  "model": "Core i3-10100Y",
+  "brand": "Intel",
+  "gen": "酷睿 10 代",
+  "series": 10,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/213356/intel-core-i310100y-processor-4m-cache-up-to-3-90-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Amber Lake-Y",
+    "核心 / 线程": "2/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 220,
+      "url": "https://www.notebookcheck.net/Intel-Core-i3-10100Y-Processor-Benchmarks-and-Specs.562440.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 788,
+      "url": "https://www.notebookcheck.net/Intel-Core-i3-10100Y-Processor-Benchmarks-and-Specs.562440.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 1375,
+      "url": "https://www.notebookcheck.net/Intel-Core-i3-10100Y-Processor-Benchmarks-and-Specs.562440.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 2173,
+      "url": "https://www.notebookcheck.net/Intel-Core-i3-10100Y-Processor-Benchmarks-and-Specs.562440.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

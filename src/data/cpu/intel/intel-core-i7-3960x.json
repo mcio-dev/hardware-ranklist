@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-i7-3960x",
+  "model": "Core i7-3960X",
+  "brand": "Intel",
+  "gen": "酷睿 3 代",
+  "series": 3,
+  "platform": "desktop",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/63696/intel-core-i73960x-processor-extreme-edition-15m-cache-up-to-3-90-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Sandy Bridge-E",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1158,
+      "url": "https://www.notebookcheck.net/Core-i7-3960X-and-i7-2700K-Desktop-CPUs-in-Review.67771.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

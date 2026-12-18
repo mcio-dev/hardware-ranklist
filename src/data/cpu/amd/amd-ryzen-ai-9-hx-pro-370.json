@@ -1,0 +1,50 @@
+{
+  "id": "amd-ryzen-ai-9-hx-pro-370",
+  "model": "Ryzen AI 9 HX PRO 370",
+  "brand": "AMD",
+  "gen": "Zen 5",
+  "series": 5,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Strix Point-HX PRO (Zen 5)",
+    "核心 / 线程": "12/24"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 3178,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-9-HX-PRO-370-Processor-Benchmarks-and-Specs.901773.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1992,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-9-HX-PRO-370-Processor-Benchmarks-and-Specs.901773.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 18520,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-9-HX-PRO-370-Processor-Benchmarks-and-Specs.901773.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 14428.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-9-HX-PRO-370-Processor-Benchmarks-and-Specs.901773.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

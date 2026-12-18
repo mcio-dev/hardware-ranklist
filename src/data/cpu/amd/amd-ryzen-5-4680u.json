@@ -1,0 +1,39 @@
+{
+  "id": "amd-ryzen-5-4680u",
+  "model": "Ryzen 5 4680U",
+  "brand": "AMD",
+  "gen": "Zen 2",
+  "series": 2,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Renoir-U (Zen 2)",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1291,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-4680U-Processor-Benchmarks-and-Specs.532746.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1163,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-4680U-Processor-Benchmarks-and-Specs.532746.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 7073,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-4680U-Processor-Benchmarks-and-Specs.532746.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

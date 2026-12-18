@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-i5-6287u",
+  "model": "Core i5-6287U",
+  "brand": "Intel",
+  "gen": "酷睿 6 代",
+  "series": 6,
+  "platform": "mobile",
+  "memory": ["DDR3L", "DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/91164/intel-core-i56287u-processor-4m-cache-up-to-3-50-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Skylake",
+    "核心 / 线程": "2/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 345,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-6287U-Notebook-Processor.149849.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

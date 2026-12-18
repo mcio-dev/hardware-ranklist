@@ -1,0 +1,25 @@
+{
+  "id": "intel-celeron-n5095a",
+  "model": "Celeron N5095A",
+  "brand": "Intel",
+  "gen": "Celeron / Jasper Lake",
+  "series": 11,
+  "platform": "desktop",
+  "memory": ["DDR4", "LPDDR4X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Jasper Lake",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 1575,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-N5095A-Processor-Benchmarks-and-Specs.885863.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

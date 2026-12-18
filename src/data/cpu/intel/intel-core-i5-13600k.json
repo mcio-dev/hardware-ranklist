@@ -1,0 +1,55 @@
+{
+  "id": "intel-core-i5-13600k",
+  "model": "Core i5-13600K",
+  "brand": "Intel",
+  "gen": "酷睿 13 代",
+  "series": 13,
+  "platform": "desktop",
+  "memory": ["DDR4", "DDR5"],
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/230493/intel-core-i513600k-processor-24m-cache-up-to-5-10-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Raptor Lake",
+    "核心 / 线程": "14/20"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 37420,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i5-13600K&id=5008",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 24221,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-13600K-Processor-Benchmarks-and-Specs.666493.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2000.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-13600K-Processor-Benchmarks-and-Specs.666493.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 15890,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-13600K-Processor-Benchmarks-and-Specs.666493.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 3642,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-13600K-Processor-Benchmarks-and-Specs.666493.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

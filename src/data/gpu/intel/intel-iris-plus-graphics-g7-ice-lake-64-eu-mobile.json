@@ -1,0 +1,40 @@
+{
+  "id": "intel-iris-plus-graphics-g7-ice-lake-64-eu-mobile",
+  "model": "Iris Plus Graphics G7 (Ice Lake 64 EU)",
+  "brand": "Intel",
+  "gen": "Gen. 11 Ice Lake",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 11 Ice Lake"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 4187,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Plus-Graphics-G7-Ice-Lake-64-EU-Laptop-GPU.422866.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 28,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 2743,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Plus-Graphics-G7-Ice-Lake-64-EU-Laptop-GPU.422866.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 27,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 16163.5,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Plus-Graphics-G7-Ice-Lake-64-EU-Laptop-GPU.422866.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

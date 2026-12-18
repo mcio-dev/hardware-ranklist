@@ -1,0 +1,26 @@
+{
+  "id": "intel-atom-x7-z8700",
+  "model": "Atom x7-Z8700",
+  "brand": "Intel",
+  "gen": "Atom / Cherry Trail",
+  "series": 6,
+  "platform": "mobile",
+  "memory": ["DDR3L"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Cherry Trail",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 116,
+      "url": "https://www.notebookcheck.net/Intel-Atom-x7-Z8700-Benchmarks.140906.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "intel-uhd-graphics-605-mobile",
+  "model": "UHD Graphics 605",
+  "brand": "Intel",
+  "gen": "Gen. 9 Apollo Lake",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 9 Apollo Lake"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 675,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-605-GPU.271818.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 14,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 454,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-605-GPU.271818.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 10,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 4752.5,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-605-GPU.271818.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

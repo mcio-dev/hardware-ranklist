@@ -1,0 +1,37 @@
+{
+  "id": "amd-radeon-r5-kaveri-mobile",
+  "model": "R5 (Kaveri)",
+  "brand": "AMD",
+  "gen": "GCN 1.1",
+  "series": 5,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN 1.1"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 901,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R5-Kaveri.117384.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 572,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R5-Kaveri.117384.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 4317,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R5-Kaveri.117384.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

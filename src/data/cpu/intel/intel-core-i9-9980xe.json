@@ -1,0 +1,33 @@
+{
+  "id": "intel-core-i9-9980xe",
+  "model": "Core i9-9980XE",
+  "brand": "Intel",
+  "gen": "酷睿 9 代",
+  "series": 9,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/189126/intel-core-i99980xe-extreme-edition-processor-24-75m-cache-up-to-4-50-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Sky Lake-X",
+    "核心 / 线程": "18/36"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 3735.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-9980XE-Desktop-Processor-Benchmarks-and-Specs.435079.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 11930,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-9980XE-Desktop-Processor-Benchmarks-and-Specs.435079.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

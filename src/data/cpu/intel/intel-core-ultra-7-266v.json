@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-ultra-7-266v",
+  "model": "Core Ultra 7 266V",
+  "brand": "Intel",
+  "gen": "Core Ultra 2 系列",
+  "series": 22,
+  "platform": "mobile",
+  "memory": ["LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/240956/intel-core-ultra-7-processor-266v-12m-cache-up-to-5-00-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Lunar Lake",
+    "核心 / 线程": "8/8"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 10865,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-266V-Processor-Benchmarks-and-Specs.893255.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

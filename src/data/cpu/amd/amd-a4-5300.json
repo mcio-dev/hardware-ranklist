@@ -1,0 +1,25 @@
+{
+  "id": "amd-a4-5300",
+  "model": "A4-5300",
+  "brand": "AMD",
+  "gen": "Trinity",
+  "series": 0,
+  "platform": "desktop",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Trinity",
+    "核心 / 线程": "2/2"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 107,
+      "url": "https://www.notebookcheck.net/AMD-A-Series-Desktop-AMD-A4-5300-Processor.91973.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

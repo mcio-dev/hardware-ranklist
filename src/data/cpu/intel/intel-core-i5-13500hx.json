@@ -1,0 +1,49 @@
+{
+  "id": "intel-core-i5-13500hx",
+  "model": "Core i5-13500HX",
+  "brand": "Intel",
+  "gen": "酷睿 13 代",
+  "series": 13,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/232156/intel-core-i513500hx-processor-24m-cache-up-to-4-70-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Raptor Lake-HX",
+    "核心 / 线程": "14/20"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2863,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-13500HX-Processor-Benchmarks-and-Specs.677230.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1730.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-13500HX-Processor-Benchmarks-and-Specs.677230.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 18334,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-13500HX-Processor-Benchmarks-and-Specs.677230.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 13404,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-13500HX-Processor-Benchmarks-and-Specs.677230.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

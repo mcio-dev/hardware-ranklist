@@ -1,0 +1,21 @@
+{
+  "id": "amd-radeon-780m-desktop",
+  "brand": "AMD",
+  "model": "Radeon 780M",
+  "platform": "desktop",
+  "gpuType": "integrated",
+  "gen": "RDNA 3",
+  "series": 5,
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {},
+  "scores": {
+    "steel-nomad": {
+      "value": 501,
+      "url": "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20780M%20(desktop)+review",
+      "publisher": "UL Solutions",
+      "method": "公开聚合分",
+      "collected": "2026-12-17"
+    }
+  }
+}

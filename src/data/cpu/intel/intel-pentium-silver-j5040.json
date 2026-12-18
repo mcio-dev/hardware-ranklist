@@ -1,0 +1,46 @@
+{
+  "id": "intel-pentium-silver-j5040",
+  "model": "Pentium Silver J5040",
+  "brand": "Intel",
+  "gen": "Pentium / Gemini Lake Refresh",
+  "series": 8,
+  "platform": "desktop",
+  "memory": ["DDR4", "LPDDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gemini Lake Refresh",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 279,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-Silver-J5040-Processor-Benchmarks-and-Specs.671650.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 519,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-Silver-J5040-Processor-Benchmarks-and-Specs.671650.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 1634,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-Silver-J5040-Processor-Benchmarks-and-Specs.671650.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 1306,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-Silver-J5040-Processor-Benchmarks-and-Specs.671650.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

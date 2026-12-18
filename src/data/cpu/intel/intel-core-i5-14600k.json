@@ -1,0 +1,52 @@
+{
+  "id": "intel-core-i5-14600k",
+  "model": "Core i5-14600K",
+  "brand": "Intel",
+  "gen": "酷睿 14 代",
+  "series": 14,
+  "platform": "desktop",
+  "memory": ["DDR4", "DDR5"],
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Raptor Lake",
+    "核心 / 线程": "14/20"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 38306,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i5-14600K&id=5720",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 24491,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-14600K-Processor-Benchmarks-and-Specs.790507.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2064,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-14600K-Processor-Benchmarks-and-Specs.790507.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 17409,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-14600K-Processor-Benchmarks-and-Specs.790507.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 3640,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-14600K-Processor-Benchmarks-and-Specs.790507.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

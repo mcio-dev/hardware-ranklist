@@ -1,0 +1,26 @@
+{
+  "id": "amd-a4-1200",
+  "model": "A4-1200",
+  "brand": "AMD",
+  "gen": "Temash",
+  "series": 0,
+  "platform": "mobile",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Temash",
+    "核心 / 线程": "2/2"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 31,
+      "url": "https://www.notebookcheck.net/AMD-A-Series-A4-1200-Notebook-Processor.92892.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

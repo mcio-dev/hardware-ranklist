@@ -1,0 +1,25 @@
+{
+  "id": "amd-ryzen-ai-max-390",
+  "model": "Ryzen AI Max 390",
+  "brand": "AMD",
+  "gen": "Zen 5",
+  "series": 5,
+  "platform": "mobile",
+  "memory": ["LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Strix Halo (Zen 5)",
+    "核心 / 线程": "12/24"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 17557,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-Max-390-Processor-Benchmarks-and-Specs.942337.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

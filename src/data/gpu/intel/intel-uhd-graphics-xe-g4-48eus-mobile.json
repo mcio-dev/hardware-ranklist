@@ -1,0 +1,55 @@
+{
+  "id": "intel-uhd-graphics-xe-g4-48eus-mobile",
+  "model": "UHD Graphics Xe G4 48EUs",
+  "brand": "Intel",
+  "gen": "Gen. 11 Ice Lake",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 11 Ice Lake"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 3643,
+      "url": "https://www.notebookcheck.net/Intel-Tiger-Lake-U-Xe-Graphics-G4-48-EUs-GPU-Benchmarks-and-Specs.466210.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 16,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 801,
+      "url": "https://www.notebookcheck.net/Intel-Tiger-Lake-U-Xe-Graphics-G4-48-EUs-GPU-Benchmarks-and-Specs.466210.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 14,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 754,
+      "url": "https://www.notebookcheck.net/Intel-Tiger-Lake-U-Xe-Graphics-G4-48-EUs-GPU-Benchmarks-and-Specs.466210.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 2469,
+      "url": "https://www.notebookcheck.net/Intel-Tiger-Lake-U-Xe-Graphics-G4-48-EUs-GPU-Benchmarks-and-Specs.466210.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 16,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 12343.5,
+      "url": "https://www.notebookcheck.net/Intel-Tiger-Lake-U-Xe-Graphics-G4-48-EUs-GPU-Benchmarks-and-Specs.466210.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

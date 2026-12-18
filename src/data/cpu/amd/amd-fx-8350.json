@@ -1,0 +1,25 @@
+{
+  "id": "amd-fx-8350",
+  "model": "FX-8350",
+  "brand": "AMD",
+  "gen": "Vishera",
+  "series": 0,
+  "platform": "desktop",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Vishera",
+    "核心 / 线程": "8/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 636,
+      "url": "https://www.notebookcheck.net/AMD-FX-Series-Desktop-FX-8350-Notebook-Processor.91968.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

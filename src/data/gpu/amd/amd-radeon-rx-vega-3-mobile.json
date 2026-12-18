@@ -1,0 +1,48 @@
+{
+  "id": "amd-radeon-rx-vega-3-mobile",
+  "model": "RX Vega 3",
+  "brand": "AMD",
+  "gen": "Vega",
+  "series": 5,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Vega"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1723.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-Vega-3-GPU.278652.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 14,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 393,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-Vega-3-GPU.278652.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 11,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 1171.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-Vega-3-GPU.278652.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 16,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 11103,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-Vega-3-GPU.278652.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    }
+  }
+}

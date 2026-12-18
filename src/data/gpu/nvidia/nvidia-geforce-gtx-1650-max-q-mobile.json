@@ -1,0 +1,48 @@
+{
+  "id": "nvidia-geforce-gtx-1650-max-q-mobile",
+  "model": "GTX 1650 Max-Q",
+  "brand": "NVIDIA",
+  "gen": "GTX 16 系列",
+  "series": 0.16,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Turing"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 11082.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1650-Max-Q-GPU-Benchmarks-and-Specs.418763.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 14,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 3016,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1650-Max-Q-GPU-Benchmarks-and-Specs.418763.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 10,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 7779,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1650-Max-Q-GPU-Benchmarks-and-Specs.418763.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 12,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 32040.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1650-Max-Q-GPU-Benchmarks-and-Specs.418763.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

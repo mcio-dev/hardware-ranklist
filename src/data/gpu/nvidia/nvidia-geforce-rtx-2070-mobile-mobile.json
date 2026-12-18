@@ -1,0 +1,49 @@
+{
+  "id": "nvidia-geforce-rtx-2070-mobile-mobile",
+  "model": "RTX 2070 Mobile",
+  "brand": "NVIDIA",
+  "gen": "RTX 20 系列",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Turing",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 26005,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2070-Laptop-Graphics-Card.384936.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 21,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 7738,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2070-Laptop-Graphics-Card.384936.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 18,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 20392,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2070-Laptop-Graphics-Card.384936.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 19,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 42409.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2070-Laptop-Graphics-Card.384936.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

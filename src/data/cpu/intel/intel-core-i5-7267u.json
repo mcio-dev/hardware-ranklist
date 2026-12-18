@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-i5-7267u",
+  "model": "Core i5-7267U",
+  "brand": "Intel",
+  "gen": "酷睿 7 代",
+  "series": 7,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/97528/intel-core-i57267u-processor-4m-cache-up-to-3-50-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Kaby Lake",
+    "核心 / 线程": "2/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 383,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-7267U-Notebook-Processor.190363.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "amd-ryzen-3-1300x",
+  "model": "Ryzen 3 1300X",
+  "brand": "AMD",
+  "gen": "Zen 1",
+  "series": 1,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Summit Ridge (Zen)",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 558,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-3-1300X-CPU-Benchmarks-and-Specs.272898.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 947,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-3-1300X-CPU-Benchmarks-and-Specs.272898.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 3486,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-3-1300X-CPU-Benchmarks-and-Specs.272898.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 4122,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-3-1300X-CPU-Benchmarks-and-Specs.272898.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

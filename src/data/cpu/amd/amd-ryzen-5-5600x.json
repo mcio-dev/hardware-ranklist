@@ -1,0 +1,52 @@
+{
+  "id": "amd-ryzen-5-5600x",
+  "model": "Ryzen 5 5600X",
+  "brand": "AMD",
+  "gen": "Zen 3",
+  "series": 3,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "officialUrl": "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-5-5600x.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Vermeer (Zen 3)",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 21820,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=AMD+Ryzen+5+5600X&id=3859",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 11838,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-5600X-Processor-Benchmarks-and-Specs.508454.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1541,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-5600X-Processor-Benchmarks-and-Specs.508454.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 9023,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-5600X-Processor-Benchmarks-and-Specs.508454.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 1968,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-5600X-Processor-Benchmarks-and-Specs.508454.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

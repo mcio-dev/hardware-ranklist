@@ -1,0 +1,46 @@
+{
+  "id": "intel-core-i3-10320",
+  "model": "Core i3-10320",
+  "brand": "Intel",
+  "gen": "酷睿 10 代",
+  "series": 10,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/199280/intel-core-i310320-processor-8m-cache-up-to-4-60-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Comet Lake-S",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 949,
+      "url": "https://www.notebookcheck.net/Intel-Core-i3-10320-Processor-Benchmarks-and-Specs.577707.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1185,
+      "url": "https://www.notebookcheck.net/Intel-Core-i3-10320-Processor-Benchmarks-and-Specs.577707.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 5986,
+      "url": "https://www.notebookcheck.net/Intel-Core-i3-10320-Processor-Benchmarks-and-Specs.577707.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 5472,
+      "url": "https://www.notebookcheck.net/Intel-Core-i3-10320-Processor-Benchmarks-and-Specs.577707.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

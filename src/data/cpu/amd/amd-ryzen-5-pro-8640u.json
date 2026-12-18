@@ -1,0 +1,25 @@
+{
+  "id": "amd-ryzen-5-pro-8640u",
+  "model": "Ryzen 5 PRO 8640U",
+  "brand": "AMD",
+  "gen": "Zen 4",
+  "series": 4,
+  "platform": "desktop",
+  "memory": ["DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Hawk Point-U (Zen 4)",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 9039,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-PRO-8640U-Processor-Benchmarks-and-Specs.1469370.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

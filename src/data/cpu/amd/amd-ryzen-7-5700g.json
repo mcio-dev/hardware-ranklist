@@ -1,0 +1,49 @@
+{
+  "id": "amd-ryzen-7-5700g",
+  "model": "Ryzen 7 5700G",
+  "brand": "AMD",
+  "gen": "Zen 3",
+  "series": 3,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Cezanne (Zen 3)",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2107,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-5700G-Processor-Benchmarks-and-Specs.589479.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1494,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-5700G-Processor-Benchmarks-and-Specs.589479.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 12830.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-5700G-Processor-Benchmarks-and-Specs.589479.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 9407,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-5700G-Processor-Benchmarks-and-Specs.589479.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

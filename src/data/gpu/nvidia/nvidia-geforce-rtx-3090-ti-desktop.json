@@ -1,0 +1,55 @@
+{
+  "id": "nvidia-geforce-rtx-3090-ti-desktop",
+  "model": "RTX 3090 Ti",
+  "brand": "NVIDIA",
+  "gen": "RTX 30 系列",
+  "series": 3,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Ampere",
+    "显存类型": "GDDR6X"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 69481,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3090-Ti-GPU-Benchmarks-and-Specs.635434.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 21645,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3090-Ti-GPU-Benchmarks-and-Specs.635434.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 24392,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3090-Ti-GPU-Benchmarks-and-Specs.635434.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 5763,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3090-Ti-GPU-Benchmarks-and-Specs.635434.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 53110,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3090-Ti-GPU-Benchmarks-and-Specs.635434.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "amd-radeon-rx-6800m",
+  "model": "RX 6800M",
+  "brand": "AMD",
+  "gen": "RX 6000 系列",
+  "series": 6,
+  "platform": "mobile",
+  "officialUrl": "https://www.amd.com/en/products/graphics/laptops.html",
+  "officialScope": "catalog",
+  "specs": {
+    "显存容量": "12 GB",
+    "架构": "RDNA 2",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "time-spy": {
+      "value": 11256.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6800M-GPU-Benchmarks-and-Specs.542121.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 2206,
+      "publisher": "UL Solutions",
+      "method": "公开聚合分",
+      "url": "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%206800M+review",
+      "collected": "2026-12-17"
+    },
+    "3dmark11-graphics": {
+      "value": 40390.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6800M-GPU-Benchmarks-and-Specs.542121.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 34199,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6800M-GPU-Benchmarks-and-Specs.542121.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 46433.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6800M-GPU-Benchmarks-and-Specs.542121.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  },
+  "gpuType": "discrete"
+}

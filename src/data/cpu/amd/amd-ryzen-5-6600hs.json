@@ -1,0 +1,46 @@
+{
+  "id": "amd-ryzen-5-6600hs",
+  "model": "Ryzen 5 6600HS",
+  "brand": "AMD",
+  "gen": "Zen 3+",
+  "series": 3.5,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Rembrandt-HS (Zen 3+)",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1656,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-6600HS-Processor-Benchmarks-and-Specs.591456.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1465,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-6600HS-Processor-Benchmarks-and-Specs.591456.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 9131,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-6600HS-Processor-Benchmarks-and-Specs.591456.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 7718,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-6600HS-Processor-Benchmarks-and-Specs.591456.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

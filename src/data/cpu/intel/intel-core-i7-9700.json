@@ -1,0 +1,32 @@
+{
+  "id": "intel-core-i7-9700",
+  "model": "Core i7-9700",
+  "brand": "Intel",
+  "gen": "酷睿 9 代",
+  "series": 9,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/191792/intel-core-i79700-processor-12m-cache-up-to-4-70-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Coffee Lake-R",
+    "核心 / 线程": "8/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1254,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-9700-Processor-Benchmarks-and-Specs.477192.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 5970,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-9700-Processor-Benchmarks-and-Specs.477192.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

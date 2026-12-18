@@ -1,0 +1,26 @@
+{
+  "id": "intel-atom-x5-z8350",
+  "model": "Atom x5-Z8350",
+  "brand": "Intel",
+  "gen": "Atom / Cherry Trail",
+  "series": 6,
+  "platform": "mobile",
+  "memory": ["DDR3L"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Cherry Trail",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 97,
+      "url": "https://www.notebookcheck.net/Intel-Atom-x5-Z8350-SoC.167868.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 10,
+      "collected": "2026-12-17"
+    }
+  }
+}

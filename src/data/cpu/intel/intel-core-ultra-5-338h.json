@@ -1,0 +1,47 @@
+{
+  "id": "intel-core-ultra-5-338h",
+  "model": "Core Ultra 5 338H",
+  "brand": "Intel",
+  "gen": "Core Ultra 3 系列",
+  "series": 23,
+  "platform": "mobile",
+  "memory": ["LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/245531/intel-core-ultra-5-processor-338h-18m-cache-up-to-4-70-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Panther Lake",
+    "核心 / 线程": "12/12"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2504,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-338H-Processor-Benchmarks-and-Specs.1196619.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2044,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-338H-Processor-Benchmarks-and-Specs.1196619.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 16331,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-338H-Processor-Benchmarks-and-Specs.1196619.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 13368,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-338H-Processor-Benchmarks-and-Specs.1196619.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

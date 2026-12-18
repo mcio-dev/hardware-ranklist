@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-i7-13850hx",
+  "model": "Core i7-13850HX",
+  "brand": "Intel",
+  "gen": "酷睿 13 代",
+  "series": 13,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/232161/intel-core-i713850hx-processor-30m-cache-up-to-5-30-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Raptor Lake-HX",
+    "核心 / 线程": "20/28"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 16782,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-13850HX-Processor-Benchmarks-and-Specs.677227.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

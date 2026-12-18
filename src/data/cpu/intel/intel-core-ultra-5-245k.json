@@ -1,0 +1,52 @@
+{
+  "id": "intel-core-ultra-5-245k",
+  "model": "Core Ultra 5 245K",
+  "brand": "Intel",
+  "gen": "Core Ultra 2 系列",
+  "series": 22,
+  "platform": "desktop",
+  "memory": ["DDR5"],
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/241067/intel-core-ultra-5-processor-245k-24m-cache-up-to-5-20-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Arrow Lake-S",
+    "核心 / 线程": "14/14"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 42958,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+Ultra+5+245K&id=6324",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 25066,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-245K-review-The-perfect-balance-between-power-and-efficiency.906819.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2132,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-245K-review-The-perfect-balance-between-power-and-efficiency.906819.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 17575,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-245K-review-The-perfect-balance-between-power-and-efficiency.906819.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 3850,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-245K-review-The-perfect-balance-between-power-and-efficiency.906819.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

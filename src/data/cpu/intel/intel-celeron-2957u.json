@@ -1,0 +1,25 @@
+{
+  "id": "intel-celeron-2957u",
+  "model": "Celeron 2957U",
+  "brand": "Intel",
+  "gen": "Celeron / Haswell",
+  "series": 2,
+  "platform": "mobile",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Haswell",
+    "核心 / 线程": "2/2"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 105,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-2957U-Notebook-Processor.104913.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

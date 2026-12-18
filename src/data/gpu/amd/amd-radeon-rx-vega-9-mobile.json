@@ -1,0 +1,44 @@
+{
+  "id": "amd-radeon-rx-vega-9-mobile",
+  "model": "RX Vega 9",
+  "brand": "AMD",
+  "gen": "Vega",
+  "series": 5,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Vega"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 4380,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-Vega-9-GPU.436833.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 872,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-Vega-9-GPU.436833.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 2789,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-Vega-9-GPU.436833.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 13365,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-Vega-9-GPU.436833.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

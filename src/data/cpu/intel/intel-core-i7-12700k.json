@@ -1,0 +1,54 @@
+{
+  "id": "intel-core-i7-12700k",
+  "model": "Core i7-12700K",
+  "brand": "Intel",
+  "gen": "酷睿 12 代",
+  "series": 12,
+  "platform": "desktop",
+  "memory": ["DDR4", "DDR5"],
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/134594/intel-core-i712700k-processor-25m-cache-up-to-5-00-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Alder Lake",
+    "核心 / 线程": "12/20"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 34210,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-12700K&id=4609",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 19784,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-12700K-Processor-Benchmarks-and-Specs.589006.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1850.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-12700K-Processor-Benchmarks-and-Specs.589006.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 16200,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-12700K-Processor-Benchmarks-and-Specs.589006.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 3325,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-12700K-Processor-Benchmarks-and-Specs.589006.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

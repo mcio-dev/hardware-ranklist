@@ -1,0 +1,46 @@
+{
+  "id": "intel-core-i9-12900",
+  "model": "Core i9-12900",
+  "brand": "Intel",
+  "gen": "酷睿 12 代",
+  "series": 12,
+  "platform": "desktop",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/134597/intel-core-i912900-processor-30m-cache-up-to-5-10-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Alder Lake",
+    "核心 / 线程": "16/24"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 3299,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-12900-Processor-Benchmarks-and-Specs.613536.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1825,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-12900-Processor-Benchmarks-and-Specs.613536.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 18628,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-12900-Processor-Benchmarks-and-Specs.613536.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 13100,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-12900-Processor-Benchmarks-and-Specs.613536.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

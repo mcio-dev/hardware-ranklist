@@ -1,0 +1,25 @@
+{
+  "id": "amd-ryzen-3-pro-2200u",
+  "model": "Ryzen 3 PRO 2200U",
+  "brand": "AMD",
+  "gen": "Zen 1",
+  "series": 1,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Raven Ridge (Zen)",
+    "核心 / 线程": "2/4"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 2011,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-3-PRO-2200U-SoC.323396.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

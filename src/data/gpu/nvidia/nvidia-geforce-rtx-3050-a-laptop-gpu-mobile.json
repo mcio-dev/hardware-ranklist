@@ -1,0 +1,45 @@
+{
+  "id": "nvidia-geforce-rtx-3050-a-laptop-gpu-mobile",
+  "model": "RTX 3050 A Laptop",
+  "brand": "NVIDIA",
+  "gen": "RTX 30 系列",
+  "series": 3,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Ada Lovelace",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "time-spy": {
+      "value": 5881,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3050-A-Laptop-GPU-Benchmarks-and-Specs.867762.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 6390,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3050-A-Laptop-GPU-Benchmarks-and-Specs.867762.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 917,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3050-A-Laptop-GPU-Benchmarks-and-Specs.867762.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 16028,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3050-A-Laptop-GPU-Benchmarks-and-Specs.867762.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

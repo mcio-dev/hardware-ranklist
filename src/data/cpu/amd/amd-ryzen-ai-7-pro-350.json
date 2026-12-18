@@ -1,0 +1,50 @@
+{
+  "id": "amd-ryzen-ai-7-pro-350",
+  "model": "Ryzen AI 7 PRO 350",
+  "brand": "AMD",
+  "gen": "Zen 5",
+  "series": 5,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Krackan Point (Zen 5)",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2336.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-7-PRO-350-Processor-Benchmarks-and-Specs.950931.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1954,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-7-PRO-350-Processor-Benchmarks-and-Specs.950931.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 14278.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-7-PRO-350-Processor-Benchmarks-and-Specs.950931.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 13181,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-7-PRO-350-Processor-Benchmarks-and-Specs.950931.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    }
+  }
+}

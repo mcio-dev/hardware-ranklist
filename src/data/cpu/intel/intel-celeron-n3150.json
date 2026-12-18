@@ -1,0 +1,25 @@
+{
+  "id": "intel-celeron-n3150",
+  "model": "Celeron N3150",
+  "brand": "Intel",
+  "gen": "Celeron / Braswell",
+  "series": 6,
+  "platform": "mobile",
+  "memory": ["DDR3L"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/87258/intel-celeron-processor-n3150-2m-cache-up-to-2-08-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Braswell",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 118,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-N3150-SoC.146641.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

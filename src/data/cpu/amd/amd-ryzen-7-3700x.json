@@ -1,0 +1,32 @@
+{
+  "id": "amd-ryzen-7-3700x",
+  "model": "Ryzen 7 3700X",
+  "brand": "AMD",
+  "gen": "Zen 2",
+  "series": 2,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Matisse (Zen 2)",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2092,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-3700X-Desktop-CPU-Review-A-frugal-8-core-and-16-thread-processor.428750.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 9145,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-3700X-Desktop-CPU-Review-A-frugal-8-core-and-16-thread-processor.428750.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

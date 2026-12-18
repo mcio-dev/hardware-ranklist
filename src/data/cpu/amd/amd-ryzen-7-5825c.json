@@ -1,0 +1,25 @@
+{
+  "id": "amd-ryzen-7-5825c",
+  "model": "Ryzen 7 5825C",
+  "brand": "AMD",
+  "gen": "Zen 3",
+  "series": 3,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Barcelo (Zen 3)",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 6590,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-5825C-Processor-Benchmarks-and-Specs.617127.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "amd-radeon-rx-6900-xt-desktop",
+  "model": "RX 6900 XT",
+  "brand": "AMD",
+  "gen": "RX 6000 系列",
+  "series": 6,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Navi / RDNA2",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 59119,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6900-XT-GPU-Benchmarks-and-Specs.519338.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 18210,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6900-XT-GPU-Benchmarks-and-Specs.519338.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 50587,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6900-XT-GPU-Benchmarks-and-Specs.519338.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

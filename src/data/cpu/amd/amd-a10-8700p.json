@@ -1,0 +1,26 @@
+{
+  "id": "amd-a10-8700p",
+  "model": "A10-8700P",
+  "brand": "AMD",
+  "gen": "Carrizo",
+  "series": 0.5,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Carrizo",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 194,
+      "url": "https://www.notebookcheck.net/AMD-A-Series-A10-8700P-Carrizo-Notebook-Processor-Specifications-and-Benchmarks.144218.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    }
+  }
+}

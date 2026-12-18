@@ -1,0 +1,40 @@
+{
+  "id": "intel-hd-graphics-bay-trail-mobile",
+  "model": "HD Graphics (Bay Trail)",
+  "brand": "Intel",
+  "gen": "Gen. 7 Ivy Bridge",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 7 Ivy Bridge"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 186.5,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-Bay-Trail.103037.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 86,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 149,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-Bay-Trail.103037.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 11,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 1866,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-Bay-Trail.103037.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 27,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "nvidia-geforce-gt-520mx-mobile",
+  "model": "GT 520MX",
+  "brand": "NVIDIA",
+  "gen": "GT 500 系列",
+  "series": 0.05,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Fermi"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 596.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-520MX.54717.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 5296,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-520MX.54717.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

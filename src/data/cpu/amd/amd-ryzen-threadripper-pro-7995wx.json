@@ -1,0 +1,46 @@
+{
+  "id": "amd-ryzen-threadripper-pro-7995wx",
+  "model": "Ryzen Threadripper PRO 7995WX",
+  "brand": "AMD",
+  "gen": "Zen 4",
+  "series": 4,
+  "platform": "desktop",
+  "memory": ["DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Storm Peak 8 (Zen 4)",
+    "核心 / 线程": "96/192"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 15842,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-Threadripper-PRO-7995WX-Processor-Benchmarks-and-Specs.796971.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1815,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-Threadripper-PRO-7995WX-Processor-Benchmarks-and-Specs.796971.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 107681,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-Threadripper-PRO-7995WX-Processor-Benchmarks-and-Specs.796971.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 25365,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-Threadripper-PRO-7995WX-Processor-Benchmarks-and-Specs.796971.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

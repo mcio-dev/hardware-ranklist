@@ -1,0 +1,30 @@
+{
+  "id": "intel-iris-pro-graphics-580-mobile",
+  "model": "Iris Pro Graphics 580",
+  "brand": "Intel",
+  "gen": "Gen. 9 Skylake",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 9 Skylake"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 3220,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Pro-Graphics-580.160664.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 1903,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Pro-Graphics-580.160664.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "amd-radeon-rx-6850m-xt-mobile",
+  "model": "RX 6850M XT",
+  "brand": "AMD",
+  "gen": "RX 6000 系列",
+  "series": 6,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "RDNA 2",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 42015.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6850M-XT-GPU-Benchmarks-and-Specs.590177.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 11837,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6850M-XT-GPU-Benchmarks-and-Specs.590177.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 10144,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6850M-XT-GPU-Benchmarks-and-Specs.590177.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 2287.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6850M-XT-GPU-Benchmarks-and-Specs.590177.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 33900.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6850M-XT-GPU-Benchmarks-and-Specs.590177.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

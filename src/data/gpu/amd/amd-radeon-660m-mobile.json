@@ -1,0 +1,63 @@
+{
+  "id": "amd-radeon-660m-mobile",
+  "model": "Radeon 660M",
+  "brand": "AMD",
+  "gen": "RDNA 2",
+  "series": 5,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "RDNA 2"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 6560,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-660M-GPU-Benchmarks-and-Specs.589879.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 13,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 1535,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-660M-GPU-Benchmarks-and-Specs.589879.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 13,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 1325,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-660M-GPU-Benchmarks-and-Specs.589879.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 221.25,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-660M-GPU-Benchmarks-and-Specs.589879.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 4881,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-660M-GPU-Benchmarks-and-Specs.589879.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 13,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 27876,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-660M-GPU-Benchmarks-and-Specs.589879.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

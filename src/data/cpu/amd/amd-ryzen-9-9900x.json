@@ -1,0 +1,46 @@
+{
+  "id": "amd-ryzen-9-9900x",
+  "model": "Ryzen 9 9900X",
+  "brand": "AMD",
+  "gen": "Zen 5",
+  "series": 5,
+  "platform": "desktop",
+  "memory": ["DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Granite Ridge (Zen 5)",
+    "核心 / 线程": "12/24"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 5008,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-9900X-Processor-Benchmarks-and-Specs.862075.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2253,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-9900X-Processor-Benchmarks-and-Specs.862075.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 32172,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-9900X-Processor-Benchmarks-and-Specs.862075.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 20380,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-9900X-Processor-Benchmarks-and-Specs.862075.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

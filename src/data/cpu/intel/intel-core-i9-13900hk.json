@@ -1,0 +1,50 @@
+{
+  "id": "intel-core-i9-13900hk",
+  "model": "Core i9-13900HK",
+  "brand": "Intel",
+  "gen": "酷睿 13 代",
+  "series": 13,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/232144/intel-core-i913900hk-processor-24m-cache-up-to-5-40-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Raptor Lake-H",
+    "核心 / 线程": "14/20"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2398,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-13900HK-Processor-Benchmarks-and-Specs.677383.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1843.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-13900HK-Processor-Benchmarks-and-Specs.677383.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 16025,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-13900HK-Processor-Benchmarks-and-Specs.677383.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 9920.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-13900HK-Processor-Benchmarks-and-Specs.677383.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "intel-core-i3-5005u",
+  "model": "Core i3-5005U",
+  "brand": "Intel",
+  "gen": "酷睿 5 代",
+  "series": 5,
+  "platform": "mobile",
+  "memory": ["DDR3L"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/84695/intel-core-i35005u-processor-3m-cache-2-00-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Broadwell",
+    "核心 / 线程": "2/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 208,
+      "url": "https://www.notebookcheck.net/Intel-Core-i3-5005U-Notebook-Processor.127836.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    }
+  }
+}

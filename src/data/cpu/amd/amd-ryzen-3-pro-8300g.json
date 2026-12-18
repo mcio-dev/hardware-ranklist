@@ -1,0 +1,25 @@
+{
+  "id": "amd-ryzen-3-pro-8300g",
+  "model": "Ryzen 3 PRO 8300G",
+  "brand": "AMD",
+  "gen": "Zen 4",
+  "series": 4,
+  "platform": "desktop",
+  "memory": ["DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Phoenix 2 (Zen 4 / Zen 4c)",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 7718,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-3-PRO-8300G-Processor-Benchmarks-and-Specs.1469392.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

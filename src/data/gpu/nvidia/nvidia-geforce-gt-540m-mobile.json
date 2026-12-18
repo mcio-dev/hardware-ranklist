@@ -1,0 +1,32 @@
+{
+  "id": "nvidia-geforce-gt-540m-mobile",
+  "model": "GT 540M",
+  "brand": "NVIDIA",
+  "gen": "GT 500 系列",
+  "series": 0.05,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Fermi"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 888,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-540M.41715.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 35,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 7986,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-540M.41715.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 41,
+      "collected": "2026-12-17"
+    }
+  }
+}

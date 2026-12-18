@@ -1,0 +1,33 @@
+{
+  "id": "amd-radeon-hd-6770m-mobile",
+  "model": "HD 6770M",
+  "brand": "AMD",
+  "gen": "HD 6000 系列",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Terascale 2",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1328,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-6770M.43955.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 10056,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-6770M.43955.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    }
+  }
+}

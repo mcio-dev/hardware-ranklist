@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-i5-13505h",
+  "model": "Core i5-13505H",
+  "brand": "Intel",
+  "gen": "酷睿 13 代",
+  "series": 13,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/232107/intel-core-i513505h-processor-18m-cache-up-to-4-70-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Raptor Lake-H",
+    "核心 / 线程": "12/16"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 8572,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-13505H-Processor-Benchmarks-and-Specs.691594.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

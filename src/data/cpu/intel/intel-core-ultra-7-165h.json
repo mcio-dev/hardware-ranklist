@@ -1,0 +1,50 @@
+{
+  "id": "intel-core-ultra-7-165h",
+  "model": "Core Ultra 7 165H",
+  "brand": "Intel",
+  "gen": "Core Ultra 1 系列",
+  "series": 21,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/236851/intel-core-ultra-7-processor-165h-24m-cache-up-to-5-00-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Meteor Lake-H",
+    "核心 / 线程": "16/22"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2641,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-165H-Processor-Benchmarks-and-Specs.783001.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1759,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-165H-Processor-Benchmarks-and-Specs.783001.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 14551,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-165H-Processor-Benchmarks-and-Specs.783001.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 12230.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-165H-Processor-Benchmarks-and-Specs.783001.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

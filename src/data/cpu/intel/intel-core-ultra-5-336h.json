@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-ultra-5-336h",
+  "model": "Core Ultra 5 336H",
+  "brand": "Intel",
+  "gen": "Core Ultra 3 系列",
+  "series": 23,
+  "platform": "mobile",
+  "memory": ["LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/245533/intel-core-ultra-5-processor-336h-18m-cache-up-to-4-60-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Panther Lake",
+    "核心 / 线程": "12/12"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 13882,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-336H-Processor-Benchmarks-and-Specs.1196625.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

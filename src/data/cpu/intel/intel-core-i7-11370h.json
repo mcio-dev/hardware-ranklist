@@ -1,0 +1,49 @@
+{
+  "id": "intel-core-i7-11370h",
+  "model": "Core i7-11370H",
+  "brand": "Intel",
+  "gen": "酷睿 11 代",
+  "series": 11,
+  "platform": "mobile",
+  "memory": ["DDR4", "LPDDR4X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/196655/intel-core-i711370h-processor-12m-cache-up-to-4-80-ghz-with-ipu/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Tiger Lake-H35",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 960,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11370H-Processor-Benchmarks-and-Specs.514506.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 17,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1507,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11370H-Processor-Benchmarks-and-Specs.514506.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 11,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 5712.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11370H-Processor-Benchmarks-and-Specs.514506.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 12,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 6098,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11370H-Processor-Benchmarks-and-Specs.514506.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

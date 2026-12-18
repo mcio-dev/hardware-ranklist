@@ -1,0 +1,50 @@
+{
+  "id": "intel-core-i5-12450h",
+  "model": "Core i5-12450H",
+  "brand": "Intel",
+  "gen": "酷睿 12 代",
+  "series": 12,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/132222/intel-core-i512450h-processor-12m-cache-up-to-4-40-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Alder Lake-H",
+    "核心 / 线程": "8/12"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1350,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-12450H-Processor-Benchmarks-and-Specs.589270.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1661,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-12450H-Processor-Benchmarks-and-Specs.589270.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 8822.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-12450H-Processor-Benchmarks-and-Specs.589270.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 8123,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-12450H-Processor-Benchmarks-and-Specs.589270.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    }
+  }
+}

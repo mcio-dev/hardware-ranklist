@@ -1,0 +1,50 @@
+{
+  "id": "intel-core-i7-10875h",
+  "model": "Core i7-10875H",
+  "brand": "Intel",
+  "gen": "酷睿 10 代",
+  "series": 10,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/202329/intel-core-i710875h-processor-16m-cache-up-to-5-10-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Comet Lake-H",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1594.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-10875H-Processor-Benchmarks-and-Specs.458968.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 38,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1241.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-10875H-Processor-Benchmarks-and-Specs.458968.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 8889.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-10875H-Processor-Benchmarks-and-Specs.458968.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 7355,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-10875H-Processor-Benchmarks-and-Specs.458968.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

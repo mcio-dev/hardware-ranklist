@@ -1,0 +1,24 @@
+{
+  "id": "amd-radeon-r9-m470-mobile",
+  "model": "R9 M470",
+  "brand": "AMD",
+  "gen": "GCN 2",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN 2",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "fire-strike-graphics": {
+      "value": 3655,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R9-M470.166345.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

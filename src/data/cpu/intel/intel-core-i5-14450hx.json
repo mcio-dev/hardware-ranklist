@@ -1,0 +1,47 @@
+{
+  "id": "intel-core-i5-14450hx",
+  "model": "Core i5-14450HX",
+  "brand": "Intel",
+  "gen": "酷睿 14 代",
+  "series": 14,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Raptor Lake-HX Refresh",
+    "核心 / 线程": "10/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2115,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-14450HX-Processor-Benchmarks-and-Specs.790779.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1838,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-14450HX-Processor-Benchmarks-and-Specs.790779.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 13881,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-14450HX-Processor-Benchmarks-and-Specs.790779.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 12423,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-14450HX-Processor-Benchmarks-and-Specs.790779.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

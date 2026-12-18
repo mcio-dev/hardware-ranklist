@@ -1,0 +1,44 @@
+{
+  "id": "amd-radeon-rx-vega-5-mobile",
+  "model": "RX Vega 5",
+  "brand": "AMD",
+  "gen": "Vega",
+  "series": 5,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Vega"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 3535,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-Vega-5-Graphics-Card-Benchmarks-and-Specs.450001.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 733,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-Vega-5-Graphics-Card-Benchmarks-and-Specs.450001.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 2438,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-Vega-5-Graphics-Card-Benchmarks-and-Specs.450001.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 15564,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-Vega-5-Graphics-Card-Benchmarks-and-Specs.450001.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

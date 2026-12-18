@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-i7-13645hx",
+  "model": "Core i7-13645HX",
+  "brand": "Intel",
+  "gen": "酷睿 13 代",
+  "series": 13,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Raptor Lake-HX",
+    "核心 / 线程": "14/20"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 12747,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-13645HX-Processor-Benchmarks-and-Specs.1454395.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "amd-e2-9000",
+  "model": "E2-9000",
+  "brand": "AMD",
+  "gen": "Stoney Ridge",
+  "series": 0.5,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Stoney Ridge",
+    "核心 / 线程": "2/2"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 84,
+      "url": "https://www.notebookcheck.net/AMD-E2-9000-SoC-Benchmarks-and-Specs.257444.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

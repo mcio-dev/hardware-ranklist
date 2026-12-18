@@ -1,0 +1,62 @@
+{
+  "id": "amd-radeon-rx-9060-xt-16gb-desktop",
+  "model": "RX 9060 XT 16GB",
+  "brand": "AMD",
+  "gen": "RX 9000 系列",
+  "series": 9,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "RDNA 4",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 60419,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-9060-XT-16GB-Benchmarks-and-Specs.1029097.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 16270,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-9060-XT-16GB-Benchmarks-and-Specs.1029097.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 13961,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-9060-XT-16GB-Benchmarks-and-Specs.1029097.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 3789,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-9060-XT-16GB-Benchmarks-and-Specs.1029097.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 38316,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-9060-XT-16GB-Benchmarks-and-Specs.1029097.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 67856,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-9060-XT-16GB-Benchmarks-and-Specs.1029097.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

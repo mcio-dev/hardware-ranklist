@@ -1,0 +1,47 @@
+{
+  "id": "intel-core-i5-8257u",
+  "model": "Core i5-8257U",
+  "brand": "Intel",
+  "gen": "酷睿 8 代",
+  "series": 8,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/191067/intel-core-i58257u-processor-6m-cache-up-to-3-90-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Coffee Lake-U",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 633.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-8257U-Processor.427734.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1003,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-8257U-Processor.427734.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 4033,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-8257U-Processor.427734.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 4505,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-8257U-Processor.427734.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

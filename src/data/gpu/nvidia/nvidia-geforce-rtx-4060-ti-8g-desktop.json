@@ -1,0 +1,63 @@
+{
+  "id": "nvidia-geforce-rtx-4060-ti-8g-desktop",
+  "model": "RTX 4060 Ti 8G",
+  "brand": "NVIDIA",
+  "gen": "RTX 40 系列",
+  "series": 4,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Ada Lovelace",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 47803,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4060-Ti-8G-GPU-Benchmarks-and-Specs.741897.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 13360,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4060-Ti-8G-GPU-Benchmarks-and-Specs.741897.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 13777,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4060-Ti-8G-GPU-Benchmarks-and-Specs.741897.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 2863,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4060-Ti-8G-GPU-Benchmarks-and-Specs.741897.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 34003.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4060-Ti-8G-GPU-Benchmarks-and-Specs.741897.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 66598,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4060-Ti-8G-GPU-Benchmarks-and-Specs.741897.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

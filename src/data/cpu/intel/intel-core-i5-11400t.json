@@ -1,0 +1,46 @@
+{
+  "id": "intel-core-i5-11400t",
+  "model": "Core i5-11400T",
+  "brand": "Intel",
+  "gen": "酷睿 11 代",
+  "series": 11,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/212273/intel-core-i511400t-processor-12m-cache-up-to-3-70-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Rocket Lake",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 642,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-11400T-Processor-Benchmarks-and-Specs.641492.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 972,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-11400T-Processor-Benchmarks-and-Specs.641492.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 3891,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-11400T-Processor-Benchmarks-and-Specs.641492.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 7123,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-11400T-Processor-Benchmarks-and-Specs.641492.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

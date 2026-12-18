@@ -1,0 +1,53 @@
+{
+  "id": "intel-core-i7-11700k",
+  "model": "Core i7-11700K",
+  "brand": "Intel",
+  "gen": "酷睿 11 代",
+  "series": 11,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/212047/intel-core-i711700k-processor-16m-cache-up-to-5-00-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Rocket Lake",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 24303,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-11700K&id=3896",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 14281,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11700K-Processor-Benchmarks-and-Specs.530268.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1558,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11700K-Processor-Benchmarks-and-Specs.530268.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 11679,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11700K-Processor-Benchmarks-and-Specs.530268.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 2299,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11700K-Processor-Benchmarks-and-Specs.530268.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

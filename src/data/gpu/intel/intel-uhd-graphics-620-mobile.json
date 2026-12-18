@@ -1,0 +1,40 @@
+{
+  "id": "intel-uhd-graphics-620-mobile",
+  "model": "UHD Graphics 620",
+  "brand": "Intel",
+  "gen": "Gen. 9.5",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 9.5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1744,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-620-GPU-Review-Benchmarks-and-Specs.239936.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 244,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 1168,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-620-GPU-Review-Benchmarks-and-Specs.239936.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 213,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 10642,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-620-GPU-Review-Benchmarks-and-Specs.239936.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 34,
+      "collected": "2026-12-17"
+    }
+  }
+}

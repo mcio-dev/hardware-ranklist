@@ -1,0 +1,42 @@
+{
+  "id": "amd-athlon-silver-3050e",
+  "model": "Athlon Silver 3050e",
+  "brand": "AMD",
+  "gen": "Dali (Zen)",
+  "series": 0.5,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Dali (Zen)",
+    "核心 / 线程": "2/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 226.5,
+      "url": "https://www.notebookcheck.net/AMD-Athlon-Silver-3050e-Processor-Benchmarks-and-Specs.484464.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 576,
+      "url": "https://www.notebookcheck.net/AMD-Athlon-Silver-3050e-Processor-Benchmarks-and-Specs.484464.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 1174.5,
+      "url": "https://www.notebookcheck.net/AMD-Athlon-Silver-3050e-Processor-Benchmarks-and-Specs.484464.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

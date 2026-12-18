@@ -1,0 +1,58 @@
+{
+  "id": "nvidia-geforce-rtx-5070-laptop",
+  "model": "RTX 5070 Laptop",
+  "brand": "NVIDIA",
+  "gen": "RTX 50 系列",
+  "series": 5,
+  "platform": "mobile",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/laptops/50-series/",
+  "officialScope": "catalog",
+  "specs": {
+    "显存容量": "8 GB",
+    "架构": "Blackwell",
+    "显存类型": "GDDR7"
+  },
+  "scores": {
+    "time-spy": {
+      "value": 13561,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5070-Laptop-Benchmarks-and-Specs.934942.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 37,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 13713,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5070-Laptop-Benchmarks-and-Specs.934942.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 13,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 3005,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5070-Laptop-Benchmarks-and-Specs.934942.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 24,
+      "collected": "2026-12-17"
+    },
+    "3dmark11-graphics": {
+      "value": 44677.5,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5070-Laptop-Benchmarks-and-Specs.934942.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 32,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 36037,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5070-Laptop-Benchmarks-and-Specs.934942.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 37,
+      "collected": "2026-12-17"
+    }
+  },
+  "gpuType": "discrete"
+}

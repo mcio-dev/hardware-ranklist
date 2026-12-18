@@ -1,0 +1,50 @@
+{
+  "id": "amd-ryzen-5-7430u",
+  "model": "Ryzen 5 7430U",
+  "brand": "AMD",
+  "gen": "Zen 3",
+  "series": 3,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Barcelo-U (Zen 3)",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1265,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-7430U-Processor-Benchmarks-and-Specs.950966.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1367,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-7430U-Processor-Benchmarks-and-Specs.950966.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 7018,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-7430U-Processor-Benchmarks-and-Specs.950966.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 5923.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-7430U-Processor-Benchmarks-and-Specs.950966.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

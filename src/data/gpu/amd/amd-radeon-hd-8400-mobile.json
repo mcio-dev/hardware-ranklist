@@ -1,0 +1,40 @@
+{
+  "id": "amd-radeon-hd-8400-mobile",
+  "model": "HD 8400",
+  "brand": "AMD",
+  "gen": "HD 8000 系列",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 614,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-8400.93720.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 401,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-8400.93720.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 3532,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-8400.93720.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

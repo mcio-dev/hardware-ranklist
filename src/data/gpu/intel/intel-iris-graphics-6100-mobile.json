@@ -1,0 +1,40 @@
+{
+  "id": "intel-iris-graphics-6100-mobile",
+  "model": "Iris Graphics 6100",
+  "brand": "Intel",
+  "gen": "Gen. 8 Broadwell",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 8 Broadwell"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1694.5,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Graphics-6100.125591.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 874,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Graphics-6100.125591.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 8764,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Graphics-6100.125591.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

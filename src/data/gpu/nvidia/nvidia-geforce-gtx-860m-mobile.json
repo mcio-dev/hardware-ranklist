@@ -1,0 +1,41 @@
+{
+  "id": "nvidia-geforce-gtx-860m-mobile",
+  "model": "GTX 860M",
+  "brand": "NVIDIA",
+  "gen": "GTX 800 系列",
+  "series": 0.08,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Maxwell",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 4902,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-860M.107794.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 25,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 3904,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-860M.107794.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 24,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 23220.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-860M.107794.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

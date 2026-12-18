@@ -1,0 +1,43 @@
+{
+  "id": "amd-radeon-8050s-mobile",
+  "model": "Radeon 8050S",
+  "brand": "AMD",
+  "gen": "Radeon 核显",
+  "series": 5,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {},
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 36323,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-8050S-Benchmarks-and-Specs.942048.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 9502,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-8050S-Benchmarks-and-Specs.942048.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 23521,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-8050S-Benchmarks-and-Specs.942048.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 61398,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-8050S-Benchmarks-and-Specs.942048.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "amd-ryzen-7-7840hs",
+  "model": "Ryzen 7 7840HS",
+  "brand": "AMD",
+  "gen": "Zen 4",
+  "series": 4,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5X"],
+  "officialUrl": "https://www.amd.com/en/products/processors/laptop/ryzen.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Phoenix-HS (Zen 4)",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 28166,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=AMD+Ryzen+7+7840HS&id=5258",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 16155.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-7840HS-Processor-Benchmarks-and-Specs.680876.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 18,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1775,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-7840HS-Processor-Benchmarks-and-Specs.680876.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 18,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 13065.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-7840HS-Processor-Benchmarks-and-Specs.680876.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 20,
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 2564.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-7840HS-Processor-Benchmarks-and-Specs.680876.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 18,
+      "collected": "2026-12-17"
+    }
+  }
+}

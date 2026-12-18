@@ -1,0 +1,21 @@
+{
+  "id": "intel-arc-b570-desktop",
+  "brand": "Intel",
+  "model": "Arc B570",
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "gen": "Battlemage",
+  "series": 2,
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {},
+  "scores": {
+    "steel-nomad": {
+      "value": 2647,
+      "url": "https://benchmarks.ul.com/hardware/gpu/Intel%20Arc%20B570+review",
+      "publisher": "UL Solutions",
+      "method": "公开聚合分",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "amd-ryzen-3-pro-4450u",
+  "model": "Ryzen 3 PRO 4450U",
+  "brand": "AMD",
+  "gen": "Zen 2",
+  "series": 2,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Renoir PRO (Zen 2)",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 4341,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-3-PRO-4450U-Processor-Benchmarks-and-Specs.464397.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

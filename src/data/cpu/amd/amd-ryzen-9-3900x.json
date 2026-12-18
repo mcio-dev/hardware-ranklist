@@ -1,0 +1,47 @@
+{
+  "id": "amd-ryzen-9-3900x",
+  "model": "Ryzen 9 3900X",
+  "brand": "AMD",
+  "gen": "Zen 2",
+  "series": 2,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Matisse (Zen 2)",
+    "核心 / 线程": "12/24"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 3049,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-3900X-Desktop-CPU-Review-12-cores-meet-Socket-AM4.429494.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1370,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-3900X-Desktop-CPU-Review-12-cores-meet-Socket-AM4.429494.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 19000,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-3900X-Desktop-CPU-Review-12-cores-meet-Socket-AM4.429494.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 10929,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-3900X-Desktop-CPU-Review-12-cores-meet-Socket-AM4.429494.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

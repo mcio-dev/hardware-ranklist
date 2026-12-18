@@ -1,0 +1,37 @@
+{
+  "id": "intel-uhd-graphics-jasper-lake-24-eu-mobile",
+  "model": "UHD Graphics (Jasper Lake 24 EU)",
+  "brand": "Intel",
+  "gen": "Gen. 11",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 11"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1458,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-Jasper-Lake-24-EU-GPU-Benchmarks-and-Specs.514805.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 312,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-Jasper-Lake-24-EU-GPU-Benchmarks-and-Specs.514805.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 1106,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-Jasper-Lake-24-EU-GPU-Benchmarks-and-Specs.514805.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

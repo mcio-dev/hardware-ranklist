@@ -1,0 +1,65 @@
+{
+  "id": "nvidia-geforce-rtx-4080-laptop-gpu-mobile",
+  "model": "RTX 4080 Laptop",
+  "brand": "NVIDIA",
+  "gen": "RTX 40 系列",
+  "series": 4,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Ada Lovelace",
+    "显存类型": "GDDR6X"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 57701.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4080-Laptop-GPU-Benchmarks-and-Specs.675174.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 24,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 18441,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4080-Laptop-GPU-Benchmarks-and-Specs.675174.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 23,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 17211,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4080-Laptop-GPU-Benchmarks-and-Specs.675174.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 4033,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4080-Laptop-GPU-Benchmarks-and-Specs.675174.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 41431,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4080-Laptop-GPU-Benchmarks-and-Specs.675174.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 23,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 58651.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4080-Laptop-GPU-Benchmarks-and-Specs.675174.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

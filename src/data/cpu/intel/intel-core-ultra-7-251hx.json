@@ -1,0 +1,47 @@
+{
+  "id": "intel-core-ultra-7-251hx",
+  "model": "Core Ultra 7 251HX",
+  "brand": "Intel",
+  "gen": "Core Ultra 2 系列",
+  "series": 22,
+  "platform": "mobile",
+  "memory": ["DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/245959/intel-core-ultra-7-processor-251hx-30m-cache-up-to-5-10-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Arrow Lake-HX",
+    "核心 / 线程": "18/18"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 3972,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-251HX-Processor-Benchmarks-and-Specs.1273297.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1941,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-251HX-Processor-Benchmarks-and-Specs.1273297.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 26001,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-251HX-Processor-Benchmarks-and-Specs.1273297.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 14755,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-7-251HX-Processor-Benchmarks-and-Specs.1273297.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

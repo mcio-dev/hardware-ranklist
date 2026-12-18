@@ -1,0 +1,49 @@
+{
+  "id": "intel-core-i5-10500h",
+  "model": "Core i5-10500H",
+  "brand": "Intel",
+  "gen": "酷睿 10 代",
+  "series": 10,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/201905/intel-core-i510500h-processor-12m-cache-up-to-4-50-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Comet Lake-H",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1249,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-10500H-Processor-Benchmarks-and-Specs.540107.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1159.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-10500H-Processor-Benchmarks-and-Specs.540107.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 7103.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-10500H-Processor-Benchmarks-and-Specs.540107.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 6437,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-10500H-Processor-Benchmarks-and-Specs.540107.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

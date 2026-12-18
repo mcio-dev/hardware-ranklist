@@ -1,0 +1,52 @@
+{
+  "id": "amd-ryzen-7-9700x",
+  "model": "Ryzen 7 9700X",
+  "brand": "AMD",
+  "gen": "Zen 5",
+  "series": 5,
+  "platform": "desktop",
+  "memory": ["DDR5"],
+  "officialUrl": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Granite Ridge (Zen 5)",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 36907,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=AMD+Ryzen+7+9700X&id=6205",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 20485,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-9700X-Processor-Benchmarks-and-Specs.862076.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2211,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-9700X-Processor-Benchmarks-and-Specs.862076.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 16817,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-9700X-Processor-Benchmarks-and-Specs.862076.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 3178,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-9700X-Processor-Benchmarks-and-Specs.862076.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

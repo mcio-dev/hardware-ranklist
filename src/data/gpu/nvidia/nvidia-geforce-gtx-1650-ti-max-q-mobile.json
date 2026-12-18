@@ -1,0 +1,48 @@
+{
+  "id": "nvidia-geforce-gtx-1650-ti-max-q-mobile",
+  "model": "GTX 1650 Ti Max-Q",
+  "brand": "NVIDIA",
+  "gen": "GTX 16 系列",
+  "series": 0.16,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Turing",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 11538,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1650-Ti-Max-Q-GPU-Benchmarks-and-Specs.459210.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 3098,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1650-Ti-Max-Q-GPU-Benchmarks-and-Specs.459210.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 8564,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1650-Ti-Max-Q-GPU-Benchmarks-and-Specs.459210.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 11,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 30266,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1650-Ti-Max-Q-GPU-Benchmarks-and-Specs.459210.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

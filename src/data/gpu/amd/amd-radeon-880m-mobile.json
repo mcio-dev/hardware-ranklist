@@ -1,0 +1,64 @@
+{
+  "id": "amd-radeon-880m-mobile",
+  "model": "Radeon 880M",
+  "brand": "AMD",
+  "gen": "RDNA 3+",
+  "series": 5,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "RDNA 3+"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 14912,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-880M-iGPU-Benchmarks-and-Specs.843543.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 3335,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-880M-iGPU-Benchmarks-and-Specs.843543.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 3303,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-880M-iGPU-Benchmarks-and-Specs.843543.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 571,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-880M-iGPU-Benchmarks-and-Specs.843543.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 9407.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-880M-iGPU-Benchmarks-and-Specs.843543.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 44773,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-880M-iGPU-Benchmarks-and-Specs.843543.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

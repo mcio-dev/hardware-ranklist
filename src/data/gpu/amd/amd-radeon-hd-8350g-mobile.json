@@ -1,0 +1,37 @@
+{
+  "id": "amd-radeon-hd-8350g-mobile",
+  "model": "HD 8350G",
+  "brand": "AMD",
+  "gen": "HD 8000 系列",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Terascale 3"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 624,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-8350G.89653.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 388,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-8350G.89653.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 5139,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-8350G.89653.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

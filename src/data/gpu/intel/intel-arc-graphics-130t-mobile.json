@@ -1,0 +1,63 @@
+{
+  "id": "intel-arc-graphics-130t-mobile",
+  "model": "Arc Graphics 130T",
+  "brand": "Intel",
+  "gen": "Xe+",
+  "series": 3,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Xe+"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 9183,
+      "url": "https://www.notebookcheck.net/Intel-Arc-130T-Benchmarks-and-Specs.942051.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 2378,
+      "url": "https://www.notebookcheck.net/Intel-Arc-130T-Benchmarks-and-Specs.942051.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 2161,
+      "url": "https://www.notebookcheck.net/Intel-Arc-130T-Benchmarks-and-Specs.942051.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 537,
+      "url": "https://www.notebookcheck.net/Intel-Arc-130T-Benchmarks-and-Specs.942051.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 5299.5,
+      "url": "https://www.notebookcheck.net/Intel-Arc-130T-Benchmarks-and-Specs.942051.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 35258,
+      "url": "https://www.notebookcheck.net/Intel-Arc-130T-Benchmarks-and-Specs.942051.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

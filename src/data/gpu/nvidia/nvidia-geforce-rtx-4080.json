@@ -1,0 +1,63 @@
+{
+  "id": "nvidia-geforce-rtx-4080",
+  "model": "RTX 4080",
+  "brand": "NVIDIA",
+  "gen": "RTX 40 系列",
+  "series": 4,
+  "platform": "desktop",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/",
+  "officialScope": "catalog",
+  "specs": {
+    "显存容量": "16 GB",
+    "架构": "Ada Lovelace",
+    "显存类型": "GDDR6X"
+  },
+  "scores": {
+    "steel-nomad": {
+      "value": 6585,
+      "publisher": "UL Solutions",
+      "method": "公开聚合分",
+      "url": "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%204080+review",
+      "collected": "2026-12-17"
+    },
+    "3dmark11-graphics": {
+      "value": 86267,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4080-GPU-Benchmarks-and-Specs.674575.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 27679,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4080-GPU-Benchmarks-and-Specs.674575.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 30300,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4080-GPU-Benchmarks-and-Specs.674575.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 58893,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4080-GPU-Benchmarks-and-Specs.674575.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 68851,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4080-GPU-Benchmarks-and-Specs.674575.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  },
+  "gpuType": "discrete"
+}

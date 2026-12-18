@@ -1,0 +1,47 @@
+{
+  "id": "amd-ryzen-ai-max-388",
+  "model": "Ryzen AI Max+ 388",
+  "brand": "AMD",
+  "gen": "Zen 5",
+  "series": 5,
+  "platform": "mobile",
+  "memory": ["LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Strix Halo (Zen 5)",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2872,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-Max-388-Processor-Benchmarks-and-Specs.1197729.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1960,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-Max-388-Processor-Benchmarks-and-Specs.1197729.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 18759,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-Max-388-Processor-Benchmarks-and-Specs.1197729.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 15088.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-Max-388-Processor-Benchmarks-and-Specs.1197729.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

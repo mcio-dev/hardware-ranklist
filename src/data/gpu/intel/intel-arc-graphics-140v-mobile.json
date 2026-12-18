@@ -1,0 +1,64 @@
+{
+  "id": "intel-arc-graphics-140v-mobile",
+  "model": "Arc Graphics 140V",
+  "brand": "Intel",
+  "gen": "Xe² Battlemage",
+  "series": 3,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Xe² Battlemage"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 11396,
+      "url": "https://www.notebookcheck.net/Intel-Arc-Graphics-140V-Benchmarks-and-Specs.854991.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 39,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 4044,
+      "url": "https://www.notebookcheck.net/Intel-Arc-Graphics-140V-Benchmarks-and-Specs.854991.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 42,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 3275,
+      "url": "https://www.notebookcheck.net/Intel-Arc-Graphics-140V-Benchmarks-and-Specs.854991.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 19,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 806,
+      "url": "https://www.notebookcheck.net/Intel-Arc-Graphics-140V-Benchmarks-and-Specs.854991.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 24,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 9819,
+      "url": "https://www.notebookcheck.net/Intel-Arc-Graphics-140V-Benchmarks-and-Specs.854991.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 39,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 41381,
+      "url": "https://www.notebookcheck.net/Intel-Arc-Graphics-140V-Benchmarks-and-Specs.854991.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

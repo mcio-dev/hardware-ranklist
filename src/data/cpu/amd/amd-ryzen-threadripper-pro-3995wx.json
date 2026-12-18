@@ -1,0 +1,25 @@
+{
+  "id": "amd-ryzen-threadripper-pro-3995wx",
+  "model": "Ryzen Threadripper PRO 3995WX",
+  "brand": "AMD",
+  "gen": "Zen 2",
+  "series": 2,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Matisse (Zen 2)",
+    "核心 / 线程": "64/128"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 9706,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-Threadripper-PRO-3995WX-Processor-Benchmarks-and-Specs.562113.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

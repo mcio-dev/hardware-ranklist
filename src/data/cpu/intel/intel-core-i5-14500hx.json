@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-i5-14500hx",
+  "model": "Core i5-14500HX",
+  "brand": "Intel",
+  "gen": "酷睿 14 代",
+  "series": 14,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Raptor Lake-HX Refresh",
+    "核心 / 线程": "14/20"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 13427,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-14500HX-Processor-Benchmarks-and-Specs.790781.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

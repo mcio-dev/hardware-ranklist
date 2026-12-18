@@ -1,0 +1,63 @@
+{
+  "id": "intel-arc-a730m-mobile",
+  "model": "Arc A730M",
+  "brand": "Intel",
+  "gen": "Xe HPG",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Xe HPG",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 29144,
+      "url": "https://www.notebookcheck.net/Intel-Arc-A730M-GPU-Benchmarks-and-Specs.613271.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 8813,
+      "url": "https://www.notebookcheck.net/Intel-Arc-A730M-GPU-Benchmarks-and-Specs.613271.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 7335,
+      "url": "https://www.notebookcheck.net/Intel-Arc-A730M-GPU-Benchmarks-and-Specs.613271.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 1754,
+      "url": "https://www.notebookcheck.net/Intel-Arc-A730M-GPU-Benchmarks-and-Specs.613271.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 21294,
+      "url": "https://www.notebookcheck.net/Intel-Arc-A730M-GPU-Benchmarks-and-Specs.613271.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 44798,
+      "url": "https://www.notebookcheck.net/Intel-Arc-A730M-GPU-Benchmarks-and-Specs.613271.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

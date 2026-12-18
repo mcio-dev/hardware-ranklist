@@ -1,0 +1,32 @@
+{
+  "id": "intel-core-i5-9600k",
+  "model": "Core i5-9600K",
+  "brand": "Intel",
+  "gen": "酷睿 9 代",
+  "series": 9,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/134896/intel-core-i59600k-processor-9m-cache-up-to-4-60-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Coffee Lake-R",
+    "核心 / 线程": "6/6"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1094,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-9600K-Desktop-CPU-Review.400496.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 6253,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-9600K-Desktop-CPU-Review.400496.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

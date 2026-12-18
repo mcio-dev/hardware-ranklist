@@ -1,0 +1,49 @@
+{
+  "id": "amd-ryzen-7-4700u",
+  "model": "Ryzen 7 4700U",
+  "brand": "AMD",
+  "gen": "Zen 2",
+  "series": 2,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Renoir-U (Zen 2)",
+    "核心 / 线程": "8/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1094.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-4700U-Laptop-Processor-Benchmarks-and-Specs.449976.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 12,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1220.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-4700U-Laptop-Processor-Benchmarks-and-Specs.449976.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 7378,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-4700U-Laptop-Processor-Benchmarks-and-Specs.449976.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 6345,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-4700U-Laptop-Processor-Benchmarks-and-Specs.449976.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

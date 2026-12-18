@@ -1,0 +1,64 @@
+{
+  "id": "amd-radeon-890m-mobile",
+  "model": "Radeon 890M",
+  "brand": "AMD",
+  "gen": "RDNA 3+",
+  "series": 5,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "RDNA 3+"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 15284.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-890M-Benchmarks-and-Specs.843536.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 34,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 3421,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-890M-Benchmarks-and-Specs.843536.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 35,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 3294,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-890M-Benchmarks-and-Specs.843536.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 11,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 577,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-890M-Benchmarks-and-Specs.843536.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 33,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 9040.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-890M-Benchmarks-and-Specs.843536.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 34,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 48014,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-890M-Benchmarks-and-Specs.843536.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 13,
+      "collected": "2026-12-17"
+    }
+  }
+}

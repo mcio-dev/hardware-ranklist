@@ -1,0 +1,49 @@
+{
+  "id": "intel-core-i9-12950hx",
+  "model": "Core i9-12950HX",
+  "brand": "Intel",
+  "gen": "酷睿 12 代",
+  "series": 12,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/228439/intel-core-i912950hx-processor-30m-cache-up-to-5-00-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Alder Lake-HX",
+    "核心 / 线程": "16/24"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 3107,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-12950HX-Processor-Benchmarks-and-Specs.618743.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1885,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-12950HX-Processor-Benchmarks-and-Specs.618743.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 20263,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-12950HX-Processor-Benchmarks-and-Specs.618743.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 12986,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-12950HX-Processor-Benchmarks-and-Specs.618743.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "intel-iris-xe-graphics-g7-96eus-mobile",
+  "model": "Iris Xe Graphics G7 96EUs",
+  "brand": "Intel",
+  "gen": "Gen. 11 Ice Lake",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 11 Ice Lake"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 6550,
+      "url": "https://www.notebookcheck.net/Intel-Tiger-Lake-U-Xe-Graphics-G7-96EUs-GPU-Benchmarks-and-Specs.462145.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 209,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 1560.5,
+      "url": "https://www.notebookcheck.net/Intel-Tiger-Lake-U-Xe-Graphics-G7-96EUs-GPU-Benchmarks-and-Specs.462145.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 218,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 1279.5,
+      "url": "https://www.notebookcheck.net/Intel-Tiger-Lake-U-Xe-Graphics-G7-96EUs-GPU-Benchmarks-and-Specs.462145.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 184.5,
+      "url": "https://www.notebookcheck.net/Intel-Tiger-Lake-U-Xe-Graphics-G7-96EUs-GPU-Benchmarks-and-Specs.462145.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 5159.5,
+      "url": "https://www.notebookcheck.net/Intel-Tiger-Lake-U-Xe-Graphics-G7-96EUs-GPU-Benchmarks-and-Specs.462145.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 222,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 28253.5,
+      "url": "https://www.notebookcheck.net/Intel-Tiger-Lake-U-Xe-Graphics-G7-96EUs-GPU-Benchmarks-and-Specs.462145.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 32,
+      "collected": "2026-12-17"
+    }
+  }
+}

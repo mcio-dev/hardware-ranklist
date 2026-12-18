@@ -1,0 +1,41 @@
+{
+  "id": "amd-radeon-hd-8970m-mobile",
+  "model": "HD 8970M",
+  "brand": "AMD",
+  "gen": "HD 8000 系列",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 6818,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-8970M.90656.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 5038.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-8970M.90656.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 18211.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-8970M.90656.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

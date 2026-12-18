@@ -1,0 +1,53 @@
+{
+  "id": "amd-radeon-rx-7900m",
+  "model": "RX 7900M",
+  "brand": "AMD",
+  "gen": "RX 7000 系列",
+  "series": 7,
+  "platform": "mobile",
+  "officialUrl": "https://www.amd.com/en/products/graphics/laptops.html",
+  "officialScope": "catalog",
+  "specs": {
+    "显存容量": "16 GB",
+    "架构": "RDNA 3",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "time-spy": {
+      "value": 19434,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7900M-GPU-Benchmarks-and-Specs.760883.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 17147,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7900M-GPU-Benchmarks-and-Specs.760883.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 4187,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7900M-GPU-Benchmarks-and-Specs.760883.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark11-graphics": {
+      "value": 59943,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7900M-GPU-Benchmarks-and-Specs.760883.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 50241,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7900M-GPU-Benchmarks-and-Specs.760883.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  },
+  "gpuType": "discrete"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "amd-ryzen-9-7950x",
+  "model": "Ryzen 9 7950X",
+  "brand": "AMD",
+  "gen": "Zen 4",
+  "series": 4,
+  "platform": "desktop",
+  "memory": ["DDR5"],
+  "officialUrl": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-9-7950x.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Raphael (Zen 4)",
+    "核心 / 线程": "16/32"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 62112,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=AMD+Ryzen+9+7950X&id=5031",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 36523,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-7950X-Processor-Benchmarks-and-Specs.666269.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2000,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-7950X-Processor-Benchmarks-and-Specs.666269.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 19807,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-7950X-Processor-Benchmarks-and-Specs.666269.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 21,
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 5947.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-7950X-Processor-Benchmarks-and-Specs.666269.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    }
+  }
+}

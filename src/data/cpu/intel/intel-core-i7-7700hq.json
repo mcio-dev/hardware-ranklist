@@ -1,0 +1,26 @@
+{
+  "id": "intel-core-i7-7700hq",
+  "model": "Core i7-7700HQ",
+  "brand": "Intel",
+  "gen": "酷睿 7 代",
+  "series": 7,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/97185/intel-core-i77700hq-processor-6m-cache-up-to-3-80-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Kaby Lake",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 734,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-7700HQ-Notebook-Processor.187975.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 110,
+      "collected": "2026-12-17"
+    }
+  }
+}

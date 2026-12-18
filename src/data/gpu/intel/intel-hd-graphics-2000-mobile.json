@@ -1,0 +1,24 @@
+{
+  "id": "intel-hd-graphics-2000-mobile",
+  "model": "HD Graphics 2000",
+  "brand": "Intel",
+  "gen": "Gen. 6 Sandy Bridge",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 6 Sandy Bridge"
+  },
+  "scores": {
+    "3dmark06": {
+      "value": 2288,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-2000-100.37994.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

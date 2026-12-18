@@ -1,0 +1,46 @@
+{
+  "id": "intel-celeron-j4025",
+  "model": "Celeron J4025",
+  "brand": "Intel",
+  "gen": "Celeron / Gemini Lake Refresh",
+  "series": 8,
+  "platform": "desktop",
+  "memory": ["DDR4", "LPDDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gemini Lake Refresh",
+    "核心 / 线程": "2/2"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 148,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-J4025-Processor-Benchmarks-and-Specs.671665.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 461,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-J4025-Processor-Benchmarks-and-Specs.671665.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 857,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-J4025-Processor-Benchmarks-and-Specs.671665.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 740,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-J4025-Processor-Benchmarks-and-Specs.671665.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

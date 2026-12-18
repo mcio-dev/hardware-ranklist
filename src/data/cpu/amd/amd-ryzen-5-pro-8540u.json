@@ -1,0 +1,26 @@
+{
+  "id": "amd-ryzen-5-pro-8540u",
+  "model": "Ryzen 5 PRO 8540U",
+  "brand": "AMD",
+  "gen": "Zen 4",
+  "series": 4,
+  "platform": "desktop",
+  "memory": ["DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Hawk Point-U (Zen 4 / Zen 4c)",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 8696,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-PRO-8540U-Processor-Benchmarks-and-Specs.1468170.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "intel-core-ultra-x7-368h",
+  "model": "Core Ultra X7 368H",
+  "brand": "Intel",
+  "gen": "Core Ultra 3 系列",
+  "series": 23,
+  "platform": "mobile",
+  "memory": ["LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/245523/intel-core-ultra-x7-processor-368h-18m-cache-up-to-5-00-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Panther Lake",
+    "核心 / 线程": "16/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 3066,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-X7-368H-Processor-Benchmarks-and-Specs.1196557.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2154.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-X7-368H-Processor-Benchmarks-and-Specs.1196557.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 17201,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-X7-368H-Processor-Benchmarks-and-Specs.1196557.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 16175,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-X7-368H-Processor-Benchmarks-and-Specs.1196557.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

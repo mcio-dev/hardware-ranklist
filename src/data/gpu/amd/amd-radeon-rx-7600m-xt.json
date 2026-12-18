@@ -1,0 +1,66 @@
+{
+  "id": "amd-radeon-rx-7600m-xt",
+  "model": "RX 7600M XT",
+  "brand": "AMD",
+  "gen": "RX 7000 系列",
+  "series": 7,
+  "platform": "mobile",
+  "officialUrl": "https://www.amd.com/en/products/graphics/laptops.html",
+  "officialScope": "catalog",
+  "specs": {
+    "显存容量": "8 GB",
+    "架构": "RDNA 3",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "time-spy": {
+      "value": 9856,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7600M-XT-GPU-Benchmarks-and-Specs.679270.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 9103,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7600M-XT-GPU-Benchmarks-and-Specs.679270.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 2151.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7600M-XT-GPU-Benchmarks-and-Specs.679270.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "3dmark11-graphics": {
+      "value": 39342,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7600M-XT-GPU-Benchmarks-and-Specs.679270.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 28894.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7600M-XT-GPU-Benchmarks-and-Specs.679270.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 10,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 42560,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7600M-XT-GPU-Benchmarks-and-Specs.679270.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    }
+  },
+  "gpuType": "discrete"
+}

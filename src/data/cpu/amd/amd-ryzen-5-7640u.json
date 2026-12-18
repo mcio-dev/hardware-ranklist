@@ -1,0 +1,26 @@
+{
+  "id": "amd-ryzen-5-7640u",
+  "model": "Ryzen 5 7640U",
+  "brand": "AMD",
+  "gen": "Zen 4",
+  "series": 4,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Phoenix-U (Zen 4)",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 10277,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-7640U-Processor-Benchmarks-and-Specs.716513.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "amd-ryzen-5-3500u",
+  "model": "Ryzen 5 3500U",
+  "brand": "AMD",
+  "gen": "Zen 1",
+  "series": 1,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Picasso-U (Zen+)",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 650,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-3500U-Processor.391081.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 19,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 3324,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-3500U-Processor.391081.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

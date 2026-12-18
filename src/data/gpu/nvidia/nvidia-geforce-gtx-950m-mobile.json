@@ -1,0 +1,40 @@
+{
+  "id": "nvidia-geforce-gtx-950m-mobile",
+  "model": "GTX 950M",
+  "brand": "NVIDIA",
+  "gen": "GTX 900 系列",
+  "series": 0.09,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Maxwell"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 4367,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-950M.138026.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 28,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 3200,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-950M.138026.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 28,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 21645,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-950M.138026.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 13,
+      "collected": "2026-12-17"
+    }
+  }
+}

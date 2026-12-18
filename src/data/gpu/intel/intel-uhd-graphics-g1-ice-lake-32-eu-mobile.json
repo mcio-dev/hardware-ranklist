@@ -1,0 +1,40 @@
+{
+  "id": "intel-uhd-graphics-g1-ice-lake-32-eu-mobile",
+  "model": "UHD Graphics G1 (Ice Lake 32 EU)",
+  "brand": "Intel",
+  "gen": "Gen. 11 Ice Lake",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 11 Ice Lake"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 2127,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-G1-Ice-Lake-32-EU-Laptop-GPU.422873.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 15,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 1521,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-G1-Ice-Lake-32-EU-Laptop-GPU.422873.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 15,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 10955,
+      "url": "https://www.notebookcheck.net/Intel-UHD-Graphics-G1-Ice-Lake-32-EU-Laptop-GPU.422873.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

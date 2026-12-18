@@ -1,0 +1,32 @@
+{
+  "id": "intel-core-i5-10400f",
+  "model": "Core i5-10400F",
+  "brand": "Intel",
+  "gen": "酷睿 10 代",
+  "series": 10,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/199278/intel-core-i510400f-processor-12m-cache-up-to-4-30-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Comet Lake",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1332,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-10400F-Processor-Benchmarks-and-Specs.491497.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 6726,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-10400F-Processor-Benchmarks-and-Specs.491497.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

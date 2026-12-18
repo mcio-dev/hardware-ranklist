@@ -1,0 +1,45 @@
+{
+  "id": "amd-radeon-540x-mobile",
+  "model": "Radeon 540X",
+  "brand": "AMD",
+  "gen": "GCN 4.0",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN 4.0",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 4097,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-540X-GPU-Benchmarks-and-Specs.448611.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 797,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-540X-GPU-Benchmarks-and-Specs.448611.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 2779,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-540X-GPU-Benchmarks-and-Specs.448611.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 16578,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-540X-GPU-Benchmarks-and-Specs.448611.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

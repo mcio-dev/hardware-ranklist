@@ -1,0 +1,40 @@
+{
+  "id": "amd-radeon-hd-8750m-mobile",
+  "model": "HD 8750M",
+  "brand": "AMD",
+  "gen": "HD 8000 系列",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1698,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-8750M.87147.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 10,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 1276.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-8750M.87147.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 8901.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-8750M.87147.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    }
+  }
+}

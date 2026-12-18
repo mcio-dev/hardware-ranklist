@@ -1,0 +1,24 @@
+{
+  "id": "amd-radeon-hd-6530m-mobile",
+  "model": "HD 6530M",
+  "brand": "AMD",
+  "gen": "HD 6000 系列",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Terascale 2"
+  },
+  "scores": {
+    "3dmark06": {
+      "value": 7119.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-6530M.43841.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

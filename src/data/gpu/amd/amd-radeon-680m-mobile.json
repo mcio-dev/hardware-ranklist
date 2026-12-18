@@ -1,0 +1,64 @@
+{
+  "id": "amd-radeon-680m-mobile",
+  "model": "Radeon 680M",
+  "brand": "AMD",
+  "gen": "RDNA 2",
+  "series": 5,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "RDNA 2"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 10302,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-680M-GPU-Benchmarks-and-Specs.589860.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 40,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 2297.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-680M-GPU-Benchmarks-and-Specs.589860.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 42,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 2119,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-680M-GPU-Benchmarks-and-Specs.589860.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 325.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-680M-GPU-Benchmarks-and-Specs.589860.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 6835.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-680M-GPU-Benchmarks-and-Specs.589860.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 42,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 34617,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-680M-GPU-Benchmarks-and-Specs.589860.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 13,
+      "collected": "2026-12-17"
+    }
+  }
+}

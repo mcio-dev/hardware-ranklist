@@ -1,0 +1,46 @@
+{
+  "id": "intel-core-ultra-5-135u",
+  "model": "Core Ultra 5 135U",
+  "brand": "Intel",
+  "gen": "Core Ultra 1 系列",
+  "series": 21,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/237328/intel-core-ultra-5-processor-135u-12m-cache-up-to-4-40-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Meteor Lake-P",
+    "核心 / 线程": "12/14"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1634,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-135U-Processor-Benchmarks-and-Specs.783347.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1563,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-135U-Processor-Benchmarks-and-Specs.783347.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 9315,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-135U-Processor-Benchmarks-and-Specs.783347.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 9514,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-135U-Processor-Benchmarks-and-Specs.783347.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

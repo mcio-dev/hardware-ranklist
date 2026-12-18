@@ -1,0 +1,50 @@
+{
+  "id": "intel-core-i9-12900hk",
+  "model": "Core i9-12900HK",
+  "brand": "Intel",
+  "gen": "酷睿 12 代",
+  "series": 12,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/132215/intel-core-i912900hk-processor-24m-cache-up-to-5-00-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Alder Lake-H",
+    "核心 / 线程": "14/20"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2786,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-12900HK-Processor-Benchmarks-and-Specs.589165.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 11,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1673,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-12900HK-Processor-Benchmarks-and-Specs.589165.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 11,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 18288,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-12900HK-Processor-Benchmarks-and-Specs.589165.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 11,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 10285,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-12900HK-Processor-Benchmarks-and-Specs.589165.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

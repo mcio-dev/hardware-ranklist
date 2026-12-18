@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-ultra-5-245kf",
+  "model": "Core Ultra 5 245KF",
+  "brand": "Intel",
+  "gen": "Core Ultra 2 系列",
+  "series": 22,
+  "platform": "desktop",
+  "memory": ["DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/241066/intel-core-ultra-5-processor-245kf-24m-cache-up-to-5-20-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Arrow Lake-S",
+    "核心 / 线程": "14/14"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 19856,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-245KF-Processor-Benchmarks-and-Specs.1134084.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

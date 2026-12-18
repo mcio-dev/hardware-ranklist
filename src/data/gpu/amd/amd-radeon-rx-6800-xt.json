@@ -1,0 +1,53 @@
+{
+  "id": "amd-radeon-rx-6800-xt",
+  "model": "RX 6800 XT",
+  "brand": "AMD",
+  "gen": "RX 6000 系列",
+  "series": 6,
+  "platform": "desktop",
+  "officialUrl": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6800-xt.html",
+  "officialScope": "model",
+  "specs": {
+    "显存容量": "16 GB",
+    "架构": "Navi / RDNA2",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "steel-nomad": {
+      "value": 3669,
+      "publisher": "UL Solutions",
+      "method": "公开聚合分",
+      "url": "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%206800%20XT+review",
+      "collected": "2026-12-17"
+    },
+    "3dmark11-graphics": {
+      "value": 52046,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6800-XT-Desktop-GPU-Benchmarks-and-Specs.516399.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 17603,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6800-XT-Desktop-GPU-Benchmarks-and-Specs.516399.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 49735,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6800-XT-Desktop-GPU-Benchmarks-and-Specs.516399.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 47160,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6800-XT-Desktop-GPU-Benchmarks-and-Specs.516399.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  },
+  "gpuType": "discrete"
+}

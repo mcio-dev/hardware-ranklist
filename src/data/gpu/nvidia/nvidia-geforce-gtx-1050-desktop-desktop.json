@@ -1,0 +1,46 @@
+{
+  "id": "nvidia-geforce-gtx-1050-desktop-desktop",
+  "model": "GTX 1050",
+  "brand": "NVIDIA",
+  "gen": "GTX 10 系列",
+  "series": 0.1,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Pascal",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 8571,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1050-Desktop.181033.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 1797,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1050-Desktop.181033.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 6797,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1050-Desktop.181033.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 29795,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1050-Desktop.181033.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

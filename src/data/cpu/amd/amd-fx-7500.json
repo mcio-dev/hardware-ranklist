@@ -1,0 +1,26 @@
+{
+  "id": "amd-fx-7500",
+  "model": "FX-7500",
+  "brand": "AMD",
+  "gen": "Kaveri",
+  "series": 0,
+  "platform": "mobile",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Kaveri",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 153,
+      "url": "https://www.notebookcheck.net/AMD-Kaveri-FX-7500-Notebook-Processor.117332.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

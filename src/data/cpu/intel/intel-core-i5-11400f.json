@@ -1,0 +1,46 @@
+{
+  "id": "intel-core-i5-11400f",
+  "model": "Core i5-11400F",
+  "brand": "Intel",
+  "gen": "酷睿 11 代",
+  "series": 11,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/212271/intel-core-i511400f-processor-12m-cache-up-to-4-40-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Rocket Lake",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1574,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-11400F-desktop-processor.544169.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1339,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-11400F-desktop-processor.544169.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 10235,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-11400F-desktop-processor.544169.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 8816,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-11400F-desktop-processor.544169.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

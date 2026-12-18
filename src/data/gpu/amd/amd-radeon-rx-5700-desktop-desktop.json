@@ -1,0 +1,49 @@
+{
+  "id": "amd-radeon-rx-5700-desktop-desktop",
+  "model": "RX 5700",
+  "brand": "AMD",
+  "gen": "RX 5000 系列",
+  "series": 5,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Navi / RDNA",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 31470,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-5700-review-With-7-nm-to-success.428200.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 8051,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-5700-review-With-7-nm-to-success.428200.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 23746,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-5700-review-With-7-nm-to-success.428200.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 65695,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-5700-review-With-7-nm-to-success.428200.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

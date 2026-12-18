@@ -1,0 +1,63 @@
+{
+  "id": "amd-radeon-rx-7900-xt",
+  "model": "RX 7900 XT",
+  "brand": "AMD",
+  "gen": "RX 7000 系列",
+  "series": 7,
+  "platform": "desktop",
+  "officialUrl": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7900-xt.html",
+  "officialScope": "model",
+  "specs": {
+    "显存容量": "20 GB",
+    "架构": "RDNA 3",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "steel-nomad": {
+      "value": 5635,
+      "publisher": "UL Solutions",
+      "method": "公开聚合分",
+      "url": "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%207900%20XT+review",
+      "collected": "2026-12-17"
+    },
+    "3dmark11-graphics": {
+      "value": 75896,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7900-XT-GPU-Benchmarks-and-Specs.674155.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 26376,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7900-XT-GPU-Benchmarks-and-Specs.674155.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 24760,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7900-XT-GPU-Benchmarks-and-Specs.674155.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 63399,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7900-XT-GPU-Benchmarks-and-Specs.674155.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 66879,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7900-XT-GPU-Benchmarks-and-Specs.674155.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  },
+  "gpuType": "discrete"
+}

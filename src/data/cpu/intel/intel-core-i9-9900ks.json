@@ -1,0 +1,33 @@
+{
+  "id": "intel-core-i9-9900ks",
+  "model": "Core i9-9900KS",
+  "brand": "Intel",
+  "gen": "酷睿 9 代",
+  "series": 9,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/192943/intel-core-i99900ks-processor-16m-cache-up-to-5-00-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Coffee Lake-R",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2058,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-9900KS-Desktop-CPU-Benchmarks-and-Specs.447222.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 9953,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-9900KS-Desktop-CPU-Benchmarks-and-Specs.447222.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

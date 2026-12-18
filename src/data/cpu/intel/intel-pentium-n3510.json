@@ -1,0 +1,26 @@
+{
+  "id": "intel-pentium-n3510",
+  "model": "Pentium N3510",
+  "brand": "Intel",
+  "gen": "Pentium / Bay Trail-M",
+  "series": 4,
+  "platform": "mobile",
+  "memory": ["DDR3L"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/76751/intel-pentium-processor-n3510-2m-cache-2-00-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Bay Trail-M",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 123,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-N3510-Notebook-Processor.101600.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "intel-core-i7-5950hq",
+  "model": "Core i7-5950HQ",
+  "brand": "Intel",
+  "gen": "酷睿 5 代",
+  "series": 5,
+  "platform": "mobile",
+  "memory": ["DDR3L"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/87720/intel-core-i75950hq-processor-6m-cache-up-to-3-80-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Broadwell",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 748,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-5950HQ-Notebook-Processor.143891.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

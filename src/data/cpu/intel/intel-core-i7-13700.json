@@ -1,0 +1,49 @@
+{
+  "id": "intel-core-i7-13700",
+  "model": "Core i7-13700",
+  "brand": "Intel",
+  "gen": "酷睿 13 代",
+  "series": 13,
+  "platform": "desktop",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/230490/intel-core-i713700-processor-30m-cache-up-to-5-20-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Raptor Lake-S",
+    "核心 / 线程": "16/24"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 3692,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-13700-Processor-Benchmarks-and-Specs.768846.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2008.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-13700-Processor-Benchmarks-and-Specs.768846.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 25369,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-13700-Processor-Benchmarks-and-Specs.768846.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 15882,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-13700-Processor-Benchmarks-and-Specs.768846.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

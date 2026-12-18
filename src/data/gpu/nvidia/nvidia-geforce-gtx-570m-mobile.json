@@ -1,0 +1,33 @@
+{
+  "id": "nvidia-geforce-gtx-570m-mobile",
+  "model": "GTX 570M",
+  "brand": "NVIDIA",
+  "gen": "GTX 500 系列",
+  "series": 0.05,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Fermi",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 2399,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-570M.56635.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 17004.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-570M.56635.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

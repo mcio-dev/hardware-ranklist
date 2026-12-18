@@ -1,0 +1,46 @@
+{
+  "id": "intel-core-i7-12800hx",
+  "model": "Core i7-12800HX",
+  "brand": "Intel",
+  "gen": "酷睿 12 代",
+  "series": 12,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/226058/intel-core-i712800hx-processor-25m-cache-up-to-4-80-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Alder Lake-HX",
+    "核心 / 线程": "16/24"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 3383,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-12800HX-Processor-Benchmarks-and-Specs.618781.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1812,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-12800HX-Processor-Benchmarks-and-Specs.618781.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 22456,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-12800HX-Processor-Benchmarks-and-Specs.618781.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 14518,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-12800HX-Processor-Benchmarks-and-Specs.618781.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

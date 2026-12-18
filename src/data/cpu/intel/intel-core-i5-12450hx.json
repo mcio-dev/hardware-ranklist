@@ -1,0 +1,32 @@
+{
+  "id": "intel-core-i5-12450hx",
+  "model": "Core i5-12450HX",
+  "brand": "Intel",
+  "gen": "酷睿 12 代",
+  "series": 12,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/228794/intel-core-i512450hx-processor-12m-cache-up-to-4-40-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Alder Lake-HX",
+    "核心 / 线程": "8/12"
+  },
+  "scores": {
+    "r23-multi": {
+      "value": 11390,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-12450HX-Processor-Benchmarks-and-Specs.619079.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 7660,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-12450HX-Processor-Benchmarks-and-Specs.619079.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

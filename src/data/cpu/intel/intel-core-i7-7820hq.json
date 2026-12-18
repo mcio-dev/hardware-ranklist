@@ -1,0 +1,26 @@
+{
+  "id": "intel-core-i7-7820hq",
+  "model": "Core i7-7820HQ",
+  "brand": "Intel",
+  "gen": "酷睿 7 代",
+  "series": 7,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/97496/intel-core-i77820hq-processor-8m-cache-up-to-3-90-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Kaby Lake",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 736,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-7820HQ-Notebook-Processor.189820.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "amd-radeon-hd-7970-desktop",
+  "model": "HD 7970",
+  "brand": "AMD",
+  "gen": "HD 7000 系列",
+  "series": 1,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 7770,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7970.110054.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 6862,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7970.110054.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 23807,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7970.110054.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

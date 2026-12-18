@@ -1,0 +1,26 @@
+{
+  "id": "amd-ryzen-5-8600g",
+  "model": "Ryzen 5 8600G",
+  "brand": "AMD",
+  "gen": "Zen 4",
+  "series": 4,
+  "platform": "desktop",
+  "memory": ["DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Phoenix (Zen 4)",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 11598,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-8600G-Processor-Benchmarks-and-Specs.1469186.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

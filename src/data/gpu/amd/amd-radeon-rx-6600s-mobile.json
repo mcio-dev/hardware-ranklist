@@ -1,0 +1,45 @@
+{
+  "id": "amd-radeon-rx-6600s-mobile",
+  "model": "RX 6600S",
+  "brand": "AMD",
+  "gen": "RX 6000 系列",
+  "series": 6,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "RDNA 2",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "time-spy": {
+      "value": 7494,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6600S-GPU-Benchmarks-and-Specs.590208.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 6709,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6600S-GPU-Benchmarks-and-Specs.590208.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 555,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6600S-GPU-Benchmarks-and-Specs.590208.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 20458,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6600S-GPU-Benchmarks-and-Specs.590208.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

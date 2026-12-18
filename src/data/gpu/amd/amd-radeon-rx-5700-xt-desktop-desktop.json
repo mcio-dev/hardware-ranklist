@@ -1,0 +1,49 @@
+{
+  "id": "amd-radeon-rx-5700-xt-desktop-desktop",
+  "model": "RX 5700 XT",
+  "brand": "AMD",
+  "gen": "RX 5000 系列",
+  "series": 5,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Navi / RDNA",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 35822.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-5700-XT-Review-Known-issues-of-the-reference-design.428218.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 8876,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-5700-XT-Review-Known-issues-of-the-reference-design.428218.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 26189,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-5700-XT-Review-Known-issues-of-the-reference-design.428218.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 46586,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-5700-XT-Review-Known-issues-of-the-reference-design.428218.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    }
+  }
+}

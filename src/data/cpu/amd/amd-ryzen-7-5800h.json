@@ -1,0 +1,55 @@
+{
+  "id": "amd-ryzen-7-5800h",
+  "model": "Ryzen 7 5800H",
+  "brand": "AMD",
+  "gen": "Zen 3",
+  "series": 3,
+  "platform": "mobile",
+  "memory": ["DDR4", "LPDDR4X"],
+  "officialUrl": "https://www.amd.com/en/products/processors/laptop/ryzen.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Cezanne-H (Zen 3)",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 20406,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=AMD+Ryzen+7+5800H&id=3907",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 12091.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-5800H-Processor-Benchmarks-and-Specs.512759.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 28,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1416,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-5800H-Processor-Benchmarks-and-Specs.512759.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 28,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 9411,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-5800H-Processor-Benchmarks-and-Specs.512759.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 2005,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-5800H-Processor-Benchmarks-and-Specs.512759.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 27,
+      "collected": "2026-12-17"
+    }
+  }
+}

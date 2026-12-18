@@ -1,0 +1,26 @@
+{
+  "id": "intel-core-i5-6200u",
+  "model": "Core i5-6200U",
+  "brand": "Intel",
+  "gen": "酷睿 6 代",
+  "series": 6,
+  "platform": "mobile",
+  "memory": ["DDR3L", "DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/88193/intel-core-i56200u-processor-3m-cache-up-to-2-80-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Skylake",
+    "核心 / 线程": "2/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 289,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-6200U-Notebook-Processor.149437.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 77,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "intel-core-i7-12650hx",
+  "model": "Core i7-12650HX",
+  "brand": "Intel",
+  "gen": "酷睿 12 代",
+  "series": 12,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/228795/intel-core-i712650hx-processor-24m-cache-up-to-4-70-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Alder Lake-HX",
+    "核心 / 线程": "14/20"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 9376.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-12650HX-Processor-Benchmarks-and-Specs.618795.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

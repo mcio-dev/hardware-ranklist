@@ -1,0 +1,25 @@
+{
+  "id": "amd-ryzen-7-217",
+  "model": "Ryzen 7 217",
+  "brand": "AMD",
+  "gen": "Zen 4",
+  "series": 4,
+  "platform": "desktop",
+  "memory": ["DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Hawk Point-U (Zen 4 / Zen 4c)",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 9190,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-217-Processor-Benchmarks-and-Specs.1353770.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

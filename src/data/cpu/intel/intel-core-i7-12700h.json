@@ -1,0 +1,50 @@
+{
+  "id": "intel-core-i7-12700h",
+  "model": "Core i7-12700H",
+  "brand": "Intel",
+  "gen": "酷睿 12 代",
+  "series": 12,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/132228/intel-core-i712700h-processor-24m-cache-up-to-4-70-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Alder Lake-H",
+    "核心 / 线程": "14/20"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2604.6,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-12700H-Processor-Benchmarks-and-Specs.589170.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 68,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1782,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-12700H-Processor-Benchmarks-and-Specs.589170.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 61,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 16307.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-12700H-Processor-Benchmarks-and-Specs.589170.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 62,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 11748,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-12700H-Processor-Benchmarks-and-Specs.589170.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

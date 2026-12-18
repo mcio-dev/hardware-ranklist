@@ -1,0 +1,49 @@
+{
+  "id": "intel-core-i9-11950h",
+  "model": "Core i9-11950H",
+  "brand": "Intel",
+  "gen": "酷睿 11 代",
+  "series": 11,
+  "platform": "mobile",
+  "memory": ["DDR4", "LPDDR4X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/213798/intel-core-i911950h-processor-24m-cache-up-to-4-90-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Tiger Lake-H",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1954,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-11950H-Processor-Benchmarks-and-Specs.539055.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1591,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-11950H-Processor-Benchmarks-and-Specs.539055.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 12206.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-11950H-Processor-Benchmarks-and-Specs.539055.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 9324,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-11950H-Processor-Benchmarks-and-Specs.539055.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "intel-core-i9-10980xe",
+  "model": "Core i9-10980XE",
+  "brand": "Intel",
+  "gen": "酷睿 10 代",
+  "series": 10,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/198017/intel-core-i910980xe-extreme-edition-processor-24-75m-cache-3-00-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Cascade Lake",
+    "核心 / 线程": "18/36"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 3744,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-10980XE-Desktop-CPU-Benchmarks-and-Specs.448651.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 11650,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-10980XE-Desktop-CPU-Benchmarks-and-Specs.448651.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

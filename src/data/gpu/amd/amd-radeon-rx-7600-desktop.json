@@ -1,0 +1,62 @@
+{
+  "id": "amd-radeon-rx-7600-desktop",
+  "model": "RX 7600",
+  "brand": "AMD",
+  "gen": "RX 7000 系列",
+  "series": 7,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 38805.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7600-Benchmarks-and-Specs.806213.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 9518.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7600-Benchmarks-and-Specs.806213.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 10253,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7600-Benchmarks-and-Specs.806213.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 1505.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7600-Benchmarks-and-Specs.806213.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 27902.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7600-Benchmarks-and-Specs.806213.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 66506,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7600-Benchmarks-and-Specs.806213.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

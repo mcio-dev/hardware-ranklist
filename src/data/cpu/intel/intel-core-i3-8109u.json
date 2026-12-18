@@ -1,0 +1,47 @@
+{
+  "id": "intel-core-i3-8109u",
+  "model": "Core i3-8109U",
+  "brand": "Intel",
+  "gen": "酷睿 8 代",
+  "series": 8,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/135936/intel-core-i38109u-processor-4m-cache-up-to-3-60-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Coffee Lake-U",
+    "核心 / 线程": "2/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 352.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i3-8109U-SoC-Coffee-Lake-28W.322976.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 906,
+      "url": "https://www.notebookcheck.net/Intel-Core-i3-8109U-SoC-Coffee-Lake-28W.322976.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 2004,
+      "url": "https://www.notebookcheck.net/Intel-Core-i3-8109U-SoC-Coffee-Lake-28W.322976.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 2785,
+      "url": "https://www.notebookcheck.net/Intel-Core-i3-8109U-SoC-Coffee-Lake-28W.322976.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

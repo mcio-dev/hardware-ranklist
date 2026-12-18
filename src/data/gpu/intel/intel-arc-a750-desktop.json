@@ -1,0 +1,59 @@
+{
+  "id": "intel-arc-a750-desktop",
+  "model": "Arc A750",
+  "brand": "Intel",
+  "gen": "Xe",
+  "series": 1,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Xe",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 37288,
+      "url": "https://www.notebookcheck.net/Intel-Arc-A750-Benchmarks-and-Specs.799067.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 12386,
+      "url": "https://www.notebookcheck.net/Intel-Arc-A750-Benchmarks-and-Specs.799067.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 10968,
+      "url": "https://www.notebookcheck.net/Intel-Arc-A750-Benchmarks-and-Specs.799067.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 2600,
+      "url": "https://www.notebookcheck.net/Intel-Arc-A750-Benchmarks-and-Specs.799067.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 29667,
+      "url": "https://www.notebookcheck.net/Intel-Arc-A750-Benchmarks-and-Specs.799067.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 57748,
+      "url": "https://www.notebookcheck.net/Intel-Arc-A750-Benchmarks-and-Specs.799067.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

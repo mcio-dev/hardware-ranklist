@@ -1,0 +1,32 @@
+{
+  "id": "intel-core-i9-10910",
+  "model": "Core i9-10910",
+  "brand": "Intel",
+  "gen": "酷睿 10 代",
+  "series": 10,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Comet Lake-S",
+    "核心 / 线程": "10/20"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2302,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-10910-Processor-Benchmarks-and-Specs.502214.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 8796,
+      "url": "https://www.notebookcheck.net/Intel-Core-i9-10910-Processor-Benchmarks-and-Specs.502214.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

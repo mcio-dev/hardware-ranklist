@@ -1,0 +1,25 @@
+{
+  "id": "amd-ryzen-3-2300u",
+  "model": "Ryzen 3 2300U",
+  "brand": "AMD",
+  "gen": "Zen 1",
+  "series": 1,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Raven Ridge (Zen)",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 422.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-3-2300U-SoC.277342.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

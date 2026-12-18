@@ -1,0 +1,26 @@
+{
+  "id": "intel-atom-z3795",
+  "model": "Atom Z3795",
+  "brand": "Intel",
+  "gen": "Atom / Bay Trail-T",
+  "series": 4,
+  "platform": "mobile",
+  "memory": ["DDR3L"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Bay Trail-T",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 131,
+      "url": "https://www.notebookcheck.net/Intel-Atom-Z3795-Tablet-SoC.116936.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

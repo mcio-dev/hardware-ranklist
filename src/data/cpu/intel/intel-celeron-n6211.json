@@ -1,0 +1,46 @@
+{
+  "id": "intel-celeron-n6211",
+  "model": "Celeron N6211",
+  "brand": "Intel",
+  "gen": "Celeron / Elkhart Lake",
+  "series": 11,
+  "platform": "desktop",
+  "memory": ["DDR4", "LPDDR4X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/207898/intel-celeron-processor-n6211-1-5m-cache-up-to-3-00-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Elkhart Lake",
+    "核心 / 线程": "2/2"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 128,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-N6211-Processor-Benchmarks-and-Specs.637544.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 439,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-N6211-Processor-Benchmarks-and-Specs.637544.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 735,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-N6211-Processor-Benchmarks-and-Specs.637544.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 879,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-N6211-Processor-Benchmarks-and-Specs.637544.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

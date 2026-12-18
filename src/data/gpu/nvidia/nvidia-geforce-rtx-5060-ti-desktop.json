@@ -1,0 +1,64 @@
+{
+  "id": "nvidia-geforce-rtx-5060-ti-desktop",
+  "model": "RTX 5060 Ti",
+  "brand": "NVIDIA",
+  "gen": "RTX 50 系列",
+  "series": 5,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Blackwell",
+    "显存类型": "GDDR7"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 51400,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5060-Ti-Benchmarks-and-Specs.935681.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 15645,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5060-Ti-Benchmarks-and-Specs.935681.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 16350,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5060-Ti-Benchmarks-and-Specs.935681.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 3642.5,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5060-Ti-Benchmarks-and-Specs.935681.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 41306,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5060-Ti-Benchmarks-and-Specs.935681.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 66860,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5060-Ti-Benchmarks-and-Specs.935681.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

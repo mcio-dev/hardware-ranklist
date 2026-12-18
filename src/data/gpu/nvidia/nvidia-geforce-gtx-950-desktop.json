@@ -1,0 +1,33 @@
+{
+  "id": "nvidia-geforce-gtx-950-desktop",
+  "model": "GTX 950",
+  "brand": "NVIDIA",
+  "gen": "GTX 900 系列",
+  "series": 0.09,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Maxwell",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 8351,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-950.150992.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 6207.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-950.150992.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

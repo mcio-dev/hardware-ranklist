@@ -1,0 +1,26 @@
+{
+  "id": "intel-core-3-100u",
+  "model": "Core 3 100U",
+  "brand": "Intel",
+  "gen": "Core 1 系列",
+  "series": 18,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/238762/intel-core-3-processor-100u-10m-cache-up-to-4-70-ghz-with-ipu/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Raptor Lake-U Refresh",
+    "核心 / 线程": "6/8"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 6940,
+      "url": "https://www.notebookcheck.net/Intel-Core-3-100U-Processor-Benchmarks-and-Specs.791268.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

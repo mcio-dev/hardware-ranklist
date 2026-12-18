@@ -1,0 +1,32 @@
+{
+  "id": "intel-pentium-gold-4417u",
+  "model": "Pentium Gold 4417U",
+  "brand": "Intel",
+  "gen": "Pentium / Kaby Lake Refresh",
+  "series": 7,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Kaby Lake Refresh",
+    "核心 / 线程": "2/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 228,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-Gold-4417U-Processor-Kaby-Lake-Refresh-Benchmarks-and-Specs.433967.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 1052,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-Gold-4417U-Processor-Kaby-Lake-Refresh-Benchmarks-and-Specs.433967.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

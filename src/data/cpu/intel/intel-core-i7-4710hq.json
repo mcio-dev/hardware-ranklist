@@ -1,0 +1,26 @@
+{
+  "id": "intel-core-i7-4710hq",
+  "model": "Core i7-4710HQ",
+  "brand": "Intel",
+  "gen": "酷睿 4 代",
+  "series": 4,
+  "platform": "mobile",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/78930/intel-core-i74710hq-processor-6m-cache-up-to-3-50-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Haswell",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 646,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-4710HQ-Notebook-Processor.115084.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 32,
+      "collected": "2026-12-17"
+    }
+  }
+}

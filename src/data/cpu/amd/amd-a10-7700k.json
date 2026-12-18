@@ -1,0 +1,25 @@
+{
+  "id": "amd-a10-7700k",
+  "model": "A10-7700K",
+  "brand": "AMD",
+  "gen": "Kaveri",
+  "series": 0,
+  "platform": "desktop",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Kaveri",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 285,
+      "url": "https://www.notebookcheck.net/AMD-A10-7700K-Desktop-APU-Benchmarks.113386.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

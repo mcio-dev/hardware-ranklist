@@ -1,0 +1,65 @@
+{
+  "id": "nvidia-geforce-rtx-4090",
+  "model": "RTX 4090",
+  "brand": "NVIDIA",
+  "gen": "RTX 40 系列",
+  "series": 4,
+  "platform": "desktop",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/",
+  "officialScope": "catalog",
+  "specs": {
+    "显存容量": "24 GB",
+    "架构": "Ada Lovelace",
+    "显存类型": "GDDR6X"
+  },
+  "scores": {
+    "steel-nomad": {
+      "value": 9225,
+      "publisher": "UL Solutions",
+      "method": "公开聚合分",
+      "url": "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%204090+review",
+      "collected": "2026-12-17"
+    },
+    "3dmark11-graphics": {
+      "value": 104522,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4090-GPU-Benchmarks-and-Specs.674574.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 38,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 36671,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4090-GPU-Benchmarks-and-Specs.674574.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 39,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 43338,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4090-GPU-Benchmarks-and-Specs.674574.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 75641,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4090-GPU-Benchmarks-and-Specs.674574.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 37,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 65261,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-4090-GPU-Benchmarks-and-Specs.674574.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 27,
+      "collected": "2026-12-17"
+    }
+  },
+  "gpuType": "discrete"
+}

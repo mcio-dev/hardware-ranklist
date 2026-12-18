@@ -1,0 +1,31 @@
+{
+  "id": "amd-radeon-r9-m395-mobile",
+  "model": "R9 M395",
+  "brand": "AMD",
+  "gen": "GCN",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 8656,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R9-M395.154266.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 6819,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R9-M395.154266.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

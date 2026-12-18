@@ -1,0 +1,26 @@
+{
+  "id": "intel-pentium-n3700",
+  "model": "Pentium N3700",
+  "brand": "Intel",
+  "gen": "Pentium / Braswell",
+  "series": 6,
+  "platform": "mobile",
+  "memory": ["DDR3L"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/87261/intel-pentium-processor-n3700-2m-cache-up-to-2-40-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Braswell",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 141,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-N3700-SoC.146638.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    }
+  }
+}

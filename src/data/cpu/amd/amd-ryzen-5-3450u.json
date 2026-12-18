@@ -1,0 +1,42 @@
+{
+  "id": "amd-ryzen-5-3450u",
+  "model": "Ryzen 5 3450U",
+  "brand": "AMD",
+  "gen": "Zen 1",
+  "series": 1,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Picasso-U (Zen+)",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 566.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-3450U-Processor-Benchmarks-and-Specs.544516.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 875,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-3450U-Processor-Benchmarks-and-Specs.544516.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 2926.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-3450U-Processor-Benchmarks-and-Specs.544516.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

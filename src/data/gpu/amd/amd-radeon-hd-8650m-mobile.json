@@ -1,0 +1,24 @@
+{
+  "id": "amd-radeon-hd-8650m-mobile",
+  "model": "HD 8650M",
+  "brand": "AMD",
+  "gen": "HD 8000 系列",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "fire-strike-graphics": {
+      "value": 1050,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-8650M.108292.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

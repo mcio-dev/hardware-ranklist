@@ -1,0 +1,40 @@
+{
+  "id": "intel-iris-plus-graphics-655-mobile",
+  "model": "Iris Plus Graphics 655",
+  "brand": "Intel",
+  "gen": "Gen. 9.5 Kaby Lake",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 9.5 Kaby Lake"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 2894,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Plus-Graphics-655-GPU-Benchmarks-and-Specs.316632.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 1983,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Plus-Graphics-655-GPU-Benchmarks-and-Specs.316632.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 9,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 17885,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Plus-Graphics-655-GPU-Benchmarks-and-Specs.316632.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

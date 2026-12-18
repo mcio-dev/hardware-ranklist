@@ -1,0 +1,33 @@
+{
+  "id": "amd-ryzen-3-7330u",
+  "model": "Ryzen 3 7330U",
+  "brand": "AMD",
+  "gen": "Zen 3",
+  "series": 3,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Barcelo (Zen 3)",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r23-multi": {
+      "value": 6230,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-3-7330U-Processor-Benchmarks-and-Specs.681729.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 5159.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-3-7330U-Processor-Benchmarks-and-Specs.681729.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

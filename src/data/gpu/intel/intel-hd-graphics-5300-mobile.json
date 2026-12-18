@@ -1,0 +1,40 @@
+{
+  "id": "intel-hd-graphics-5300-mobile",
+  "model": "HD Graphics 5300",
+  "brand": "Intel",
+  "gen": "Gen. 8 Broadwell",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 8 Broadwell"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 647,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-5300.125576.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 21,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 439,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-5300.125576.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 19,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 4775,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-5300.125576.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    }
+  }
+}

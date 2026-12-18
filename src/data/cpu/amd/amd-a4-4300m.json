@@ -1,0 +1,24 @@
+{
+  "id": "amd-a4-4300m",
+  "model": "A4-4300M",
+  "brand": "AMD",
+  "gen": "Trinity",
+  "series": 0,
+  "platform": "mobile",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Trinity"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 93,
+      "url": "https://www.notebookcheck.net/AMD-A-Series-A4-4300M-Notebook-Processor.77222.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

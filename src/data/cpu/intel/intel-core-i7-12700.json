@@ -1,0 +1,46 @@
+{
+  "id": "intel-core-i7-12700",
+  "model": "Core i7-12700",
+  "brand": "Intel",
+  "gen": "酷睿 12 代",
+  "series": 12,
+  "platform": "desktop",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/134591/intel-core-i712700-processor-25m-cache-up-to-4-90-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Alder Lake",
+    "核心 / 线程": "12/20"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 3151,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-12700-Processor-Benchmarks-and-Specs.825459.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1894,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-12700-Processor-Benchmarks-and-Specs.825459.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 21751,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-12700-Processor-Benchmarks-and-Specs.825459.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 13519,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-12700-Processor-Benchmarks-and-Specs.825459.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

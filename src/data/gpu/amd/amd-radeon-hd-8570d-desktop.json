@@ -1,0 +1,37 @@
+{
+  "id": "amd-radeon-hd-8570d-desktop",
+  "model": "HD 8570D",
+  "brand": "AMD",
+  "gen": "HD 8000 系列",
+  "series": 1,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Terascale 3"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1181,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-8570D.96587.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 918,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-8570D.96587.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 8921,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-8570D.96587.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

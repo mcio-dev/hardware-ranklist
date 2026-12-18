@@ -1,0 +1,25 @@
+{
+  "id": "intel-celeron-n5100",
+  "model": "Celeron N5100",
+  "brand": "Intel",
+  "gen": "Celeron / Jasper Lake",
+  "series": 11,
+  "platform": "mobile",
+  "memory": ["DDR4", "LPDDR4X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/212329/intel-celeron-processor-n5100-4m-cache-up-to-2-80-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Jasper Lake",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 1378,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-N5100-Processor-Benchmarks-and-Specs.514522.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

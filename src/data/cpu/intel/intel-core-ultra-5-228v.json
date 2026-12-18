@@ -1,0 +1,50 @@
+{
+  "id": "intel-core-ultra-5-228v",
+  "model": "Core Ultra 5 228V",
+  "brand": "Intel",
+  "gen": "Core Ultra 2 系列",
+  "series": 22,
+  "platform": "mobile",
+  "memory": ["LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/240955/intel-core-ultra-5-processor-228v-8m-cache-up-to-4-50-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Lunar Lake",
+    "核心 / 线程": "8/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 1502.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-228V-Processor-Benchmarks-and-Specs.893277.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1758,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-228V-Processor-Benchmarks-and-Specs.893277.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 9932,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-228V-Processor-Benchmarks-and-Specs.893277.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 10313,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-228V-Processor-Benchmarks-and-Specs.893277.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

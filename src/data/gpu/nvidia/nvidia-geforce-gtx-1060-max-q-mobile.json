@@ -1,0 +1,48 @@
+{
+  "id": "nvidia-geforce-gtx-1060-max-q-mobile",
+  "model": "GTX 1060 Max-Q",
+  "brand": "NVIDIA",
+  "gen": "GTX 10 系列",
+  "series": 0.1,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Pascal",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 13333.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1060-Max-Q-GPU-Benchmarks-and-Specs.224734.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 10,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 3324,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1060-Max-Q-GPU-Benchmarks-and-Specs.224734.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 10430,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1060-Max-Q-GPU-Benchmarks-and-Specs.224734.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 10,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 34189,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-1060-Max-Q-GPU-Benchmarks-and-Specs.224734.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "nvidia-geforce-gt-625m-mobile",
+  "model": "GT 625M",
+  "brand": "NVIDIA",
+  "gen": "GT 600 系列",
+  "series": 0.06,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Fermi"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 921,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-625M.81413.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

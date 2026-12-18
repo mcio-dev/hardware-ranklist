@@ -1,0 +1,47 @@
+{
+  "id": "amd-ryzen-5-4500u",
+  "model": "Ryzen 5 4500U",
+  "brand": "AMD",
+  "gen": "Zen 2",
+  "series": 2,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Renoir-U (Zen 2)",
+    "核心 / 线程": "6/6"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 892,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-4500U-Laptop-Processor-Benchmarks-and-Specs.449978.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 18,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1152,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-4500U-Laptop-Processor-Benchmarks-and-Specs.449978.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 5920,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-4500U-Laptop-Processor-Benchmarks-and-Specs.449978.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 5131,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-5-4500U-Laptop-Processor-Benchmarks-and-Specs.449978.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

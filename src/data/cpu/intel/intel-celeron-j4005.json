@@ -1,0 +1,32 @@
+{
+  "id": "intel-celeron-j4005",
+  "model": "Celeron J4005",
+  "brand": "Intel",
+  "gen": "Celeron / Gemini Lake",
+  "series": 8,
+  "platform": "desktop",
+  "memory": ["DDR4", "LPDDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gemini Lake",
+    "核心 / 线程": "2/2"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 144,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-J4005-SoC-Benchmarks-and-Specs.322978.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 729,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-J4005-SoC-Benchmarks-and-Specs.322978.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

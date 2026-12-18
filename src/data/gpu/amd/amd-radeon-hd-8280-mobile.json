@@ -1,0 +1,30 @@
+{
+  "id": "amd-radeon-hd-8280-mobile",
+  "model": "HD 8280",
+  "brand": "AMD",
+  "gen": "HD 8000 系列",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 496,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-8280.93726.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 328,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-8280.93726.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "intel-pentium-gold-4415y",
+  "model": "Pentium Gold 4415Y",
+  "brand": "Intel",
+  "gen": "Pentium / Kaby Lake",
+  "series": 7,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Kaby Lake",
+    "核心 / 线程": "2/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 164,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-4415Y-SoC.275686.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 744,
+      "url": "https://www.notebookcheck.net/Intel-Pentium-4415Y-SoC.275686.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

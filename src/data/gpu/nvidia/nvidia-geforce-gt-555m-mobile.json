@@ -1,0 +1,32 @@
+{
+  "id": "nvidia-geforce-gt-555m-mobile",
+  "model": "GT 555M",
+  "brand": "NVIDIA",
+  "gen": "GT 500 系列",
+  "series": 0.05,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Fermi"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1146,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-555M.41933.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 13,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 10568,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-555M.41933.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 13,
+      "collected": "2026-12-17"
+    }
+  }
+}

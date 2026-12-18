@@ -1,0 +1,56 @@
+{
+  "id": "intel-core-i7-14700k",
+  "model": "Core i7-14700K",
+  "brand": "Intel",
+  "gen": "酷睿 14 代",
+  "series": 14,
+  "platform": "desktop",
+  "memory": ["DDR4", "DDR5"],
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Raptor Lake",
+    "核心 / 线程": "20/28"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 51863,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-14700K&id=5719",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 33440.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-14700K-Processor-Benchmarks-and-Specs.790506.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2160,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-14700K-Processor-Benchmarks-and-Specs.790506.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 19147,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-14700K-Processor-Benchmarks-and-Specs.790506.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 5035,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-14700K-Processor-Benchmarks-and-Specs.790506.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

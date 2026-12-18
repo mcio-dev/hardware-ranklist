@@ -1,0 +1,25 @@
+{
+  "id": "amd-ryzen-7-7445hs",
+  "model": "Ryzen 7 7445HS",
+  "brand": "AMD",
+  "gen": "Zen 4",
+  "series": 4,
+  "platform": "mobile",
+  "memory": ["DDR5", "LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Phoenix (Zen 4)",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 9285,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-7-7445HS-Processor-Benchmarks-and-Specs.1443133.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

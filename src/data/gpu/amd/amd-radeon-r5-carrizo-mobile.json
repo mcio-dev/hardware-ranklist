@@ -1,0 +1,30 @@
+{
+  "id": "amd-radeon-r5-carrizo-mobile",
+  "model": "R5 (Carrizo)",
+  "brand": "AMD",
+  "gen": "GCN 1.2/2.0",
+  "series": 5,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "GCN 1.2/2.0"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1711,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R5-Carrizo.150998.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 1001,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-R5-Carrizo.150998.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

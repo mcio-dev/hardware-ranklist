@@ -1,0 +1,40 @@
+{
+  "id": "amd-radeon-hd-7340-mobile",
+  "model": "HD 7340",
+  "brand": "AMD",
+  "gen": "HD 7000 系列",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Terascale 2"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 331.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7340.70636.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 224,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7340.70636.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 2466.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7340.70636.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    }
+  }
+}

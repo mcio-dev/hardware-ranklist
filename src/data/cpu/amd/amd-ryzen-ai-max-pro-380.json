@@ -1,0 +1,47 @@
+{
+  "id": "amd-ryzen-ai-max-pro-380",
+  "model": "Ryzen AI Max PRO 380",
+  "brand": "AMD",
+  "gen": "Zen 5",
+  "series": 5,
+  "platform": "mobile",
+  "memory": ["LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Strix Halo PRO (Zen 5)",
+    "核心 / 线程": "6/12"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 2223,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-Max-PRO-380-Processor-Benchmarks-and-Specs.944131.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1935,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-Max-PRO-380-Processor-Benchmarks-and-Specs.944131.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 14801,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-Max-PRO-380-Processor-Benchmarks-and-Specs.944131.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 11224,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-Max-PRO-380-Processor-Benchmarks-and-Specs.944131.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

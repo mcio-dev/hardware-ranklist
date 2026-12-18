@@ -1,0 +1,49 @@
+{
+  "id": "intel-core-i5-11300h",
+  "model": "Core i5-11300H",
+  "brand": "Intel",
+  "gen": "酷睿 11 代",
+  "series": 11,
+  "platform": "mobile",
+  "memory": ["DDR4", "LPDDR4X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/196656/intel-core-i511300h-processor-8m-cache-up-to-4-40-ghz-with-ipu/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Tiger Lake-H35",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 961,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-11300H-Processor-Benchmarks-and-Specs.514505.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 11,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1378,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-11300H-Processor-Benchmarks-and-Specs.514505.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 11,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 5702,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-11300H-Processor-Benchmarks-and-Specs.514505.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 10,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 4841,
+      "url": "https://www.notebookcheck.net/Intel-Core-i5-11300H-Processor-Benchmarks-and-Specs.514505.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

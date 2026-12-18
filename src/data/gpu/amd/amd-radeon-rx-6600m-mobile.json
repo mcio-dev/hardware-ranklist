@@ -1,0 +1,49 @@
+{
+  "id": "amd-radeon-rx-6600m-mobile",
+  "model": "RX 6600M",
+  "brand": "AMD",
+  "gen": "RX 6000 系列",
+  "series": 6,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "RDNA 2",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 31868,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6600M-GPU-Benchmarks-and-Specs.515469.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 7840,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6600M-GPU-Benchmarks-and-Specs.515469.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 23525,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6600M-GPU-Benchmarks-and-Specs.515469.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 45858.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-6600M-GPU-Benchmarks-and-Specs.515469.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

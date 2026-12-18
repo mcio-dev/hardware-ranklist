@@ -1,0 +1,55 @@
+{
+  "id": "amd-ryzen-9-7900x",
+  "model": "Ryzen 9 7900X",
+  "brand": "AMD",
+  "gen": "Zen 4",
+  "series": 4,
+  "platform": "desktop",
+  "memory": ["DDR5"],
+  "officialUrl": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-9-7900x.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Raphael (Zen 4)",
+    "核心 / 线程": "12/24"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 51204,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=AMD+Ryzen+9+7900X&id=5027",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 29300,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-7900X-Processor-Benchmarks-and-Specs.666264.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2016.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-7900X-Processor-Benchmarks-and-Specs.666264.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 18300,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-7900X-Processor-Benchmarks-and-Specs.666264.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 4820.5,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-7900X-Processor-Benchmarks-and-Specs.666264.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    }
+  }
+}

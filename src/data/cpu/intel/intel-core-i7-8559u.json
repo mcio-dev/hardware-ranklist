@@ -1,0 +1,32 @@
+{
+  "id": "intel-core-i7-8559u",
+  "model": "Core i7-8559U",
+  "brand": "Intel",
+  "gen": "酷睿 8 代",
+  "series": 8,
+  "platform": "mobile",
+  "memory": ["DDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/137979/intel-core-i78559u-processor-8m-cache-up-to-4-50-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Coffee Lake-U",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 798,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-8559U-SoC-Benchmarks-and-Specs.316646.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 4675,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-8559U-SoC-Benchmarks-and-Specs.316646.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

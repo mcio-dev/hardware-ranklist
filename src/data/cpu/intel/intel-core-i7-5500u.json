@@ -1,0 +1,26 @@
+{
+  "id": "intel-core-i7-5500u",
+  "model": "Core i7-5500U",
+  "brand": "Intel",
+  "gen": "酷睿 5 代",
+  "series": 5,
+  "platform": "mobile",
+  "memory": ["DDR3L"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/85214/intel-core-i75500u-processor-4m-cache-up-to-3-00-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Broadwell",
+    "核心 / 线程": "2/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 289,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-5500U-Notebook-Processor.127806.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 39,
+      "collected": "2026-12-17"
+    }
+  }
+}

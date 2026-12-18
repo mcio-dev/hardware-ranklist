@@ -1,0 +1,40 @@
+{
+  "id": "nvidia-geforce-gtx-960-desktop",
+  "model": "GTX 960",
+  "brand": "NVIDIA",
+  "gen": "GTX 900 系列",
+  "series": 0.09,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Maxwell",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 10767.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-960.146738.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 7915.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-960.146738.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 32987,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GTX-960.146738.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

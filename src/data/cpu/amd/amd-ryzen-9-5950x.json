@@ -1,0 +1,55 @@
+{
+  "id": "amd-ryzen-9-5950x",
+  "model": "Ryzen 9 5950X",
+  "brand": "AMD",
+  "gen": "Zen 3",
+  "series": 3,
+  "platform": "desktop",
+  "memory": ["DDR4"],
+  "officialUrl": "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-9-5950x.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Vermeer (Zen 3)",
+    "核心 / 线程": "16/32"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 45224,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=AMD+Ryzen+9+5950X&id=3862",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 26017,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-5950X-Processor-Benchmarks-and-Specs.508463.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1614,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-5950X-Processor-Benchmarks-and-Specs.508463.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 13355,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-5950X-Processor-Benchmarks-and-Specs.508463.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 4324,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-9-5950X-Processor-Benchmarks-and-Specs.508463.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

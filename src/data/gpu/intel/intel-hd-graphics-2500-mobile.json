@@ -1,0 +1,40 @@
+{
+  "id": "intel-hd-graphics-2500-mobile",
+  "model": "HD Graphics 2500",
+  "brand": "Intel",
+  "gen": "Gen. 7 Ivy Bridge",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 7 Ivy Bridge"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 350.5,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-2500.69812.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 318,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-2500.69812.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 3816,
+      "url": "https://www.notebookcheck.net/Intel-HD-Graphics-2500.69812.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "amd-ryzen-3-7320u",
+  "model": "Ryzen 3 7320U",
+  "brand": "AMD",
+  "gen": "Zen 2",
+  "series": 2,
+  "platform": "mobile",
+  "memory": ["LPDDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Mendocino-U (Zen 2)",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 790,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-3-7320U-Processor-Benchmarks-and-Specs.654997.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1095,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-3-7320U-Processor-Benchmarks-and-Specs.654997.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 4809,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-3-7320U-Processor-Benchmarks-and-Specs.654997.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 4248,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-3-7320U-Processor-Benchmarks-and-Specs.654997.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

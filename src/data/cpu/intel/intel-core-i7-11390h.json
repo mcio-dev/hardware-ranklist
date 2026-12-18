@@ -1,0 +1,50 @@
+{
+  "id": "intel-core-i7-11390h",
+  "model": "Core i7-11390H",
+  "brand": "Intel",
+  "gen": "酷睿 11 代",
+  "series": 11,
+  "platform": "mobile",
+  "memory": ["DDR4", "LPDDR4X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/217182/intel-core-i711390h-processor-12m-cache-up-to-5-00-ghz-with-ipu/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Tiger Lake-H35",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 953,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11390H-Processor-Benchmarks-and-Specs.530414.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1602,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11390H-Processor-Benchmarks-and-Specs.530414.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 5917,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11390H-Processor-Benchmarks-and-Specs.530414.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 5630,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-11390H-Processor-Benchmarks-and-Specs.530414.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

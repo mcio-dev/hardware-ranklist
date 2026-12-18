@@ -1,0 +1,40 @@
+{
+  "id": "intel-iris-graphics-550-mobile",
+  "model": "Iris Graphics 550",
+  "brand": "Intel",
+  "gen": "Gen. 9 Skylake",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gen. 9 Skylake"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 2533.5,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Graphics-550.149937.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 1647.5,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Graphics-550.149937.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 8,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 15910,
+      "url": "https://www.notebookcheck.net/Intel-Iris-Graphics-550.149937.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

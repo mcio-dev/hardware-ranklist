@@ -1,0 +1,25 @@
+{
+  "id": "intel-celeron-j3355",
+  "model": "Celeron J3355",
+  "brand": "Intel",
+  "gen": "Celeron / Apollo Lake",
+  "series": 7,
+  "platform": "mobile",
+  "memory": ["DDR3L", "LPDDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Apollo Lake",
+    "核心 / 线程": "2/2"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 90,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-J3355-SoC-Benchmarks-and-Specs.448667.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "intel-core-i7-13650hx",
+  "model": "Core i7-13650HX",
+  "brand": "Intel",
+  "gen": "酷睿 13 代",
+  "series": 13,
+  "platform": "mobile",
+  "memory": ["DDR4", "DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/232101/intel-core-i713650hx-processor-24m-cache-up-to-4-90-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Raptor Lake-HX",
+    "核心 / 线程": "14/20"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 3044,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-13650HX-Processor-Benchmarks-and-Specs.677228.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 6,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 1835,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-13650HX-Processor-Benchmarks-and-Specs.677228.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 20325,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-13650HX-Processor-Benchmarks-and-Specs.677228.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 7,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 13632.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-13650HX-Processor-Benchmarks-and-Specs.677228.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 4,
+      "collected": "2026-12-17"
+    }
+  }
+}

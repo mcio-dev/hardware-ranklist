@@ -1,0 +1,32 @@
+{
+  "id": "amd-radeon-hd-7450m-mobile",
+  "model": "HD 7450M",
+  "brand": "AMD",
+  "gen": "HD 7000 系列",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Terascale 2"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 581.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7450M.57211.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 4346.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7450M.57211.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

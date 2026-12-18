@@ -1,0 +1,49 @@
+{
+  "id": "nvidia-geforce-rtx-2080-max-q-mobile",
+  "model": "RTX 2080 Max-Q",
+  "brand": "NVIDIA",
+  "gen": "RTX 20 系列",
+  "series": 2,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Turing",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 27973,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2080-Max-Q-Graphics-Card.386276.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 20,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 7923,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2080-Max-Q-Graphics-Card.386276.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 19,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 20703,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2080-Max-Q-Graphics-Card.386276.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 19,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 37613,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2080-Max-Q-Graphics-Card.386276.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    }
+  }
+}

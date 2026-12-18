@@ -1,0 +1,63 @@
+{
+  "id": "nvidia-geforce-rtx-3080-ti-laptop-gpu-mobile",
+  "model": "RTX 3080 Ti Laptop",
+  "brand": "NVIDIA",
+  "gen": "RTX 30 系列",
+  "series": 3,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Ampere",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 42275,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3080-Ti-Laptop-GPU-GPU-Benchmarks-and-Specs.588451.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 45,
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 12269,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3080-Ti-Laptop-GPU-GPU-Benchmarks-and-Specs.588451.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 43,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 15600,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3080-Ti-Laptop-GPU-GPU-Benchmarks-and-Specs.588451.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 3076,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3080-Ti-Laptop-GPU-GPU-Benchmarks-and-Specs.588451.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 31033,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3080-Ti-Laptop-GPU-GPU-Benchmarks-and-Specs.588451.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 43,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 56967,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-3080-Ti-Laptop-GPU-GPU-Benchmarks-and-Specs.588451.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

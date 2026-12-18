@@ -1,0 +1,71 @@
+:root {
+  color-scheme: light dark;
+  background: light-dark(#f3f5f9, #101522);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+}
+
+.boot-header {
+  display: flex;
+  align-items: center;
+  height: 61px;
+  padding-inline: clamp(12px, 2vw, 28px);
+  background: #12172a;
+}
+
+.boot-header span {
+  width: 120px;
+  height: 16px;
+  border-radius: 6px;
+  background: #30384e;
+}
+
+.boot-main {
+  margin: 16px clamp(12px, 2vw, 28px);
+}
+
+.boot-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 8px;
+  max-width: 720px;
+  margin-bottom: 16px;
+}
+
+.boot-filters span {
+  height: 34px;
+  border-radius: 8px;
+  background: light-dark(#e4e9f1, #303c53);
+}
+
+.boot-chart {
+  display: grid;
+  grid-template-columns: 1fr clamp(28px, 6vw, 72px) 1fr;
+  gap: 4px;
+  min-height: 240px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: light-dark(#fff, #171e2e);
+}
+
+.boot-chart span {
+  background: linear-gradient(
+    light-dark(#e4e9f1, #303c53) 40px,
+    light-dark(#edf0f5, #242e42) 40px,
+    light-dark(#f8f9fc, #1c2537) 100%
+  );
+}
+
+.boot-chart .boot-axis {
+  background: light-dark(#e4e9f1, #303c53);
+}

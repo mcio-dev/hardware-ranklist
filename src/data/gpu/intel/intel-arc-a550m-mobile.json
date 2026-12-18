@@ -1,0 +1,31 @@
+{
+  "id": "intel-arc-a550m-mobile",
+  "model": "Arc A550M",
+  "brand": "Intel",
+  "gen": "Xe HPG",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Xe HPG",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "time-spy": {
+      "value": 5830,
+      "url": "https://www.notebookcheck.net/Intel-Arc-A550M-GPU-Benchmarks-and-Specs.613042.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 14350,
+      "url": "https://www.notebookcheck.net/Intel-Arc-A550M-GPU-Benchmarks-and-Specs.613042.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

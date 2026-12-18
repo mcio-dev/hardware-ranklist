@@ -1,0 +1,26 @@
+{
+  "id": "amd-e1-6010",
+  "model": "E1-6010",
+  "brand": "AMD",
+  "gen": "Beema",
+  "series": 0,
+  "platform": "mobile",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Beema",
+    "核心 / 线程": "2/2"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 49,
+      "url": "https://www.notebookcheck.net/AMD-E-Series-E1-6010-Notebook-Processor.115407.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

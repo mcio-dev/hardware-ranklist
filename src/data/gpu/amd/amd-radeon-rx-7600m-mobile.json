@@ -1,0 +1,45 @@
+{
+  "id": "amd-radeon-rx-7600m-mobile",
+  "model": "RX 7600M",
+  "brand": "AMD",
+  "gen": "RX 7000 系列",
+  "series": 7,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "RDNA 3",
+    "显存类型": "GDDR6"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 35101,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7600M-GPU-Benchmarks-and-Specs.679303.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "time-spy": {
+      "value": 9097,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7600M-GPU-Benchmarks-and-Specs.679303.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 25679,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7600M-GPU-Benchmarks-and-Specs.679303.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 47761,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-7600M-GPU-Benchmarks-and-Specs.679303.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

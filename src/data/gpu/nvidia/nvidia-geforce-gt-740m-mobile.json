@@ -1,0 +1,40 @@
+{
+  "id": "nvidia-geforce-gt-740m-mobile",
+  "model": "GT 740M",
+  "brand": "NVIDIA",
+  "gen": "GT 700 系列",
+  "series": 0.07,
+  "platform": "mobile",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Kepler"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 1848,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-740M.89900.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 27,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 1150.5,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-740M.89900.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 28,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 9700,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-740M.89900.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 22,
+      "collected": "2026-12-17"
+    }
+  }
+}

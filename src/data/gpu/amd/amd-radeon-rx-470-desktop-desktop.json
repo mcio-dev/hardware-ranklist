@@ -1,0 +1,33 @@
+{
+  "id": "amd-radeon-rx-470-desktop-desktop",
+  "model": "RX 470",
+  "brand": "AMD",
+  "gen": "RX 400 系列",
+  "series": 4,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Polaris",
+    "显存类型": "GDDR5"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 17624.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-470.171188.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 11884.5,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-RX-470.171188.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

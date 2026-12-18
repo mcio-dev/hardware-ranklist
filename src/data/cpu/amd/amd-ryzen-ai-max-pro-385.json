@@ -1,0 +1,25 @@
+{
+  "id": "amd-ryzen-ai-max-pro-385",
+  "model": "Ryzen AI Max PRO 385",
+  "brand": "AMD",
+  "gen": "Zen 5",
+  "series": 5,
+  "platform": "mobile",
+  "memory": ["LPDDR5X"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Strix Halo PRO (Zen 5)",
+    "核心 / 线程": "8/16"
+  },
+  "scores": {
+    "geekbench-6-7-multi": {
+      "value": 14944,
+      "url": "https://www.notebookcheck.net/AMD-Ryzen-AI-Max-PRO-385-Processor-Benchmarks-and-Specs.944127.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

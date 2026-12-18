@@ -1,0 +1,30 @@
+{
+  "id": "nvidia-geforce-gt-710-desktop",
+  "model": "GT 710",
+  "brand": "NVIDIA",
+  "gen": "GT 700 系列",
+  "series": 0.07,
+  "platform": "desktop",
+  "gpuType": "discrete",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Kepler"
+  },
+  "scores": {
+    "time-spy": {
+      "value": 226,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-710-GPU-Benchmarks-and-Specs.508416.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 947,
+      "url": "https://www.notebookcheck.net/NVIDIA-GeForce-GT-710-GPU-Benchmarks-and-Specs.508416.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

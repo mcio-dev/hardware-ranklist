@@ -1,0 +1,55 @@
+{
+  "id": "intel-core-i7-13700k",
+  "model": "Core i7-13700K",
+  "brand": "Intel",
+  "gen": "酷睿 13 代",
+  "series": 13,
+  "platform": "desktop",
+  "memory": ["DDR4", "DDR5"],
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/230500/intel-core-i713700k-processor-30m-cache-up-to-5-40-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Raptor Lake",
+    "核心 / 线程": "16/24"
+  },
+  "scores": {
+    "cpu-mark": {
+      "value": 45561,
+      "publisher": "PassMark",
+      "method": "公开聚合分",
+      "url": "https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-13700K&id=5060",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 30745,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-13700K-Processor-Benchmarks-and-Specs.768845.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2116,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-13700K-Processor-Benchmarks-and-Specs.768845.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 19249,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-13700K-Processor-Benchmarks-and-Specs.768845.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r15-multi": {
+      "value": 4507.5,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-13700K-Processor-Benchmarks-and-Specs.768845.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 2,
+      "collected": "2026-12-17"
+    }
+  }
+}

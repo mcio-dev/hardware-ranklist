@@ -1,0 +1,32 @@
+{
+  "id": "amd-radeon-hd-7520g-mobile",
+  "model": "HD 7520G",
+  "brand": "AMD",
+  "gen": "HD 7000 系列",
+  "series": 1,
+  "platform": "mobile",
+  "gpuType": "integrated",
+  "officialUrl": "https://www.amd.com/en/products/graphics.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Terascale 3"
+  },
+  "scores": {
+    "3dmark11-graphics": {
+      "value": 559,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7520G.71728.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 4332,
+      "url": "https://www.notebookcheck.net/AMD-Radeon-HD-7520G.71728.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "amd-a10-4600m",
+  "model": "A10-4600M",
+  "brand": "AMD",
+  "gen": "Trinity",
+  "series": 0,
+  "platform": "mobile",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.amd.com/en/products/processors.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Trinity",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 187,
+      "url": "https://www.notebookcheck.net/AMD-A-Series-A10-4600M-Notebook-Processor.74065.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 3,
+      "collected": "2026-12-17"
+    }
+  }
+}

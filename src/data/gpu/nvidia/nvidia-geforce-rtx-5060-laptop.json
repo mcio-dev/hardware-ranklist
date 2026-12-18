@@ -1,0 +1,65 @@
+{
+  "id": "nvidia-geforce-rtx-5060-laptop",
+  "model": "RTX 5060 Laptop",
+  "brand": "NVIDIA",
+  "gen": "RTX 50 系列",
+  "series": 5,
+  "platform": "mobile",
+  "officialUrl": "https://www.nvidia.com/en-us/geforce/laptops/50-series/",
+  "officialScope": "catalog",
+  "specs": {
+    "显存容量": "8 GB",
+    "架构": "Blackwell",
+    "显存类型": "GDDR7"
+  },
+  "scores": {
+    "time-spy": {
+      "value": 12052,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5060-Laptop-Benchmarks-and-Specs.934941.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 23,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad-light": {
+      "value": 11804,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5060-Laptop-Benchmarks-and-Specs.934941.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 5,
+      "collected": "2026-12-17"
+    },
+    "steel-nomad": {
+      "value": 2605,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5060-Laptop-Benchmarks-and-Specs.934941.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 11,
+      "collected": "2026-12-17"
+    },
+    "3dmark11-graphics": {
+      "value": 39428,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5060-Laptop-Benchmarks-and-Specs.934941.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 21,
+      "collected": "2026-12-17"
+    },
+    "fire-strike-graphics": {
+      "value": 32031,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5060-Laptop-Benchmarks-and-Specs.934941.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 22,
+      "collected": "2026-12-17"
+    },
+    "3dmark06": {
+      "value": 54494,
+      "url": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5060-Laptop-Benchmarks-and-Specs.934941.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  },
+  "gpuType": "discrete"
+}

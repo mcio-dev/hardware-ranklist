@@ -1,0 +1,26 @@
+{
+  "id": "intel-core-i7-4720hq",
+  "model": "Core i7-4720HQ",
+  "brand": "Intel",
+  "gen": "酷睿 4 代",
+  "series": 4,
+  "platform": "mobile",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/78934/intel-core-i74720hq-processor-6m-cache-up-to-3-60-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Haswell",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 642,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-4720HQ-Notebook-Processor.132361.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 36,
+      "collected": "2026-12-17"
+    }
+  }
+}

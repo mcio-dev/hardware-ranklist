@@ -1,0 +1,46 @@
+{
+  "id": "intel-core-ultra-5-250k-plus",
+  "model": "Core Ultra 5 250K Plus",
+  "brand": "Intel",
+  "gen": "Core Ultra 2 系列",
+  "series": 22,
+  "platform": "desktop",
+  "memory": ["DDR5"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/245694/intel-core-ultra-5-processor-250k-plus-30m-cache-up-to-5-30-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Arrow Lake-S Refresh",
+    "核心 / 线程": "18/18"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 4640,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-250K-Plus-Processor-Benchmarks-and-Specs.1432945.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-single": {
+      "value": 2261,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-250K-Plus-Processor-Benchmarks-and-Specs.1432945.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "r23-multi": {
+      "value": 30867,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-250K-Plus-Processor-Benchmarks-and-Specs.1432945.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    },
+    "geekbench-6-7-multi": {
+      "value": 20997,
+      "url": "https://www.notebookcheck.net/Intel-Core-Ultra-5-250K-Plus-Processor-Benchmarks-and-Specs.1432945.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

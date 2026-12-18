@@ -1,0 +1,25 @@
+{
+  "id": "intel-celeron-j4105",
+  "model": "Celeron J4105",
+  "brand": "Intel",
+  "gen": "Celeron / Gemini Lake",
+  "series": 8,
+  "platform": "desktop",
+  "memory": ["DDR4", "LPDDR4"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/ark.html",
+  "officialScope": "catalog",
+  "specs": {
+    "架构": "Gemini Lake",
+    "核心 / 线程": "4/4"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 270,
+      "url": "https://www.notebookcheck.net/Intel-Celeron-J4105-SoC-Benchmarks-and-Specs.284856.0.html",
+      "publisher": "Notebookcheck",
+      "method": "单样本",
+      "collected": "2026-12-17"
+    }
+  }
+}

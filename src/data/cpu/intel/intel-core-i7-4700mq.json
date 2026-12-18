@@ -1,0 +1,26 @@
+{
+  "id": "intel-core-i7-4700mq",
+  "model": "Core i7-4700MQ",
+  "brand": "Intel",
+  "gen": "酷睿 4 代",
+  "series": 4,
+  "platform": "mobile",
+  "memory": ["DDR3"],
+  "memoryScope": "family",
+  "officialUrl": "https://www.intel.com/content/www/us/en/products/sku/75117/intel-core-i74700mq-processor-6m-cache-up-to-3-40-ghz/specifications.html",
+  "officialScope": "model",
+  "specs": {
+    "架构": "Haswell",
+    "核心 / 线程": "4/8"
+  },
+  "scores": {
+    "r15-multi": {
+      "value": 631,
+      "url": "https://www.notebookcheck.net/Intel-Core-i7-4700MQ-Notebook-Processor.92959.0.html",
+      "publisher": "Notebookcheck",
+      "method": "样本中位数",
+      "samples": 17,
+      "collected": "2026-12-17"
+    }
+  }
+}
